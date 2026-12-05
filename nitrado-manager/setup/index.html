@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitrado Manager Setup guide — Mod Goblins Wiki</title>
+<meta name="description" content="Nitrado Manager setup guide: install, register with your license token, set up the authenticator, link Nitrado, invite your team and set permissions.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=9">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">Mods &amp; apps</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">Mods &amp; apps</a> / <a href="../">Nitrado Manager</a> / Setup guide</p>
+    <h1>Nitrado Manager — Setup guide</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#license">Get a license</a></li>
+      <li><a href="#register">Register with your token</a></li>
+      <li><a href="#authenticator">Set up the authenticator</a></li>
+      <li><a href="#link">Link your Nitrado account</a></li>
+      <li><a href="#team">Invite your team</a></li>
+      <li><a href="#join">Join a team (team members)</a></li>
+      <li><a href="#permissions">Roles and permissions</a></li>
+      <li><a href="#account">Account and license</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">From the download to a team that manages your servers, without anyone seeing your Nitrado key.</p>
+    </div>
+    <section class="sec" id="how">
+    <h2>How it works</h2>
+<ol class="steps">
+      <li>The owner <strong>registers</strong> with the license token from their email and sets up an authenticator app.</li>
+      <li>The owner <strong>links Nitrado</strong> by pasting a Nitrado API token once. It is stored encrypted on our servers, not on any computer.</li>
+      <li>The owner <strong>invites the team.</strong> Each person signs in with their own email, password and authenticator code and can only do what the owner allows.</li>
+    </ol>
+    <p>All commands to Nitrado go through our servers, which check each person's permissions first and write the action to the team log.</p>
+    <div class="note"><p>Only the owner can invite or remove people, change permissions, renew the Nitrado key and report problems.</p></div>
+    </section>
+    <section class="sec" id="install">
+    <h2>Install</h2>
+<ol class="steps">
+      <li>Download <code>nitrado_manager_app.exe</code> from the <a href="../">Nitrado Manager page</a>.</li>
+      <li>Run it. If Windows shows <strong>Windows protected your PC</strong>, press <strong>More info</strong>, then <strong>Run anyway</strong>. The installer is not code-signed, so Windows does not know it yet.</li>
+      <li>The app opens on the sign-in screen.</li>
+    </ol>
+    <p>Updates download in the background. The app tells you before it restarts to install one. You can check under <strong>Settings</strong> &gt; <strong>Updates</strong>.</p>
+    </section>
+    <section class="sec" id="license">
+    <h2>Get a license</h2>
+<p>The owner needs a license token. Ask for one on the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a>. Trial, monthly and yearly licenses are available. The token arrives by email with your plan, its length and its start and end dates.</p>
+    <ul>
+      <li>The token works only with the email address it was sent to.</li>
+      <li>One token is for one Nitrado account. For a second Nitrado account you need a second token.</li>
+      <li>When a license ends, the app locks for the whole team. Your settings are kept for 30 days.</li>
+    </ul>
+    </section>
+    <section class="sec" id="register">
+    <h2>Register with your token</h2>
+<figure><a href="img/register-token.webp"><img src="img/register-token.webp" alt="The Register with token tab" width="1440" height="900" loading="lazy"></a><figcaption>Paste the token from your email and press Verify token.</figcaption></figure>
+    <ol class="steps">
+      <li>On the sign-in screen choose <strong>Register with token</strong>.</li>
+      <li>Paste the token that starts with <code>NM-</code> and press <strong>Verify token</strong>.</li>
+      <li>The email is filled in from the token and cannot be changed. Choose a password: at least 10 characters with a lowercase letter, an uppercase letter, a digit and a symbol. Enter it twice and press <strong>Create account</strong>.</li>
+    </ol>
+    <figure><a href="img/register-password.webp"><img src="img/register-password.webp" alt="Choosing a password" width="1440" height="900" loading="lazy"></a><figcaption>All five rules turn green when the password is strong enough.</figcaption></figure>
+    </section>
+    <section class="sec" id="authenticator">
+    <h2>Set up the authenticator</h2>
+<figure><a href="img/authenticator.webp"><img src="img/authenticator.webp" alt="The Authenticator setup screen with a QR code" width="1440" height="900" loading="lazy"></a><figcaption>Scan the QR code with your authenticator app, then enter the 6-digit code. (The code in this picture is hidden.)</figcaption></figure>
+    <ol class="steps">
+      <li>Install Google Authenticator, Microsoft Authenticator or Authy on your phone.</li>
+      <li>In the app on your phone, add an account with <strong>+</strong> and scan the QR code. If you cannot scan, type the key shown next to it.</li>
+      <li>Enter the 6-digit code from your phone and press <strong>Verify and finish</strong>.</li>
+    </ol>
+    <div class="note"><p>Never share the QR code or the key. Anyone with it can create your codes.</p></div>
+    <p>Team members do the same step when they join.</p>
+    </section>
+    <section class="sec" id="link">
+    <h2>Link your Nitrado account</h2>
+<figure><a href="img/link-nitrado.webp"><img src="img/link-nitrado.webp" alt="The Link your Nitrado account screen" width="1440" height="900" loading="lazy"></a><figcaption>Paste your Nitrado long-life API token and press Connect.</figcaption></figure>
+    <ol class="steps">
+      <li>Press <strong>Get my Nitrado API token</strong>. After you sign in to Nitrado, the token page opens in your browser.</li>
+      <li>Create a new long-life token and tick all scopes.</li>
+      <li>Copy the token, paste it into the app and press <strong>Connect</strong>.</li>
+    </ol>
+    <p>The token is checked with Nitrado, then stored encrypted on our servers. It is never sent to any computer again, not even yours. Your license is now bound to this Nitrado account: later you can renew the key, but only with a token of the same account.</p>
+    </section>
+    <section class="sec" id="team">
+    <h2>Invite your team</h2>
+<figure><a href="img/team.webp"><img src="img/team.webp" alt="The Team page with a pending invitation" width="1440" height="900" loading="lazy"></a><figcaption>Team: send invitations and manage members. The counters show the places used per role.</figcaption></figure>
+    <ol class="steps">
+      <li>Open <strong>Team</strong> in the menu.</li>
+      <li>Under <strong>Send invitation</strong>, enter the person's email, pick a role and press <strong>Invite</strong>.</li>
+      <li>They receive an email with an invitation code, valid for 7 days. Until they join, the row shows <strong>Invitation pending</strong>; <strong>Resend</strong> sends a new code.</li>
+    </ol>
+    <p>A team has one Owner, at most 1 <strong>Co-Owner</strong>, 1 <strong>Head Admin</strong> and 3 <strong>Admins</strong>. Change a member's role in the list or remove them with the bin icon; a removed person loses access at once.</p>
+    <p>If a member loses their phone, press <strong>Reset 2FA</strong> in their row. They are signed out and set up a new authenticator at their next sign-in.</p>
+    </section>
+    <section class="sec" id="join">
+    <h2>Join a team (team members)</h2>
+<figure><a href="img/invitation-code.webp"><img src="img/invitation-code.webp" alt="The Invitation code tab" width="1440" height="900" loading="lazy"></a><figcaption>Enter the email the invitation was sent to and the code.</figcaption></figure>
+    <ol class="steps">
+      <li>Install the app. On the sign-in screen choose <strong>Invitation code</strong>.</li>
+      <li>Enter the email address the invitation was sent to and the code, then press <strong>Verify invitation</strong>.</li>
+      <li>The app shows the team and your role. Choose a password, enter it twice and press <strong>Create account</strong>.</li>
+      <li>Set up the authenticator as described above.</li>
+    </ol>
+    <figure><a href="img/invitation-valid.webp"><img src="img/invitation-valid.webp" alt="A valid invitation with the password fields" width="1440" height="900" loading="lazy"></a><figcaption>The invitation is valid: choose your password.</figcaption></figure>
+    <p>Team members do not need a license token. If you already have an account, sign in and use <strong>Add token or invitation code</strong> in the menu at the top right instead.</p>
+    </section>
+    <section class="sec" id="permissions">
+    <h2>Roles and permissions</h2>
+<figure><a href="img/role-defaults.webp"><img src="img/role-defaults.webp" alt="The Role defaults tab" width="1440" height="900" loading="lazy"></a><figcaption>Role defaults: what every member with this role may do.</figcaption></figure>
+    <p>Each role has default permissions. Open <strong>Team</strong> &gt; <strong>Role defaults</strong>, pick a role, switch items on or off and press <strong>Save</strong>. The change applies to every member of that role.</p>
+    <figure><a href="img/permissions.webp"><img src="img/permissions.webp" alt="The permissions window of one member" width="1440" height="900" loading="lazy"></a><figcaption>Permissions of one person. Items in orange differ from the role default.</figcaption></figure>
+    <p>To give one person more or less than their role, press <strong>Permissions</strong> in their row.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Group</th><th>Permissions</th></tr></thead>
+      <tbody>
+        <tr><td>Server</td><td>Start, restart, stop, service information, statistics, monitoring events</td></tr>
+        <tr><td>Console and settings</td><td>View the console, free RCON commands, view and change settings, view and change mods</td></tr>
+        <tr><td>Files and backups</td><td>Files, server logs, backups, backup restore, wipe assistant</td></tr>
+        <tr><td>Players</td><td>View players, notes, kick, ban, whitelist, give items, item kits</td></tr>
+        <tr><td>Announcements and automation</td><td>Instant and scheduled announcements, scheduler, bulk actions</td></tr>
+        <tr><td>Team visibility</td><td>Live panel, team log</td></tr>
+      </tbody>
+    </table></div>
+    <p>Members never see your Nitrado key or other secrets, whatever their permissions. Anything a member may not do is hidden in their app and also blocked on our servers; blocked attempts appear in the team log.</p>
+    </section>
+    <section class="sec" id="account">
+    <h2>Account and license</h2>
+<figure><a href="img/account.webp"><img src="img/account.webp" alt="Settings, Account tab" width="1440" height="900" loading="lazy"></a><figcaption>Settings &gt; Account: your role, the license and the Nitrado link.</figcaption></figure>
+    <p><strong>Settings</strong> &gt; <strong>Account</strong> shows your license plan and how many days are left. To replace your Nitrado key, press <strong>Renew Nitrado key</strong>, confirm with your password and authenticator code, and paste the new token. Only a token of the same Nitrado account is accepted.</p>
+    <figure><a href="img/switch-menu.webp"><img src="img/switch-menu.webp" alt="The account menu at the top right" width="1440" height="900" loading="lazy"></a><figcaption>The menu at the top right: switch, add a token or invitation code, sign out.</figcaption></figure>
+    <p>With more than one license, or when you are also a member of another team, use the menu at the top right to switch between them.</p>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>
