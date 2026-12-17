@@ -13,11 +13,14 @@ assets/mg-icon.png, mg-logo.webp, favicon.png   brand images
 <mod-folder>/admin/        admin guide (index.html + img/)
 ```
 
-Mod folders: `NL-cluster-market` (Cluster Market), `goblin-item-migration` (Goblin Item Migration).
+Mod folders: `goblin-item-migration` (Goblin Item Migration).
+
+Only Goblin mods (product name "Goblin ...") get a card on the home page. New Life and other-brand variants are not listed.
+`NL-cluster-market` stays online unlisted (the published mod's CurseForge page links to it); it is replaced when Goblin Cluster Market arrives.
 
 ## Adding a mod
 
-1. Copy `NL-cluster-market/` to a new folder named after the mod and edit the three pages.
+1. Copy `goblin-item-migration/` to a new folder named after the mod and edit the three pages.
 2. Add a `<li>` card for the mod to the `.mods` list in `index.html`.
 3. Put screenshots in `<mod-folder>/<guide>/img/` and reference them with relative paths.
 4. Keep links relative so the site keeps working on a custom domain.
