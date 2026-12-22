@@ -15,6 +15,8 @@ assets/mg-icon.png, mg-logo.webp, favicon.png   brand images
 
 Mod folders: `goblin-cluster-market` (Goblin Cluster Market), `goblin-item-migration` (Goblin Item Migration).
 
+Shared page: `nitrado-link/` (how to create a Nitrado long-life token; every admin guide with a Nitrado tab links to it).
+
 Only Goblin mods (product name "Goblin ...") get a card on the home page. New Life and other-brand variants are not listed.
 
 ## Adding a mod
