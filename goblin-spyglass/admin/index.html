@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblin Spyglass Admin guide — Mod Goblins Wiki</title>
+<meta name="description" content="Goblin Spyglass admin guide: general rules, targets, info sections, PvP, the Dino Finder, crafting, cluster sync and diagnostics.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=9">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">All mods</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">All mods</a> / <a href="../">Goblin Spyglass</a> / Admin guide</p>
+    <h1>Goblin Spyglass — Admin guide</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#start">First steps</a></li>
+      <li><a href="#general">General</a></li>
+      <li><a href="#targets">Targets</a></li>
+      <li><a href="#info">Info</a></li>
+      <li><a href="#pvp">PvP</a></li>
+      <li><a href="#finder">Finder</a></li>
+      <li><a href="#crafting">Crafting</a></li>
+      <li><a href="#cluster">Cluster</a></li>
+      <li><a href="#diagnostics">Diagnostics</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">Decide in game what the spyglass shows to your players: targets, info sections, PvP limits, the Dino Finder, crafting and the cluster.</p>
+    </div>
+    <section class="sec" id="start">
+    <h2>First steps</h2>
+    <ol class="steps">
+      <li>As an ARK admin, hold your radial wheel key (<strong>R</strong>) and choose the <strong>Goblin Spyglass</strong> admin entry. Only admins see it.</li>
+      <li>The admin window opens with the tabs <strong>General</strong>, <strong>Targets</strong>, <strong>Info</strong>, <strong>PvP</strong>, <strong>Finder</strong>, <strong>Crafting</strong>, <strong>Cluster</strong> and <strong>Diagnostics</strong>.</li>
+      <li>Change what you need and press <strong>Save</strong>. Changes apply to every player when saved, without a restart. <strong>Cancel</strong> throws them away; <strong>Restore defaults</strong> brings back the mod's defaults.</li>
+    </ol>
+    <p>Everything is set in game. There is nothing to edit in INI files.</p>
+    </section>
+    <section class="sec" id="general">
+    <h2>General</h2>
+<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="736" height="568" loading="lazy"></a><figcaption>General: mod on / off, how the spyglass is used, box, outline, crosshair, range and pins.</figcaption></figure>
+    <ul>
+      <li><strong>Mod enabled</strong>: the spyglass reads creatures for everybody.</li>
+      <li><strong>Equipped Spyglass Required</strong>: On = only while held in the hands. Off = it works from the hotbar, held or not.</li>
+      <li><strong>Info box</strong>, <strong>Target outline</strong> and <strong>Crosshair</strong> on or off.</li>
+      <li><strong>Max range</strong> in metres: farther targets are not read.</li>
+      <li><strong>Pins</strong> and <strong>Pins per player</strong>, <strong>Tribe marks</strong>, <strong>Marks per tribe</strong> and the <strong>Mark lifetime</strong>.</li>
+    </ul>
+    </section>
+    <section class="sec" id="targets">
+    <h2>Targets</h2>
+<figure><a href="../img/a02-targets-creatures.webp"><img src="../img/a02-targets-creatures.webp" alt="Admin: Targets, Creatures" width="736" height="568" loading="lazy"></a><figcaption>Targets, Creatures: which creatures can be read.</figcaption></figure><figure><a href="../img/a06-targets-containers.webp"><img src="../img/a06-targets-containers.webp" alt="Admin: Targets, Containers" width="736" height="568" loading="lazy"></a><figcaption>Targets, Containers.</figcaption></figure>
+    <p>Six pages, one switch for each kind of target:</p>
+    <ul>
+      <li><strong>Creatures</strong>: wild, own tribe, allied tribes, other tribes, knocked-out creatures, and boss and alpha loot.</li>
+      <li><strong>Eggs</strong>: fertilized eggs (parents, incubation, temperature).</li>
+      <li><strong>Players</strong>: name, tribe, level and health.</li>
+      <li><strong>Structures</strong>: owner, health and lock; <strong>Decay time</strong> (only on the player's own and allied structures).</li>
+      <li><strong>Containers</strong>: crates and containers, <strong>Death bags</strong> (only the player's own tribe's and allies' bags) and the <strong>Loot panel</strong>.</li>
+      <li><strong>Resources</strong>: what trees, rocks and bushes give, and the <strong>Best tool</strong> with its multiplier.</li>
+    </ul>
+    </section>
+    <section class="sec" id="info">
+    <h2>Info</h2>
+<figure><a href="../img/a08-info.webp"><img src="../img/a08-info.webp" alt="Admin: Info" width="736" height="568" loading="lazy"></a><figcaption>Info: the sections of the info box.</figcaption></figure>
+    <p>Turn each section of the info box on or off: <strong>Stats</strong>, <strong>W / M / T points</strong>, <strong>Colours</strong>, <strong>Traits</strong>, <strong>Taming and foods</strong>, <strong>Tame preview</strong>, <strong>Knockout helper</strong> (narcotics, wake-up time and hunger) and the rest of the list.</p>
+    </section>
+    <section class="sec" id="pvp">
+    <h2>PvP</h2>
+<figure><a href="../img/a09-pvp.webp"><img src="../img/a09-pvp.webp" alt="Admin: PvP" width="736" height="568" loading="lazy"></a><figcaption>PvP options.</figcaption></figure>
+    <ul>
+      <li><strong>Hide points of other tribes</strong>: no W / M / T points on creatures that are not the player's or allied.</li>
+      <li><strong>Hide owner of other tribes</strong>: no tribe name and tamer on other tribes' creatures.</li>
+      <li><strong>Not in caves</strong>: no box and no outline while the player is in a cave.</li>
+    </ul>
+    </section>
+    <section class="sec" id="finder">
+    <h2>Finder</h2>
+<figure><a href="../img/a10-finder.webp"><img src="../img/a10-finder.webp" alt="Admin: Finder" width="736" height="568" loading="lazy"></a><figcaption>Finder: switch, range and the species list.</figcaption></figure>
+    <ul>
+      <li><strong>Dino Finder</strong> on or off, and the <strong>Finder range</strong> in metres (0 = the whole map).</li>
+      <li><strong>Species in the Dino Finder</strong>: blocked species are not listed in the players' Finder. A click switches a species between <strong>Allowed</strong> and <strong>Blocked</strong> at once, with no Save.</li>
+      <li>Search, filter with <strong>All / Allowed / Blocked</strong> and the groups <strong>Bosses, Titans, Alphas, Event, Untameable, Flyers, Water, Mod</strong>, and use <strong>Allow all</strong> / <strong>Block all</strong> on what is shown.</li>
+      <li>Bosses and titans are blocked until you allow them.</li>
+    </ul>
+    </section>
+    <section class="sec" id="crafting">
+    <h2>Crafting</h2>
+<figure><a href="../img/a11-crafting.webp"><img src="../img/a11-crafting.webp" alt="Admin: Crafting" width="736" height="568" loading="lazy"></a><figcaption>Crafting: resources and the crafting place.</figcaption></figure>
+    <ul>
+      <li><strong>Resources</strong>: up to 4 resources with amounts.</li>
+      <li><strong>Crafted at</strong>: the player inventory and / or crafting stations (<strong>+ Add station</strong>). With none selected, only admins give it. A change of the crafting place reaches players when they rejoin.</li>
+      <li><strong>Show in the engram list</strong>: On = players learn it as an engram, with the <strong>Engram level</strong> and points. Off = nobody learns it and everybody crafts it at the place chosen above.</li>
+    </ul>
+    </section>
+    <section class="sec" id="cluster">
+    <h2>Cluster</h2>
+<figure><a href="../img/a12-cluster.webp"><img src="../img/a12-cluster.webp" alt="Admin: Cluster sync" width="736" height="568" loading="lazy"></a><figcaption>Cluster sync.</figcaption></figure>
+    <ul>
+      <li><strong>Use cluster settings</strong>: every map with the same cluster id shares these settings.</li>
+      <li><strong>Check every</strong> (minutes): how often a map looks for newer shared settings. <strong>Fetch now</strong> looks at once.</li>
+      <li>The servers need a <code>-clusterid</code> on their start line. Without it the window says <em>Cluster sync off</em> and the settings stay on this map.</li>
+    </ul>
+    </section>
+    <section class="sec" id="diagnostics">
+    <h2>Diagnostics</h2>
+<figure><a href="../img/a13-diagnostics.webp"><img src="../img/a13-diagnostics.webp" alt="Admin: Diagnostics" width="736" height="568" loading="lazy"></a><figcaption>Diagnostics: Upload report and the link box.</figcaption></figure>
+    <ol class="steps">
+      <li>Press <strong>Upload report</strong>. The link appears in the box; click it, then press <strong>Ctrl + C</strong>.</li>
+      <li>Open a ticket in the Goblin Spyglass area of the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a>. Paste the link and describe what you did, what you expected and what happened.</li>
+    </ol>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>
