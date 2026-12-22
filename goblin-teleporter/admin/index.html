@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblin Teleporter Admin guide — Mod Goblins Wiki</title>
+<meta name="description" content="Goblin Teleporter admin guide: admin window, admin pads, pads, teleport, beams, area, restrictions, dinos, crafting, cluster, corpses and diagnostics.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=9">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">All mods</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">All mods</a> / <a href="../">Goblin Teleporter</a> / Admin guide</p>
+    <h1>Goblin Teleporter — Admin guide</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#start">First steps</a></li>
+      <li><a href="#saving">Saving changes</a></li>
+      <li><a href="#adminwin">Admin tabs in the teleport window</a></li>
+      <li><a href="#adminpads">Admin pads</a></li>
+      <li><a href="#general">General</a></li>
+      <li><a href="#padsettings">Pads</a></li>
+      <li><a href="#teleport">Teleport</a></li>
+      <li><a href="#beamsettings">Beams</a></li>
+      <li><a href="#area">Area</a></li>
+      <li><a href="#restrictions">Restrictions</a></li>
+      <li><a href="#dinosettings">Dinos</a></li>
+      <li><a href="#dinotypes">Dino types</a></li>
+      <li><a href="#crafting">Crafting</a></li>
+      <li><a href="#cluster">Cluster</a></li>
+      <li><a href="#corpses">Corpses</a></li>
+      <li><a href="#diagnostics">Diagnostics</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">Set the teleport rules of your server in game: pads, cooldowns, beams, group teleports, dinos, crafting costs, the corpse vault and the cluster.</p>
+    </div>
+    <section class="sec" id="start">
+    <h2>First steps</h2>
+<figure><a href="../img/p01-wheel.webp"><img src="../img/p01-wheel.webp" alt="Radial wheel with the admin entry" width="480" height="500" loading="lazy"></a><figcaption>The (Admin) Goblin Teleporter entry at the top of the radial wheel.</figcaption></figure>
+    <ol class="steps">
+      <li>As an ARK admin, hold your radial wheel key and choose <strong>(Admin) Goblin Teleporter</strong>. Only admins see this entry.</li>
+      <li>The admin window opens. Its tabs are grouped in <strong>Settings</strong> (General, Pads, Teleport, Beams, Area, Restrictions), <strong>Dinos</strong> (Dinos, Dino types), <strong>Items</strong> (Crafting) and <strong>Server</strong> (Cluster, Corpses, Diagnostics).</li>
+      <li>Change what you need and press <strong>Save changes</strong>.</li>
+    </ol>
+    <p>Everything is set in game. There is nothing to edit in INI files.</p>
+    </section>
+    <section class="sec" id="saving">
+    <h2>Saving changes</h2>
+<figure><a href="../img/a13b-keep-editing.webp"><img src="../img/a13b-keep-editing.webp" alt="Unsaved changes box" width="948" height="695" loading="lazy"></a><figcaption>The unsaved counter and the box that asks before changes are lost.</figcaption></figure>
+    <ul>
+      <li>Changes wait until you press <strong>Save changes</strong>. A counter next to the buttons shows how many settings are changed, for example <em>1 unsaved</em>.</li>
+      <li>If you close the window or switch tabs with unsaved changes, a box asks: <strong>Keep editing</strong> or <strong>Discard changes</strong>.</li>
+    </ul>
+    </section>
+    <section class="sec" id="adminwin">
+    <h2>Admin tabs in the teleport window</h2>
+<figure><a href="../img/a00-admin-tabs.webp"><img src="../img/a00-admin-tabs.webp" alt="Teleport window, All pads" width="696" height="628" loading="lazy"></a><figcaption>Admins get an ADMIN group of tabs; All pads lists every pad of every tribe.</figcaption></figure><figure><a href="../img/p04-all-players.webp"><img src="../img/p04-all-players.webp" alt="All players" width="696" height="628" loading="lazy"></a><figcaption>All players: go to any online player, or bring them to you.</figcaption></figure><figure><a href="../img/p06-all-dinos.webp"><img src="../img/p06-all-dinos.webp" alt="All dinos" width="696" height="628" loading="lazy"></a><figcaption>All dinos: go to a tamed dino, Bring it or Send it.</figcaption></figure><figure><a href="../img/p07b-all-corpses.webp"><img src="../img/p07b-all-corpses.webp" alt="All corpses" width="696" height="628" loading="lazy"></a><figcaption>All corpses of the map.</figcaption></figure>
+    <p>In the teleport window, admins see an extra <strong>ADMIN</strong> group:</p>
+    <ul>
+      <li><strong>All pads</strong>: every pad of every tribe; other tribes' private pads are shown in purple. Your own pads have the row buttons.</li>
+      <li><strong>Admin pads</strong>: the Admin Public and Admin Only pads; every admin can manage them.</li>
+      <li><strong>All players</strong>: go to any online player, or <strong>Bring</strong> them to you.</li>
+      <li><strong>All dinos</strong>: the nearest tamed dinos (search looks at every tamed dino); go to them, Bring or Send.</li>
+      <li><strong>All corpses</strong>: go to a corpse, or Take, Return, Delete or Clear the items (each with a confirmation).</li>
+      <li><strong>Orphan dinos</strong>: dinos whose tribe is gone; Go to, Bring, Send, Claim or Kill.</li>
+    </ul>
+    <p>Admins have no teleport cooldown and no beam limit, and combat does not stop them.</p>
+    </section>
+    <section class="sec" id="adminpads">
+    <h2>Admin pads</h2>
+    <ul>
+      <li>Select the pad on your hotbar and press <strong>R</strong>: the preview turns red and the pad is placed as an admin pad. Press <strong>R</strong> again for a normal pad.</li>
+      <li>On your own pad, hold <strong>E</strong> and choose <strong>Make Admin Pad</strong> or <strong>Make Normal Pad</strong>.</li>
+      <li><strong>Admin Public</strong> pads can be used by everyone; <strong>Admin Only</strong> pads only by admins. Admin pads are red everywhere.</li>
+      <li>Only admins respawn at admin pads.</li>
+      <li>An admin's normal pads follow the normal placing rules (slope, distance), but not the pad limit.</li>
+    </ul>
+    </section>
+    <section class="sec" id="general">
+    <h2>General</h2>
+<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="948" height="695" loading="lazy"></a><figcaption>Notices, cluster sync, corpses and Restore defaults.</figcaption></figure>
+    <ul>
+      <li><strong>Notices</strong>: how long the notice at the top stays.</li>
+      <li><strong>Cluster sync</strong>: see <a href="#cluster">Cluster</a>.</li>
+      <li><strong>Corpses</strong>: turn the corpse vault on, give items back by themselves on respawn, how long the vault keeps items (days / hours / minutes after the first login after the death), the maximum stacks stored, and the Corpses tab for players.</li>
+      <li><strong>Restore defaults</strong>: every admin setting goes back to the mod's defaults (dino types and crafting too). The cluster sync settings stay.</li>
+    </ul>
+    </section>
+    <section class="sec" id="padsettings">
+    <h2>Pads</h2>
+<figure><a href="../img/a02-pads.webp"><img src="../img/a02-pads.webp" alt="Admin: Pads" width="948" height="695" loading="lazy"></a><figcaption>Pad limit, respawn, health and favourites.</figcaption></figure>
+    <ul>
+      <li><strong>Max pads per tribe</strong> (0 = unlimited). Pads over a new, lower limit are locked until the tribe removes some.</li>
+      <li><strong>Allow respawn on pads</strong> and a <strong>respawn cooldown</strong>.</li>
+      <li><strong>Pads take no damage</strong> and <strong>Pad health</strong>. A new pad health fills every pad.</li>
+      <li><strong>Max favourite pads</strong> per player.</li>
+    </ul>
+    </section>
+    <section class="sec" id="teleport">
+    <h2>Teleport</h2>
+<figure><a href="../img/a03-teleport.webp"><img src="../img/a03-teleport.webp" alt="Admin: Teleport" width="948" height="695" loading="lazy"></a><figcaption>Cooldown, bubble and teleport targets.</figcaption></figure>
+    <ul>
+      <li><strong>Teleport cooldown</strong>: seconds between two teleports.</li>
+      <li><strong>Bubble teleport</strong>: Off = instant teleport.</li>
+      <li><strong>Targets</strong>: allow teleports to tribe members, allies, offline tribe members (their sleeping body), obelisks, and teleporting from the M map (players need a Goblin Remote in the inventory).</li>
+    </ul>
+    </section>
+    <section class="sec" id="beamsettings">
+    <h2>Beams</h2>
+<figure><a href="../img/a04-beams.webp"><img src="../img/a04-beams.webp" alt="Admin: Beams" width="948" height="695" loading="lazy"></a><figcaption>Beam limit, lifetime, size and cooldown.</figcaption></figure>
+    <p>Turn beams on or off, and set the beams per player, their lifetime, their size and the wait between two beams.</p>
+    </section>
+    <section class="sec" id="area">
+    <h2>Area</h2>
+<figure><a href="../img/a05-area.webp"><img src="../img/a05-area.webp" alt="Admin: Area" width="948" height="695" loading="lazy"></a><figcaption>Area teleport timing, size and who goes.</figcaption></figure>
+    <ul>
+      <li><strong>Area teleport</strong> on / off, the countdown (<strong>Area seconds</strong>, 0 = instant), how long the allies' invite box stays, the cooldown and how far from the player the area may be.</li>
+      <li><strong>Size</strong>: the start size, and if players may change it between a minimum and a maximum.</li>
+      <li><strong>Who goes</strong>: maximum players and dinos, and whether tribe dinos and allies go too.</li>
+    </ul>
+    </section>
+    <section class="sec" id="restrictions">
+    <h2>Restrictions</h2>
+<figure><a href="../img/a06-restrictions.webp"><img src="../img/a06-restrictions.webp" alt="Admin: Restrictions" width="948" height="695" loading="lazy"></a><figcaption>Zones, pad placing, combat and Back to last location.</figcaption></figure>
+    <ul>
+      <li><strong>Zones</strong>: the teleports ticked below cannot be used in caves and / or in no-build zones.</li>
+      <li><strong>Placing pads</strong>: the distance to structures of other tribes and to obelisks (allies are not counted), and the steepest ground a pad may stand on.</li>
+      <li><strong>Blocked in combat</strong>: choose which teleports wait while a player is in combat (window, beams, area, bubble, Back to last location, a hit on the ridden dino) and for how many seconds.</li>
+      <li><strong>Back to last location</strong>: do not take players back to a saved place near a living boss or in a cave.</li>
+    </ul>
+    </section>
+    <section class="sec" id="dinosettings">
+    <h2>Dinos</h2>
+<figure><a href="../img/a07-dinos.webp"><img src="../img/a07-dinos.webp" alt="Admin: Dinos" width="948" height="695" loading="lazy"></a><figcaption>Riding, calling and sending dinos.</figcaption></figure>
+    <ul>
+      <li><strong>Allow teleport while riding</strong>. Off: riders must dismount, and the pad dino options are hidden.</li>
+      <li><strong>Dino calling</strong> (Bring) and <strong>Dino send</strong>, a block for dinos in combat and their cooldown.</li>
+      <li><strong>Teleport to dinos</strong> and the distance under which dinos are not listed.</li>
+    </ul>
+    </section>
+    <section class="sec" id="dinotypes">
+    <h2>Dino types</h2>
+<figure><a href="../img/a08-dino-types.webp"><img src="../img/a08-dino-types.webp" alt="Admin: Dino types" width="948" height="695" loading="lazy"></a><figcaption>Click a type to allow or block it.</figcaption></figure>
+    <p>Green = allowed: this type can teleport while ridden and in a bubble or area teleport. Red = blocked. Click a type to switch it; it applies at once. Search and filter with <strong>All / Allowed / Blocked</strong>. Admins are never blocked.</p>
+    </section>
+    <section class="sec" id="crafting">
+    <h2>Crafting</h2>
+<figure><a href="../img/a09-crafting.webp"><img src="../img/a09-crafting.webp" alt="Admin: Crafting" width="948" height="695" loading="lazy"></a><figcaption>Resources and crafting place of the pad.</figcaption></figure>
+    <ul>
+      <li>Two pages: <strong>Pad</strong> and <strong>Remote</strong>.</li>
+      <li><strong>Show in the engram list</strong>: On = players learn it as an engram (with level and points). Off = it is hidden from the engrams and everybody crafts it at the crafting place.</li>
+      <li><strong>Resources</strong>: up to 4 resources with amounts. <strong>+ Add resource</strong> opens a picker with search and filters.</li>
+      <li><strong>Crafted at</strong>: the player inventory and / or crafting stations (<strong>+ Add station</strong>). With none selected it is <em>Not craftable anywhere</em>. A change of the crafting place reaches players when they rejoin.</li>
+    </ul>
+    </section>
+    <section class="sec" id="cluster">
+    <h2>Cluster</h2>
+<figure><a href="../img/a10-cluster.webp"><img src="../img/a10-cluster.webp" alt="Admin: Cluster, Nitrado" width="948" height="512" loading="lazy"></a><figcaption>Link the maps of a cluster rented at Nitrado.</figcaption></figure>
+    <ul>
+      <li><strong>Cluster sync</strong> (General tab): with <strong>Use cluster settings</strong> on, this map shares its admin settings with every map of the cluster; <strong>Check every</strong> sets how often it looks for settings saved on another map, and <strong>Fetch now</strong> looks at once. The servers need a <code>-clusterid</code> on their start line; without it the settings stay on this map.</li>
+      <li><strong>Nitrado</strong>: for a cluster rented at Nitrado. Paste a Nitrado long-life token and press <strong>Connect</strong>, then join each map of the cluster once. How to create the token: <a href="../../nitrado-link/">Link your Nitrado servers</a>.</li>
+      <li><strong>Test again</strong> checks the connection; <strong>Disconnect</strong> removes it.</li>
+      <li><strong>Compatibility mode</strong>: leave it off. Turn it on only if this map stops finding the other maps after an update; it applies to this map only.</li>
+      <li><strong>More accounts</strong>: only if some maps are rented on another Nitrado account; add one token per extra account.</li>
+    </ul>
+    </section>
+    <section class="sec" id="corpses">
+    <h2>Corpses</h2>
+<figure><a href="../img/a11-corpses.webp"><img src="../img/a11-corpses.webp" alt="Admin: Corpses, Left on bodies" width="948" height="695" loading="lazy"></a><figcaption>Left on bodies: items still on dead bodies of this map.</figcaption></figure>
+    <ul>
+      <li><strong>Left on bodies</strong>: items still on dead bodies on this map. Click a player, select items and give them back: they go into the player's vault, and a player online on this map gets them at once.</li>
+      <li><strong>Corpse items</strong>: the vault settings, including <strong>Require a tribe pad</strong> (on: the vault only works for tribes with a pad).</li>
+    </ul>
+    </section>
+    <section class="sec" id="diagnostics">
+    <h2>Diagnostics</h2>
+<figure><a href="../img/a12-diagnostics.webp"><img src="../img/a12-diagnostics.webp" alt="Admin: Diagnostics" width="948" height="695" loading="lazy"></a><figcaption>Saved diagnostics with Upload, Link and Delete.</figcaption></figure>
+    <ol class="steps">
+      <li>Press <strong>Create diagnostics</strong>. Up to 6 are kept; the oldest goes when a new one is made.</li>
+      <li>Press <strong>Upload</strong> on the record. The link appears in the <strong>Link</strong> box; press <strong>Copy</strong>.</li>
+      <li>Open a ticket on the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a> (Goblin Teleporter → #open-a-ticket → Bug report). Paste the link and describe what you did, what you expected and what happened.</li>
+    </ol>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>
