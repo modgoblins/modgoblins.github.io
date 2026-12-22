@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblin Backpack Admin guide — Mod Goblins Wiki</title>
+<meta name="description" content="Goblin Backpack admin guide: weight, spoiling, crafting, slots, BP MORTAR materials, the flashlight, cluster sync and diagnostics.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=9">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">All mods</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">All mods</a> / <a href="../">Goblin Backpack</a> / Admin guide</p>
+    <h1>Goblin Backpack — Admin guide</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#start">First steps</a></li>
+      <li><a href="#weight">Weight</a></li>
+      <li><a href="#spoil">Spoil</a></li>
+      <li><a href="#crafting">Crafting</a></li>
+      <li><a href="#backpack">Backpack</a></li>
+      <li><a href="#light">Light</a></li>
+      <li><a href="#cluster">Cluster</a></li>
+      <li><a href="#diagnostics">Diagnostics</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">Decide in game how the backpack works on your server: weight, spoiling, crafting, slots, the lantern and the cluster.</p>
+    </div>
+    <section class="sec" id="start">
+    <h2>First steps</h2>
+    <ol class="steps">
+      <li>As an ARK admin, hold your radial wheel key (<strong>R</strong>) and choose <strong>(Admin) Goblin Backpack</strong>. Only admins see it.</li>
+      <li>The admin window opens with the tabs <strong>Weight</strong>, <strong>Spoil</strong>, <strong>Crafting</strong>, <strong>Backpack</strong>, <strong>Light</strong>, <strong>Cluster</strong> and <strong>Diagnostics</strong>.</li>
+      <li>Change what you need and press <strong>Save</strong>. Changes apply to every player without a restart. <strong>Cancel</strong> throws them away; <strong>Restore defaults</strong> brings back the mod's defaults.</li>
+    </ol>
+    <p><strong>Important:</strong> out of the box no crafting place is selected, so only admins can hand out the backpack. Open <strong>Crafting</strong> → <strong>Crafted in</strong> and pick where your players may craft it.</p>
+    <p>Everything is set in game. There is nothing to edit in INI files.</p>
+    </section>
+    <section class="sec" id="weight">
+    <h2>Weight</h2>
+<figure><a href="../img/a01-weight.webp"><img src="../img/a01-weight.webp" alt="Admin: Weight" width="667" height="443" loading="lazy"></a><figcaption>Weight.</figcaption></figure>
+    <ul>
+      <li><strong>Weight reduction %</strong> (0 - 90, default 40): items inside the backpack weigh this much less.</li>
+      <li><strong>Backpack weight</strong> (0 - 100, default 10): the backpack's own weight.</li>
+    </ul>
+    </section>
+    <section class="sec" id="spoil">
+    <h2>Spoil</h2>
+<figure><a href="../img/a02-spoil.webp"><img src="../img/a02-spoil.webp" alt="Admin: Spoil" width="667" height="443" loading="lazy"></a><figcaption>Spoil.</figcaption></figure>
+    <ul>
+      <li><strong>Prevent spoiling</strong>: food in the backpack never spoils.</li>
+      <li><strong>Spoil time multiplier</strong> (1 - 1000, default 100): food in the backpack spoils this many times slower.</li>
+    </ul>
+    </section>
+    <section class="sec" id="crafting">
+    <h2>Crafting</h2>
+<figure><a href="../img/a03-crafting.webp"><img src="../img/a03-crafting.webp" alt="Admin: Crafting" width="667" height="443" loading="lazy"></a><figcaption>Crafting: the switches and the resources.</figcaption></figure><figure><a href="../img/a03b-crafting-crafted-in.webp"><img src="../img/a03b-crafting-crafted-in.webp" alt="Admin: Crafting, Crafted in" width="667" height="443" loading="lazy"></a><figcaption>Crafting, further down: the resources and Crafted in.</figcaption></figure>
+    <ul>
+      <li><strong>Crafting enabled</strong>: off = nobody can craft the backpack anywhere.</li>
+      <li><strong>Engram enabled</strong>: on = players learn the engram (level and points). Off = it is hidden from the engrams and every player can craft it at the place chosen below. Off by default.</li>
+      <li><strong>Resources</strong>: up to 4 resources with amounts (default Hide 30, Fiber 40, Polymer 10, Chitin 15).</li>
+      <li><strong>Crafted in</strong>: the <strong>Player inventory</strong> and / or crafting stations (<strong>+ Add station</strong>), vanilla or from other mods. With nothing selected, only admins can give it.</li>
+    </ul>
+    </section>
+    <section class="sec" id="backpack">
+    <h2>Backpack</h2>
+<figure><a href="../img/a04-backpack.webp"><img src="../img/a04-backpack.webp" alt="Admin: Backpack" width="667" height="443" loading="lazy"></a><figcaption>Backpack: slots and the BP MORTAR materials.</figcaption></figure>
+    <ul>
+      <li><strong>Slots</strong> (10 - 300, default 30). Lowering it never deletes items; a full backpack takes no new item.</li>
+      <li><strong>Mortar: Use player inventory</strong>: BP MORTAR takes missing materials from the player's inventory.</li>
+      <li><strong>Mortar: Use Dedicated Storage</strong>: BP MORTAR takes missing materials from the tribe's Dedicated Storages in range.</li>
+      <li><strong>Dedicated Storage range</strong> (5 - 100 m, default 30).</li>
+    </ul>
+    </section>
+    <section class="sec" id="light">
+    <h2>Light</h2>
+<figure><a href="../img/a05-light.webp"><img src="../img/a05-light.webp" alt="Admin: Light" width="667" height="443" loading="lazy"></a><figcaption>Light: the lantern's settings.</figcaption></figure>
+    <ul>
+      <li><strong>Flashlight enabled</strong>: off = no light and no key guide.</li>
+      <li><strong>Range</strong> (5 - 60 m, default 20), <strong>Brightness</strong> (500 - 20000, default 5000) and <strong>Cone angle</strong> (10 - 60, default 30).</li>
+      <li><strong>Color</strong>: White, Warm, Cold, Red or Green.</li>
+      <li><strong>Cast shadows</strong>: off by default.</li>
+    </ul>
+    </section>
+    <section class="sec" id="cluster">
+    <h2>Cluster</h2>
+<figure><a href="../img/a06-cluster.webp"><img src="../img/a06-cluster.webp" alt="Admin: Cluster sync" width="667" height="443" loading="lazy"></a><figcaption>Cluster sync.</figcaption></figure>
+    <ul>
+      <li><strong>Use cluster settings</strong>: every map of the cluster shares these admin settings. Off = the settings stay on this map.</li>
+      <li><strong>Check every</strong> (1 - 60 minutes): how often a map looks for settings saved on another map. <strong>Fetch now</strong> looks at once.</li>
+      <li>The servers need a <code>-clusterid</code> on their start line. Without it the window says that cluster sync is off and the settings stay on this map.</li>
+    </ul>
+    </section>
+    <section class="sec" id="diagnostics">
+    <h2>Diagnostics</h2>
+<figure><a href="../img/a07-diagnostics.webp"><img src="../img/a07-diagnostics.webp" alt="Admin: Diagnostics" width="667" height="443" loading="lazy"></a><figcaption>Diagnostics: create, saved diagnostics, link and Discord.</figcaption></figure>
+    <ol class="steps">
+      <li>Right after a problem, press <strong>Create diagnostics</strong>. Up to 6 are kept on the server; the oldest goes when a new one is made.</li>
+      <li>Under <strong>Saved diagnostics</strong>, press <strong>LINK</strong> on the row. The link appears in the <strong>Link</strong> box; press <strong>Copy</strong>.</li>
+      <li>Open a ticket in the Goblin Backpack area of the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a> (<strong>#open-a-ticket</strong>, <strong>Bug report</strong>). Paste the link and describe what you did, what you expected and what happened.</li>
+    </ol>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>
