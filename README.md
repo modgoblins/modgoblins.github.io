@@ -16,7 +16,6 @@ assets/mg-icon.png, mg-logo.webp, favicon.png   brand images
 Mod folders: `goblin-item-migration` (Goblin Item Migration).
 
 Only Goblin mods (product name "Goblin ...") get a card on the home page. New Life and other-brand variants are not listed.
-`NL-cluster-market` stays online unlisted (the published mod's CurseForge page links to it); it is replaced when Goblin Cluster Market arrives.
 
 ## Adding a mod
 
