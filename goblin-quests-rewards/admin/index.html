@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goblin Quests &amp; Rewards Admin guide — Mod Goblins Wiki</title>
-<meta name="description" content="Goblin Quests & Rewards admin guide: settings, quests, rewards, achievements, events, leaderboard tools, announcements, Discord, seasons, cluster and diagnostics.">
+<meta name="description" content="Goblin Quests & Rewards admin guide: settings, quests, rewards, achievements, events, leaderboard tools, cluster, announcements, Discord, seasons and diagnostics.">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=10">
 </head>
@@ -39,9 +39,9 @@
       <li><a href="#achievements">Achievements</a></li>
       <li><a href="#events">Events</a></li>
       <li><a href="#leaderboard">Leaderboard tools</a></li>
+      <li><a href="#cluster">Cluster</a></li>
       <li><a href="#announcements">Announcements and Discord</a></li>
       <li><a href="#season">Season</a></li>
-      <li><a href="#cluster">Cluster</a></li>
       <li><a href="#diagnostics">Diagnostics</a></li>
       </ol>
       </div>
@@ -54,15 +54,15 @@
     <h2>First steps</h2>
     <ol class="steps">
       <li>As an ARK admin, hold your radial wheel key (<strong>R</strong>) and choose <strong>(Admin) Goblin Quests</strong>. Only admins see it.</li>
-      <li>The admin window has the tabs <strong>General</strong>, <strong>Quests</strong>, <strong>Achievements</strong>, <strong>Events</strong>, <strong>Leaderboard</strong>, <strong>Cluster</strong>, <strong>Diagnostics</strong>, <strong>Announcements</strong> and <strong>Season</strong>.</li>
-      <li>On the settings tabs (General, Cluster, Diagnostics, Announcements) change what you need and press <strong>Save</strong>. <strong>Cancel</strong> throws the changes away; <strong>Restore defaults</strong> brings back the mod's settings (your quests, achievements and events stay).</li>
+      <li>The admin window has the tabs <strong>General</strong>, <strong>Quests</strong>, <strong>Achievements</strong>, <strong>Events</strong>, <strong>Leaderboard</strong>, <strong>Cluster</strong>, <strong>Announcements</strong>, <strong>Season</strong> and <strong>Diagnostics</strong>.</li>
+      <li>On the settings tabs (General, Cluster, Announcements) change what you need and press <strong>Save</strong>. <strong>Cancel</strong> throws the changes away; <strong>Restore defaults</strong> brings back the mod's settings (your quests, achievements and events stay).</li>
       <li>Quests, achievements, events and seasons have their own save button in their form.</li>
     </ol>
     <p>Changes apply to every player at once, without a restart. Everything is set in game; there is nothing to edit in INI files.</p>
     </section>
     <section class="sec" id="general">
     <h2>General</h2>
-<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="1076" height="673" loading="lazy"></a><figcaption>General.</figcaption></figure>
+<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="1076" height="672" loading="lazy"></a><figcaption>General.</figcaption></figure>
     <ul>
       <li><strong>Quests enabled</strong>: off = no quests are offered and no progress is counted.</li>
       <li><strong>Daily quests</strong> / <strong>Weekly quests</strong>: switch each kind on or off.</li>
@@ -75,7 +75,7 @@
     </section>
     <section class="sec" id="quests">
     <h2>Quests</h2>
-<figure><a href="../img/a02-quests.webp"><img src="../img/a02-quests.webp" alt="Admin: Quests" width="1076" height="673" loading="lazy"></a><figcaption>Quests: the list on the left, the chosen quest on the right.</figcaption></figure>
+<figure><a href="../img/a02-quests.webp"><img src="../img/a02-quests.webp" alt="Admin: Quests" width="1076" height="672" loading="lazy"></a><figcaption>Quests: the list on the left, the chosen quest on the right.</figcaption></figure>
     <ul>
       <li>Press <strong>NEW QUEST</strong> or choose a quest from the list.</li>
       <li><strong>Type</strong>: <strong>Daily</strong>, <strong>Weekly</strong> or <strong>Custom</strong>. Custom quests do not reset; players see them as <strong>Special</strong>. <strong>Enabled</strong> switches the quest on or off.</li>
@@ -98,11 +98,21 @@
     </section>
     <section class="sec" id="achievements">
     <h2>Achievements</h2>
-<figure><a href="../img/a04-achievements.webp"><img src="../img/a04-achievements.webp" alt="Admin: Achievements" width="1076" height="673" loading="lazy"></a><figcaption>Achievements: the categories on the left, the chosen achievement on the right.</figcaption></figure><figure><a href="../img/a04b-bulk-create.webp"><img src="../img/a04b-bulk-create.webp" alt="Admin: bulk create" width="807" height="570" loading="lazy"></a><figcaption>Bulk create: every item or creature you click becomes an achievement.</figcaption></figure>
+<figure><a href="../img/a04-achievements.webp"><img src="../img/a04-achievements.webp" alt="Admin: Achievements" width="1076" height="672" loading="lazy"></a><figcaption>Achievements: the categories on the left, the chosen achievement on the right.</figcaption></figure><figure><a href="../img/a04b-bulk-create.webp"><img src="../img/a04b-bulk-create.webp" alt="Admin: bulk create" width="807" height="570" loading="lazy"></a><figcaption>Bulk create: every item or creature you click becomes an achievement.</figcaption></figure><figure><a href="../img/a04c-conditions.webp"><img src="../img/a04c-conditions.webp" alt="Admin: Condition list" width="1076" height="672" loading="lazy"></a><figcaption>The Condition list shows the conditions of the chosen category (here Survivor, with Reach tier chosen).</figcaption></figure><figure><a href="../img/a04d-reach-place.webp"><img src="../img/a04d-reach-place.webp" alt="Admin: Reach place" width="1076" height="672" loading="lazy"></a><figcaption>Reach place: Target "Lat, Lon" and Radius; USE MY POSITION fills them where you stand.</figcaption></figure><figure><a href="../img/a04e-ascend.webp"><img src="../img/a04e-ascend.webp" alt="Admin: Ascend" width="1076" height="672" loading="lazy"></a><figcaption>Ascend: Target Alpha with Count different on, so each map counts once.</figcaption></figure><figure><a href="../img/a04f-count-different.webp"><img src="../img/a04f-count-different.webp" alt="Admin: Notes on maps" width="1076" height="672" loading="lazy"></a><figcaption>Notes on maps with Count different: each map where the player found Explorer Notes counts once.</figcaption></figure>
     <ul>
       <li>The list is grouped by category. Tick or untick an achievement to switch it on or off; <strong>All</strong> does the whole category; <strong>+</strong> adds a new one to it.</li>
       <li>Drag a row by its handle to change the order or move it to another category. Players see the same order.</li>
-      <li><strong>Title</strong>, <strong>Description</strong>, <strong>Category</strong>, <strong>Condition</strong> and <strong>Target</strong> work like in quests.</li>
+      <li><strong>Title</strong>, <strong>Description</strong>, <strong>Category</strong>, <strong>Condition</strong> and <strong>Target</strong> work like in quests. The <strong>Condition</strong> list shows the conditions that fit the chosen category.</li>
+      <li><strong>Count different</strong>: on = only different targets count, each one once (for example each map once); off = every time counts.</li>
+      <li>Achievement conditions besides the quest ones:
+        <ul>
+          <li><strong>Reach place</strong>: Target is <em>Lat, Lon</em> as on the GPS and <strong>Radius</strong> is in the same units. <strong>USE MY POSITION</strong> fills it where you stand. It counts when the player comes within the radius.</li>
+          <li><strong>Reach tier</strong>: Target is an engram tier (for example <em>Metal</em>; <strong>CHOOSE</strong> picks it). It counts when the player learns that tier.</li>
+          <li><strong>Ascend</strong>: Target <em>Gamma</em>, <em>Beta</em> or <em>Alpha</em>. It counts when the player ascends on that difficulty; with Count different, each map once.</li>
+          <li><strong>Explorer notes</strong>: the share (%) of a map's Explorer Notes the player has found.</li>
+          <li><strong>Notes on maps</strong>: the maps where the player has found Explorer Notes (use Count different).</li>
+        </ul>
+      </li>
       <li><strong>Tiers</strong>: each tier has a <strong>Count</strong>, <strong>Points</strong> and its own <strong>Rewards</strong>. <strong>+ ADD TIER</strong> adds one (up to V).</li>
       <li><strong>GENERATE TIERS</strong> fills the next tiers from tier I: each tier gets its count, points, reward amounts and creature levels times the <strong>Multiplier</strong>, and the item quality one step higher.</li>
       <li><strong>Bulk create</strong>: choose many items or creatures at once; each one becomes an achievement and you can edit its title before you press <strong>CREATE</strong>.</li>
@@ -111,7 +121,7 @@
     </section>
     <section class="sec" id="events">
     <h2>Events</h2>
-<figure><a href="../img/a05-events.webp"><img src="../img/a05-events.webp" alt="Admin: Events" width="1076" height="673" loading="lazy"></a><figcaption>Events: When and who, What counts; the rules are further down.</figcaption></figure>
+<figure><a href="../img/a05-events.webp"><img src="../img/a05-events.webp" alt="Admin: Events" width="1076" height="672" loading="lazy"></a><figcaption>Events: When and who, What counts; the rules are further down.</figcaption></figure>
     <ul>
       <li>Press <strong>NEW EVENT</strong> or choose one from the list.</li>
       <li><strong>When and who</strong>: <strong>Schedule</strong> <em>Every week</em> (a new round starts at the weekly reset) or <em>Dates</em>; <strong>Who</strong> <em>Players</em> or <em>Tribes</em>; <strong>Maps</strong> <em>All maps</em> (every linked map counts) or <em>This map only</em>.</li>
@@ -122,7 +132,7 @@
     </section>
     <section class="sec" id="leaderboard">
     <h2>Leaderboard tools</h2>
-<figure><a href="../img/a06-leaderboard.webp"><img src="../img/a06-leaderboard.webp" alt="Admin: Leaderboard tools" width="1076" height="576" loading="lazy"></a><figcaption>Leaderboard: find a player, see their points, adjust them or hide the player.</figcaption></figure>
+<figure><a href="../img/a06-leaderboard.webp"><img src="../img/a06-leaderboard.webp" alt="Admin: Leaderboard tools" width="1076" height="576" loading="lazy"></a><figcaption>Leaderboard: find a player, see their points, adjust them or hide the player. The change log is below.</figcaption></figure>
     <ul>
       <li><strong>Players on this map</strong>: type in the search box; the list narrows as you type. Choose a player.</li>
       <li>On the right: the player's tribe, points this week, this month and all time, their counts and where their points came from.</li>
@@ -131,9 +141,18 @@
       <li>The <strong>Change log</strong> at the bottom lists who changed what, newest first.</li>
     </ul>
     </section>
+    <section class="sec" id="cluster">
+    <h2>Cluster</h2>
+<figure><a href="../img/a07-cluster-sync.webp"><img src="../img/a07-cluster-sync.webp" alt="Admin: Cluster sync" width="1076" height="245" loading="lazy"></a><figcaption>Cluster → Cluster sync.</figcaption></figure><figure><a href="../img/a07b-link-maps.webp"><img src="../img/a07b-link-maps.webp" alt="Admin: Link maps" width="1076" height="353" loading="lazy"></a><figcaption>Cluster → Link maps.</figcaption></figure><figure><a href="../img/a07c-nitrado.webp"><img src="../img/a07c-nitrado.webp" alt="Admin: Nitrado" width="1076" height="427" loading="lazy"></a><figcaption>Cluster → Nitrado.</figcaption></figure>
+    <ul>
+      <li><strong>Cluster sync</strong>: servers started with a <code>-clusterid</code> share the settings and progress through the cluster. Without it the window says that cluster sync is off and <em>Shared progress: none - this map only</em>.</li>
+      <li><strong>Link maps</strong>: maps of a cluster that do not share a cluster folder (for example at Nitrado) can still share the quests, achievements and progress. Choose <strong>Auto</strong>, <strong>Nitrado</strong> or <strong>Off</strong>.</li>
+      <li><strong>Nitrado</strong>: paste a Nitrado token once and press <strong>Connect</strong>, then <strong>Scan</strong>. How to get the token: <a href="../../nitrado-link/">Link your Nitrado maps</a>.</li>
+    </ul>
+    </section>
     <section class="sec" id="announcements">
     <h2>Announcements and Discord</h2>
-<figure><a href="../img/a09-announcements.webp"><img src="../img/a09-announcements.webp" alt="Admin: Announcements" width="1076" height="673" loading="lazy"></a><figcaption>Announcements: which cards players get.</figcaption></figure><figure><a href="../img/a09b-discord.webp"><img src="../img/a09b-discord.webp" alt="Admin: Discord" width="1076" height="457" loading="lazy"></a><figcaption>Announcements → Discord.</figcaption></figure>
+<figure><a href="../img/a09-announcements.webp"><img src="../img/a09-announcements.webp" alt="Admin: Announcements" width="1076" height="672" loading="lazy"></a><figcaption>Announcements: which cards players get.</figcaption></figure><figure><a href="../img/a09b-discord.webp"><img src="../img/a09b-discord.webp" alt="Admin: Discord" width="1076" height="457" loading="lazy"></a><figcaption>Announcements → Discord.</figcaption></figure>
     <ul>
       <li><strong>Announcements</strong>: off = no announcement cards and no Discord messages.</li>
       <li><strong>Leaderboard leader changes</strong>: a card when a chosen table has a new leader this week; choose the tables below. <strong>Minutes between leader cards</strong> (5 - 1440, default 30) stops spam.</li>
@@ -144,7 +163,7 @@
     </section>
     <section class="sec" id="season">
     <h2>Season</h2>
-<figure><a href="../img/a10-season-current.webp"><img src="../img/a10-season-current.webp" alt="Admin: Current season" width="1076" height="673" loading="lazy"></a><figcaption>Season → Current season.</figcaption></figure><figure><a href="../img/a10b-season-next.webp"><img src="../img/a10b-season-next.webp" alt="Admin: Next season" width="1076" height="673" loading="lazy"></a><figcaption>Season → Next season: plan the next one; it starts by itself when the current one ends.</figcaption></figure>
+<figure><a href="../img/a10-season-current.webp"><img src="../img/a10-season-current.webp" alt="Admin: Current season" width="1076" height="672" loading="lazy"></a><figcaption>Season → Current season.</figcaption></figure><figure><a href="../img/a10b-season-next.webp"><img src="../img/a10b-season-next.webp" alt="Admin: Next season" width="1076" height="672" loading="lazy"></a><figcaption>Season → Next season: plan the next one; it starts by itself when the current one ends.</figcaption></figure>
     <ul>
       <li>A season counts every table from its start to its end (UTC). Players see it as <strong>This season</strong> on the leaderboard.</li>
       <li>Set the <strong>Name</strong>, <strong>Start</strong> and <strong>End</strong> (YYYY-MM-DD HH:MM, UTC), what it is <strong>Ranked by</strong> (Points, Quests, Tames, Crafts, PvP kills, Bosses) and <strong>Who</strong> (Players or Tribes).</li>
@@ -152,15 +171,6 @@
       <li>When the season ends, the places are paid once; the players take the rewards in the player window.</li>
       <li><strong>START NOW</strong> / <strong>END NOW</strong> start or end the season at once; <strong>SAVE SEASON</strong> saves it.</li>
       <li><strong>Next season</strong>: plan the next season ahead. It starts on its own date after the current one ends.</li>
-    </ul>
-    </section>
-    <section class="sec" id="cluster">
-    <h2>Cluster</h2>
-<figure><a href="../img/a07-cluster-sync.webp"><img src="../img/a07-cluster-sync.webp" alt="Admin: Cluster sync" width="1076" height="245" loading="lazy"></a><figcaption>Cluster → Cluster sync.</figcaption></figure><figure><a href="../img/a07b-link-maps.webp"><img src="../img/a07b-link-maps.webp" alt="Admin: Link maps" width="1076" height="353" loading="lazy"></a><figcaption>Cluster → Link maps.</figcaption></figure><figure><a href="../img/a07c-nitrado.webp"><img src="../img/a07c-nitrado.webp" alt="Admin: Nitrado" width="1076" height="427" loading="lazy"></a><figcaption>Cluster → Nitrado.</figcaption></figure>
-    <ul>
-      <li><strong>Cluster sync</strong>: servers started with a <code>-clusterid</code> share the settings and progress through the cluster. Without it the window says that cluster sync is off and everything stays on this map.</li>
-      <li><strong>Link maps</strong>: maps of a cluster that do not share a cluster folder (for example at Nitrado) can still share the quests, achievements and progress. Choose <strong>Auto</strong>, <strong>Nitrado</strong> or <strong>Off</strong>.</li>
-      <li><strong>Nitrado</strong>: paste a Nitrado token once and press <strong>Connect</strong>, then <strong>Scan</strong>. How to get the token: <a href="../../nitrado-link/">Link your Nitrado maps</a>.</li>
     </ul>
     </section>
     <section class="sec" id="diagnostics">
