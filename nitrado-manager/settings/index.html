@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitrado Manager Settings and game editors — Mod Goblins Wiki</title>
+<meta name="description" content="Nitrado Manager guide: server settings, CurseForge mods, shared settings and the ARK game editors for stack sizes, engrams, breeding, stats and crates.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=10">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">Mods &amp; apps</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">Mods &amp; apps</a> / <a href="../">Nitrado Manager</a> / Settings and game editors</p>
+    <h1>Nitrado Manager — Settings and game editors</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#settings">Server settings</a></li>
+      <li><a href="#mods">Find and add mods</a></li>
+      <li><a href="#shared">Shared settings</a></li>
+      <li><a href="#editors">Game editors: before you start</a></li>
+      <li><a href="#calculators">Calculators</a></li>
+      <li><a href="#stacks">Stack sizes and engrams</a></li>
+      <li><a href="#breeding">Breeding and stats</a></li>
+      <li><a href="#crates">Crate contents</a></li>
+      <li><a href="#help">Questions and troubleshooting</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">Change how your servers play: settings, mods and, for ARK, the game file itself. Needs version 0.5.0 or newer.</p>
+    </div>
+    <section class="sec" id="settings">
+    <h2>Server settings</h2>
+    <figure><a href="img/settings.webp"><img src="img/settings.webp" alt="The Settings tab of an ARK server" width="1440" height="900" loading="lazy"></a><figcaption>The Settings tab: clear names, a short explanation and the recommended range.</figcaption></figure>
+    <p>Open a server and choose <strong>Settings</strong>. The groups are on the left; the search box looks in names, descriptions and values.</p>
+    <ul>
+      <li>Every known setting has a clear name and a short explanation. These explanations are written for ARK; other games show the setting names.</li>
+      <li>Settings with fixed choices have a list to pick from.</li>
+      <li>If a number is outside the recommended range you see a warning. You can still save it.</li>
+      <li><strong>Only changed</strong> shows the settings that differ from the default. The arrow next to a setting puts it back to the default.</li>
+      <li><strong>Show raw names</strong> shows the names used in the game files.</li>
+    </ul>
+    <h3>Save</h3>
+    <ol class="steps">
+      <li>Change the values, then press <strong>Review and save</strong>.</li>
+      <li>Check the old and new values and confirm. The app takes a snapshot of the current settings first.</li>
+      <li>The app reads the settings back from the server and tells you if one was not saved.</li>
+      <li>Restart the server. Most settings take effect after a restart.</li>
+    </ol>
+    <p>To go back, open <strong>Snapshots</strong> and restore an earlier one.</p>
+    </section>
+    <section class="sec" id="mods">
+    <h2>Find and add mods</h2>
+    <figure><a href="img/mod-search.webp"><img src="img/mod-search.webp" alt="The Add mods window with a list of mods" width="1032" height="872" loading="lazy"></a><figcaption>Add mods: search, sort and filter. (Example mods.)</figcaption></figure>
+    <p>For ARK: Survival Ascended, open the <strong>Mods</strong> tab and press <strong>Add mods</strong>. There are three ways to add a mod:</p>
+    <ul>
+      <li><strong>Search and select:</strong> search CurseForge by name, sort the list and pick a category.</li>
+      <li><strong>Link or ID:</strong> paste CurseForge links or project IDs, several at once if you like, and press <strong>Find</strong>.</li>
+      <li><strong>Modded maps:</strong> pick one of the maps that Nitrado offers and press <strong>Use this map</strong>.</li>
+    </ul>
+    <figure><a href="img/mod-link.webp"><img src="img/mod-link.webp" alt="The Link or ID tab" width="1032" height="497" loading="lazy"></a><figcaption>Link or ID: the project ID is on the right side of the mod page on CurseForge.</figcaption></figure>
+    <p>Add your selection to the top or the end of the list. Mods at the top load first. Then press <strong>Save to server</strong> and restart the server.</p>
+    <figure><a href="img/modded-maps.webp"><img src="img/modded-maps.webp" alt="The Modded maps tab" width="1032" height="477" loading="lazy"></a><figcaption>Modded maps. (Example maps.)</figcaption></figure>
+    <div class="note"><p>When the map changes, players start over on the new map. The save of the old map is not deleted. Make a backup first.</p></div>
+    </section>
+    <section class="sec" id="shared">
+    <h2>Shared settings</h2>
+    <figure><a href="img/shared-table.webp"><img src="img/shared-table.webp" alt="A shared settings group with two servers" width="1440" height="900" loading="lazy"></a><figcaption>One group, two servers: the event server has its own XP value.</figcaption></figure>
+    <p><strong>Shared settings</strong> in the menu keeps the same settings on several servers that run the same game. A server can have its own value where you need it.</p>
+    <ol class="steps">
+      <li>Press <strong>New group</strong>, enter a name and select the servers. This changes nothing on the servers yet.</li>
+      <li>Choose the settings to share. The base values come from the server you pick in the window.</li>
+      <li>Click a row to change the base value, or press <strong>Set a value for this server only</strong>.</li>
+      <li>Press <strong>Save group</strong> to keep the group.</li>
+      <li>Press <strong>Apply to servers</strong>, check the list of changes and confirm.</li>
+      <li>Restart the servers.</li>
+    </ol>
+    <figure><a href="img/shared-create.webp"><img src="img/shared-create.webp" alt="The New shared settings group window" width="612" height="456" loading="lazy"></a><figcaption>A new group.</figcaption></figure>
+    <figure><a href="img/shared-choose.webp"><img src="img/shared-choose.webp" alt="The Choose the settings to share window" width="1032" height="744" loading="lazy"></a><figcaption>Choose the settings to share.</figcaption></figure>
+    <figure><a href="img/shared-edit.webp"><img src="img/shared-edit.webp" alt="Editing one shared setting" width="1032" height="485" loading="lazy"></a><figcaption>The base value, and a different value for the event server only.</figcaption></figure>
+    <figure><a href="img/shared-apply.webp"><img src="img/shared-apply.webp" alt="The Apply to servers window" width="1032" height="450" loading="lazy"></a><figcaption>Apply to servers: old and new values, per server.</figcaption></figure>
+    <p>A yellow value in the table means that the server has something else right now. Passwords, server names, maps and ports cannot be shared. Deleting a group does not change the servers.</p>
+    </section>
+    <section class="sec" id="editors">
+    <h2>Game editors: before you start</h2>
+    <figure><a href="img/review-save.webp"><img src="img/review-save.webp" alt="The Confirm changes window" width="1032" height="538" loading="lazy"></a><figcaption>Every changed line is shown before it is saved.</figcaption></figure>
+    <p>ARK servers have a <strong>Game editors</strong> tab. It changes the game file <code>Game.ini</code> for you, so you do not write any lines by hand.</p>
+    <h3>Expert mode</h3>
+    <p>Nitrado can rebuild <code>Game.ini</code> from its own web panel and remove your changes. If the app shows that expert mode is off, press <strong>Turn on expert mode</strong>. With expert mode on, some changes in the <strong>Settings</strong> tab may no longer reach the game file.</p>
+    <h3>Save safely</h3>
+    <ol class="steps">
+      <li>Make your changes. They stay a draft until you save.</li>
+      <li><strong>Stop the server.</strong> A running game may overwrite the file when it shuts down.</li>
+      <li>Press <strong>Review and save</strong>, check the lines and press <strong>Back up and save</strong>.</li>
+      <li>Start the server and check the result in the game.</li>
+    </ol>
+    <p>Before saving, the app puts a dated copy next to the file, for example <code>Game.ini.20261222-143000.bak</code>. After saving it reads the file back to check it. To go back, open the copy in the <strong>Files</strong> tab and put its text into <code>Game.ini</code>.</p>
+    <div class="note"><p>Try a small change first, on a server that is not important.</p></div>
+    </section>
+    <section class="sec" id="calculators">
+    <h2>Calculators</h2>
+    <figure><a href="img/calculators.webp"><img src="img/calculators.webp" alt="The Calculators page" width="1440" height="900" loading="lazy"></a><figcaption>Enter the time you want; the app works out the multiplier.</figcaption></figure>
+    <ul>
+      <li><strong>Day and night length:</strong> how many real minutes the day and the night should last.</li>
+      <li><strong>Spoil and decay time:</strong> how long food, dropped items, corpses and structures should last. Write times like <code>1d 2h 30m</code>.</li>
+      <li><strong>Harvesting:</strong> the general harvest rate, and extra multipliers for single resources.</li>
+    </ul>
+    <p>Press <strong>Add to draft</strong> to use a result, then review and save.</p>
+    <div class="note"><p>The times are approximate and can differ a little by map.</p></div>
+    </section>
+    <section class="sec" id="stacks">
+    <h2>Stack sizes and engrams</h2>
+    <h3>Stack size</h3>
+    <figure><a href="img/stack-size.webp"><img src="img/stack-size.webp" alt="The Stack size page" width="1440" height="900" loading="lazy"></a><figcaption>The general multiplier, and a stack size per item.</figcaption></figure>
+    <p>Set one multiplier for everything, or press <strong>Add item</strong> to choose the stack size of single items. Items you do not add keep the normal size.</p>
+    <figure><a href="img/item-picker.webp"><img src="img/item-picker.webp" alt="Choosing items" width="1032" height="721" loading="lazy"></a><figcaption>Search by name. For an item from a mod, type its full class name.</figcaption></figure>
+    <h3>Engrams</h3>
+    <figure><a href="img/engrams.webp"><img src="img/engrams.webp" alt="The Engrams page" width="1440" height="900" loading="lazy"></a><figcaption>Engrams: hide them, or change their level and points.</figcaption></figure>
+    <p>Hide an engram, change its level or point cost, let players learn it automatically at a level, or remove the need to learn another engram first. Empty fields use the value of the game.</p>
+    </section>
+    <section class="sec" id="breeding">
+    <h2>Breeding and stats</h2>
+    <h3>Breeding</h3>
+    <figure><a href="img/breeding.webp"><img src="img/breeding.webp" alt="The Breeding page" width="1440" height="900" loading="lazy"></a><figcaption>What your settings mean for each dino.</figcaption></figure>
+    <p>The table shows how long incubation and growing take with your settings, how often a baby needs care and how much imprint you can reach. It updates while you change the values. The app can also suggest an imprint interval for the number of cares you want.</p>
+    <h3>Stat multipliers</h3>
+    <figure><a href="img/stat-multipliers.webp"><img src="img/stat-multipliers.webp" alt="The Stat multipliers page" width="1440" height="900" loading="lazy"></a><figcaption>Multipliers per level for players, wild dinos and tamed dinos.</figcaption></figure>
+    <p>An empty box is the normal value of the game. With 2, that stat grows twice as fast per level. For tamed dinos the normal value is below 1, so start with small changes.</p>
+    <div class="note"><p>Times and percentages are approximate. Test with a baby on your server.</p></div>
+    </section>
+    <section class="sec" id="crates">
+    <h2>Crate contents</h2>
+    <figure><a href="img/crate-contents.webp"><img src="img/crate-contents.webp" alt="The Crate contents page" width="1440" height="900" loading="lazy"></a><figcaption>One crate with one set of items.</figcaption></figure>
+    <ol class="steps">
+      <li>Press <strong>Add crate</strong> and choose a supply crate, cave crate or boss crate.</li>
+      <li>Press <strong>Add set</strong> and add items to it.</li>
+      <li>Set the chance, amount, quality and blueprint chance of each item.</li>
+      <li>Use <strong>Copy to other crates</strong> to give more crates the same contents.</li>
+    </ol>
+    <p>A crate you add here is filled only from your list. Turn on <strong>Add to the game’s own loot</strong> to keep the normal contents as well. <strong>Reset to normal</strong> removes your changes for that crate. Crates you do not add stay as they are.</p>
+    </section>
+    <section class="sec" id="help">
+    <h2>Questions and troubleshooting</h2>
+    <h3>I cannot see these pages.</h3>
+    <p>Your owner decides what you may see. The Game editors and Settings tabs need <strong>View settings</strong>, Shared settings needs <strong>Change settings and presets</strong>, and adding mods needs <strong>Change mods</strong>. To change <code>Game.ini</code> you also need the permissions to view and edit files.</p>
+    <h3>My change is not in the game.</h3>
+    <p>Restart the server first. If you used the Game editors, check that expert mode is on, open the tab again and see whether your change is still there. If it is gone, stop the server before you save it again.</p>
+    <h3>Game.ini was not found.</h3>
+    <p>Start and stop the server once so that the game creates its files, then try again.</p>
+    <h3>The mod search does not work.</h3>
+    <p>Wait a few minutes and try again, or add the mod by its project ID under <strong>Link or ID</strong>.</p>
+    <h3>Someone changed the file while I was editing.</h3>
+    <p>The app puts your changes on top of the new file and asks you to review them again.</p>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/zoom.js?v=1"></script>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>
