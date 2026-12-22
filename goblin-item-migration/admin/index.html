@@ -59,7 +59,7 @@
       <li><strong>Start</strong> the migration. The server collects their items, removes them from the map and stores them.</li>
       <li><strong>Give</strong> the box to its owner. They place it on any map of the cluster and take their items out.</li>
     </ol>
-    <p>The mod needs no setup. Install it on every map of the cluster. Maps that share the same <code>-clusterid</code> and cluster folder share boxes, stored items and settings. A single server works the same way.</p>
+    <p>Install the mod on every map of the cluster. Maps that share the same <code>-clusterid</code> and cluster folder share boxes, stored items and settings with no setup. A single server works the same way. Hosts where every map runs on its own machine (for example Nitrado) link the maps in <a href="#sharing">Settings › Sharing</a>.</p>
     <div class="note"><p>Do the migration on the map the items are on. The box can then be given and placed on any map.</p></div>
     </section>
     <section class="sec" id="open">
@@ -73,8 +73,9 @@
     </section>
     <section class="sec" id="players">
     <h2>Players</h2>
-    <figure><a href="../img/admin-players.webp"><img src="../img/admin-players.webp" alt="The Players tab" width="1633" height="1206" loading="lazy"></a><figcaption>Players: everyone known in the cluster.</figcaption></figure>
-    <p>Every player known in the cluster, online or offline. Type in the search box to filter, or choose All, Online or Offline. Each row shows the account ID and the player's characters with their maps.</p>
+    <figure><a href="../img/admin-players.webp"><img src="../img/admin-players.webp" alt="The Players tab" width="947" height="708" loading="lazy"></a><figcaption>Players: everyone known in the cluster, one row per player. A green dot means online.</figcaption></figure>
+    <p>Every player known in the cluster, online or offline, in one list. Type in the search box to filter, or choose All, Online or Offline. Each row shows the account ID and the player's characters on every map.</p>
+    <div class="note"><p>The red line under the title in these pictures comes from a test server where the maps are set to link through Nitrado but no token was given yet. It tells you where to look: <a href="#sharing">Settings › Sharing</a>.</p></div>
     <p>Click a player to open their page. It has four tabs:</p>
     <ul>
       <li><strong>Maps:</strong> one row per map the player has a character on, with the tribe and the role there. A tribe owner or a player without a tribe has a <strong>Scan</strong> button. A tribe member is migrated from the owner's page; the row tells you whose.</li>
@@ -153,7 +154,10 @@
     </section>
     <section class="sec" id="settings">
     <h2>Settings</h2>
-    <p>Settings apply to the whole cluster. Change the values and press <strong>Save</strong>. Leaving the tab with unsaved changes asks first.</p>
+    <p>The Settings tab has six pages: <strong>General</strong>, <strong>Sharing</strong>, <strong>Nitrado</strong>, <strong>Cloudflare D1</strong>, <strong>Supabase</strong> and <strong>Data</strong>.</p>
+    <h3 id="general">General</h3>
+    <figure><a href="../img/admin-settings-general.webp"><img src="../img/admin-settings-general.webp" alt="Settings, General page" width="947" height="708" loading="lazy"></a><figcaption>Settings › General: the box times on top.</figcaption></figure>
+    <p>General settings apply to the whole cluster. Change the values and press <strong>Save</strong>; <strong>Cancel</strong> brings back the saved values.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Setting</th><th>What it does</th></tr></thead>
       <tbody>
@@ -168,16 +172,66 @@
       <tr><td>Notify the player when a box arrives</td><td>A notice on the player's screen.</td></tr>
       <tr><td>Max waiting time for items without a box</td><td>Stored items whose box was never given are removed after this time.</td></tr>
       <tr><td>Log retention</td><td>Log lines older than this many days are removed. 0 = no day limit; the newest 5000 lines stay.</td></tr>
-      <tr><td>Stop Take all at the weight limit</td><td>Take all and Take category stop when the player cannot carry more. A single Take always takes.</td></tr>
+      <tr><td>Stop Take all at the weight limit</td><td>Take all and Take category stop when the player cannot carry more.</td></tr>
       <tr><td>Dedicated storage range</td><td>How far from the box Send to Dedicated Storage looks for the tribe's storages, in meters. 0 = no limit.</td></tr>
       <tr><td>Send to range</td><td>How far from the box Send to... looks for the tribe's structures, in meters. 0 = the whole map.</td></tr>
       <tr><td>Save the world after a migration</td><td>Saves the map right after the items left it, so a crash cannot bring them back. The server pauses for a moment.</td></tr>
       <tr><td>Keep cleared items</td><td>How long items removed with Clear box first can be restored.</td></tr>
       </tbody>
     </table></div>
-    <figure><a href="../img/admin-settings-1.webp"><img src="../img/admin-settings-1.webp" alt="Settings, first part" width="1633" height="1206" loading="lazy"></a><figcaption>Settings, part 1.</figcaption></figure>
-    <figure><a href="../img/admin-settings-2.webp"><img src="../img/admin-settings-2.webp" alt="Settings, second part" width="1633" height="1206" loading="lazy"></a><figcaption>Settings, part 2.</figcaption></figure>
-    <figure><a href="../img/admin-settings-3.webp"><img src="../img/admin-settings-3.webp" alt="Settings, third part" width="1633" height="1206" loading="lazy"></a><figcaption>Settings, part 3.</figcaption></figure>
+    <figure><a href="../img/admin-settings-general-c.webp"><img src="../img/admin-settings-general-c.webp" alt="Settings, General page, middle" width="947" height="708" loading="lazy"></a><figcaption>General, middle: weight limit, ranges, notices.</figcaption></figure>
+    <figure><a href="../img/admin-settings-general-b.webp"><img src="../img/admin-settings-general-b.webp" alt="Settings, General page, end" width="947" height="708" loading="lazy"></a><figcaption>General, end: saving after a migration and maintenance.</figcaption></figure>
+    <figure><a href="../img/admin-unsaved.webp"><img src="../img/admin-unsaved.webp" alt="The Unsaved changes window" width="947" height="708" loading="lazy"></a><figcaption>Leaving the page with unsaved changes asks first: Discard changes or Keep editing.</figcaption></figure>
+
+    <h3 id="sharing">Sharing</h3>
+    <figure><a href="../img/admin-settings-sharing.webp"><img src="../img/admin-settings-sharing.webp" alt="Settings, Sharing page, cluster sharing" width="947" height="708" loading="lazy"></a><figcaption>Sharing: does this map share a cluster folder with other maps?</figcaption></figure>
+    <p><strong>Cluster sharing</strong> shows whether this map finds the other maps of the cluster in a shared cluster folder, which maps it has seen, and whether it runs on Nitrado. If the maps share a folder, there is nothing to do.</p>
+    <figure><a href="../img/admin-settings-sharing-b.webp"><img src="../img/admin-settings-sharing-b.webp" alt="Settings, Sharing page, Link maps" width="947" height="708" loading="lazy"></a><figcaption>Link maps: choose how the maps reach each other, and see what was sent and received.</figcaption></figure>
+    <p>If every map runs on its own machine, the maps cannot see a shared folder. Link them in <strong>Link maps through</strong>, chosen once by an admin:</p>
+    <ul>
+      <li><strong>Nitrado</strong>: for a cluster rented at Nitrado. Set it up on the <a href="#nitrado">Nitrado</a> page.</li>
+      <li><strong>Supabase</strong> or <strong>Cloudflare D1</strong>: a free database of your own. Set it up on <a href="#d1">its page</a>.</li>
+    </ul>
+    <p>Below the choice you see the state of the link: how many changes were <strong>Sent</strong> and <strong>Received</strong> and when, how many are <strong>Waiting</strong>, and the <strong>Errors</strong>. A red line tells you what is missing.</p>
+
+    <h3 id="nitrado">Nitrado</h3>
+    <figure><a href="../img/admin-settings-nitrado.webp"><img src="../img/admin-settings-nitrado.webp" alt="Settings, Nitrado page" width="947" height="708" loading="lazy"></a><figcaption>Nitrado: the setup steps and the token field.</figcaption></figure>
+    <ol class="steps">
+      <li>Create a long-life token on the Nitrado website. Step by step: <a href="../../nitrado-link/">Link your Nitrado servers</a>.</li>
+      <li>Paste the token into <strong>Nitrado token</strong> and press <strong>Connect</strong>. The token is kept on the server and never shown again.</li>
+      <li>Join each map of your cluster once. Each map saves the token by itself and tells you.</li>
+    </ol>
+    <figure><a href="../img/admin-settings-nitrado-c.webp"><img src="../img/admin-settings-nitrado-c.webp" alt="Settings, Nitrado page, more accounts" width="947" height="708" loading="lazy"></a><figcaption>The connection state and Other Nitrado accounts.</figcaption></figure>
+    <ul>
+      <li><strong>Other Nitrado accounts</strong>: only if some maps are rented on a different Nitrado account. Add one token for each extra account.</li>
+      <li><strong>Set the server by hand</strong>: only if the server was not found by itself.</li>
+      <li><strong>Older way of finding maps</strong>: leave it off. Turn it on only when this map stops finding the other maps of the cluster after an update; it changes this map only.</li>
+    </ul>
+
+    <h3 id="d1">Cloudflare D1 and Supabase</h3>
+    <figure><a href="../img/admin-settings-cloudflare-d1.webp"><img src="../img/admin-settings-cloudflare-d1.webp" alt="Settings, Cloudflare D1 page, setup steps" width="947" height="708" loading="lazy"></a><figcaption>Cloudflare D1: the setup steps are on the page.</figcaption></figure>
+    <figure><a href="../img/admin-settings-cloudflare-d1-b.webp"><img src="../img/admin-settings-cloudflare-d1-b.webp" alt="Settings, Cloudflare D1 page, fields and tests" width="947" height="708" loading="lazy"></a><figcaption>Paste the values, then Save and Test connection.</figcaption></figure>
+    <figure><a href="../img/admin-settings-supabase.webp"><img src="../img/admin-settings-supabase.webp" alt="Settings, Supabase page, setup steps" width="947" height="708" loading="lazy"></a><figcaption>Supabase: the setup steps and the SQL to run once, with a Copy button.</figcaption></figure>
+    <figure><a href="../img/admin-settings-supabase-b.webp"><img src="../img/admin-settings-supabase-b.webp" alt="Settings, Supabase page, fields and tests" width="947" height="708" loading="lazy"></a><figcaption>Project URL and Secret key, then Save and Test connection.</figcaption></figure>
+    <p>Each page lists its setup steps, numbered, in the panel itself. Follow them on the service's website, then paste the values and press <strong>Test connection</strong> (it also saves them). <strong>Write and read</strong> under More tests checks that a value written on one map can be read on another. <strong>Remove</strong> deletes the saved key or token from this server. Saved keys show only as <em>ends with ****</em>.</p>
+
+    <h3 id="data">Data</h3>
+    <figure><a href="../img/admin-settings-data.webp"><img src="../img/admin-settings-data.webp" alt="Settings, Data page, backups" width="947" height="708" loading="lazy"></a><figcaption>Data: Backup now and the reset buttons.</figcaption></figure>
+    <ul>
+      <li><strong>Backup now</strong> saves the boxes, their tickets and access, the settings and the outside connection values. The items' own records are not copied; they never change. The newest 10 backups stay.</li>
+    </ul>
+    <figure><a href="../img/admin-settings-data-b.webp"><img src="../img/admin-settings-data-b.webp" alt="Settings, Data page, reset buttons" width="947" height="708" loading="lazy"></a><figcaption>Every reset button asks first.</figcaption></figure>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+      <tbody>
+      <tr><td>Settings to defaults</td><td>Every setting on the General page goes back to its default.</td></tr>
+      <tr><td>Clear finished scans and jobs</td><td>Every player's finished scans and jobs leave the lists.</td></tr>
+      <tr><td>Clear logs</td><td>The Logs page and the diagnostics lines of this map are emptied.</td></tr>
+      <tr><td>Delete all boxes</td><td>Every box goes; the waiting items stay.</td></tr>
+      <tr><td>Delete all boxes and items</td><td>Every box and every waiting item goes for good.</td></tr>
+      <tr><td>Reset everything</td><td>All of the above and the outside connection values. Backups stay.</td></tr>
+      </tbody>
+    </table></div>
     </section>
     <section class="sec" id="logs">
     <h2>Logs</h2>
@@ -186,13 +240,15 @@
     </section>
     <section class="sec" id="diag">
     <h2>Diagnostics and support</h2>
-    <figure><a href="../img/admin-diagnostics.webp"><img src="../img/admin-diagnostics.webp" alt="The Diagnostics tab" width="1633" height="1206" loading="lazy"></a><figcaption>Diagnostics: create a file, then copy its link.</figcaption></figure>
+    <figure><a href="../img/admin-diagnostics.webp"><img src="../img/admin-diagnostics.webp" alt="The Diagnostics tab" width="947" height="708" loading="lazy"></a><figcaption>Diagnostics: Create diagnostics, and facts about this server.</figcaption></figure>
     <ol class="steps">
-      <li>Open the <strong>Diagnostics</strong> tab and press <strong>Create</strong>.</li>
-      <li>Copy the link from the Link box.</li>
+      <li>Right after a problem, open the <strong>Diagnostics</strong> tab and press <strong>Create diagnostics</strong>. The file is made and uploaded.</li>
+      <li>In <strong>Saved diagnostics</strong>, press <strong>Link</strong> on its row. The link appears in the <strong>Link</strong> box at the bottom; press <strong>Copy</strong>.</li>
       <li>Open a ticket in the Goblin Item Migration area of the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a> and add the link.</li>
     </ol>
-    <p>The file holds the mod's own records of the last scans and jobs: what was taken, what was skipped and why. It has no passwords.</p>
+    <figure><a href="../img/admin-diagnostics-b.webp"><img src="../img/admin-diagnostics-b.webp" alt="Saved diagnostics with Link and Delete" width="947" height="708" loading="lazy"></a><figcaption>Saved diagnostics: up to 6 per map; the oldest goes when a new one is made.</figcaption></figure>
+    <p><strong>This server</strong> shows the cluster ID, the cluster folder and the folder the mod shares with the other maps. Support may ask for these.</p>
+    <p>The file holds the mod's own records of the last scans and jobs: what was taken, what was skipped and why. It has no passwords, keys or tokens.</p>
     </section>
     <section class="sec" id="tips">
     <h2>Good to know</h2>

@@ -74,7 +74,7 @@
     </section>
     <section class="sec" id="open">
     <h2>Open the box</h2>
-    <figure><a href="../img/box-window.webp"><img src="../img/box-window.webp" alt="The box window with All selected" width="1387" height="1162" loading="lazy"></a><figcaption>The box window: categories on the left, your items as cards, the buttons at the bottom.</figcaption></figure>
+    <figure><a href="../img/box-window.webp"><img src="../img/box-window.webp" alt="The box window with a search for crossbow" width="806" height="680" loading="lazy"></a><figcaption>The box window: categories on the left, your items as cards, the buttons at the bottom. Here a search shows two cards and the bottom button is Take results.</figcaption></figure>
     <p>Look at the box and press your use key. The window shows your items as cards.</p>
     <ul>
       <li><strong>Categories on the left</strong> with the number of cards in each: Creatures, Saddles, Armor, Weapons, Tools, Structures, Resources, Tributes, Consumables, Ammo, Dye &amp; Cosmetics, Blueprints, Mod items and Other. <strong>All</strong> shows everything; there each card also names its category.</li>
@@ -84,33 +84,37 @@
       <li>Long lists are split into pages of 200 cards. Use <strong>Prev</strong> and <strong>Next</strong>.</li>
     </ul>
     <p>Only one player can use a box at a time. If a tribe mate has it open you see who is using it; the window opens by itself when they close it.</p>
+    <p><strong>Gamepad and console:</strong> every button and list can be reached with a gamepad, and the search box opens the console keyboard.</p>
     </section>
     <section class="sec" id="take">
     <h2>Take items</h2>
     <ul>
       <li><strong>Take</strong> on a card takes that card. For a stacked card it takes as many stacks as you can hold; the rest stays on the card.</li>
       <li><strong>Take category</strong> takes everything in the selected category. In All the button is <strong>Take all</strong>.</li>
+      <li>While you search, the bottom button becomes <strong>Take results</strong> and takes only the cards the search found. After a take, your search and page stay as they were and the numbers update.</li>
     </ul>
     <p>Taken stacks join the stacks you already carry. A big take is done in steps, so the window stays responsive; press the button again to continue.</p>
     <ul>
       <li>If your inventory is full, the rest stays in the box and the message tells you how much.</li>
-      <li>Take category and Take all stop when you reach your weight limit. A single <strong>Take</strong> always takes the item, even if it makes you too heavy.</li>
+      <li>Take category and Take all stop when you reach your weight limit (the server's admins can switch this off).</li>
+      <li>Only what really arrives in your inventory leaves the box. Nothing is lost on the way.</li>
     </ul>
     </section>
     <section class="sec" id="send">
     <h2>Send to a storage</h2>
-    <figure><a href="../img/box-sendto.webp"><img src="../img/box-sendto.webp" alt="The Send to list of nearby structures" width="1387" height="1162" loading="lazy"></a><figcaption>Send to...: your tribe's nearby structures with distance, free slots and how much fits.</figcaption></figure>
-    <p>You do not have to carry everything. <strong>Send</strong> on a card, or <strong>Send to...</strong> for the whole list you are looking at, moves items straight into a structure of your tribe.</p>
+    <figure><a href="../img/box-sendto.webp"><img src="../img/box-sendto.webp" alt="The Send to list of nearby structures" width="806" height="680" loading="lazy"></a><figcaption>Send to...: your tribe's nearby structures with distance and direction, free slots and how much fits. A full structure is grey.</figcaption></figure>
+    <p>You do not have to carry everything. <strong>Send</strong> on a card, or <strong>Send to...</strong> for everything you are looking at (the selected category and your search, all pages), moves items straight into a structure of your tribe.</p>
     <ol class="steps">
-      <li>Press <strong>Send</strong> or <strong>Send to...</strong>. A list of your tribe's nearby structures that accept these items opens, nearest first, with the distance and how much fits.</li>
-      <li>Click a row to see a light beam above that structure, so you know which one it is. Only you see the beam.</li>
-      <li>Press <strong>Send</strong>. If only part fits you are asked first.</li>
+      <li>Press <strong>Send</strong> or <strong>Send to...</strong>. A list of your tribe's nearby structures that accept these items opens, nearest first.</li>
+      <li>Each row shows the distance and the direction from you (ahead, behind, left, right), so two structures with the same name are easy to tell apart. It also shows the used slots and how much fits, for example <strong>fits 60 / 60 items</strong>. A structure with no room says <strong>Full</strong>.</li>
+      <li>Click a row: that structure lights up for a few seconds, so you know which one it is. Only you see the light.</li>
+      <li>Press <strong>Send</strong>.</li>
     </ol>
-    <p>Up to 50 stacks go per click. Press again to send more. What does not fit stays in the box.</p>
+    <p>Sending stops when the structure is full. What does not fit stays in the box, and the message tells you how much was sent.</p>
     </section>
     <section class="sec" id="ds">
     <h2>Send to Dedicated Storage</h2>
-    <figure><a href="../img/box-resources.webp"><img src="../img/box-resources.webp" alt="The Resources category with stacked cards" width="1387" height="1162" loading="lazy"></a><figcaption>Resources: one card per item with the full amount, and Send to Dedicated Storage at the bottom.</figcaption></figure>
+    <figure><a href="../img/box-resources.webp"><img src="../img/box-resources.webp" alt="The Resources category with stacked cards" width="806" height="680" loading="lazy"></a><figcaption>Resources: one card per item with the full amount, and Send to Dedicated Storage at the bottom.</figcaption></figure>
     <p><strong>Send to Dedicated Storage</strong> moves the stackable items of the selected category into your tribe's dedicated storages near the box: first into storages that already hold that item, then into empty ones. In All it sends every stackable item.</p>
     <ul>
       <li>It works with Tek Dedicated Storages and with counter-style storages from other mods.</li>
@@ -120,7 +124,7 @@
     </section>
     <section class="sec" id="creatures">
     <h2>Creatures</h2>
-    <figure><a href="../img/box-creatures.webp"><img src="../img/box-creatures.webp" alt="Creature cards with the filters above" width="1387" height="1162" loading="lazy"></a><figcaption>Creatures: filters on top, one card per creature with level, sex and mutated stats.</figcaption></figure>
+    <figure><a href="../img/box-creatures.webp"><img src="../img/box-creatures.webp" alt="Creature cards with the filters above" width="806" height="680" loading="lazy"></a><figcaption>Creatures: filters on top, one card per creature with level, sex and mutated stats.</figcaption></figure>
     <p>Creatures arrive in cryopods, with their saddle inside the pod. Dino Depot balls are kept as they were.</p>
     <ul>
       <li>Each card shows the species, level, sex, whether the creature is mutated, and which stats carry mutations.</li>
