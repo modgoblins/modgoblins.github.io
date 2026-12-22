@@ -13,7 +13,7 @@ assets/mg-icon.png, mg-logo.webp, favicon.png   brand images
 <mod-folder>/admin/        admin guide (index.html + img/)
 ```
 
-Mod folders: `goblin-item-migration` (Goblin Item Migration).
+Mod folders: `goblin-cluster-market` (Goblin Cluster Market), `goblin-item-migration` (Goblin Item Migration).
 
 Only Goblin mods (product name "Goblin ...") get a card on the home page. New Life and other-brand variants are not listed.
 
