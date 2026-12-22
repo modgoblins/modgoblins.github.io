@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblin Quests &amp; Rewards Admin guide — Mod Goblins Wiki</title>
+<meta name="description" content="Goblin Quests & Rewards admin guide: settings, quests, rewards, achievements, events, leaderboard tools, announcements, Discord, seasons, cluster and diagnostics.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=9">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">All mods</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">All mods</a> / <a href="../">Goblin Quests &amp; Rewards</a> / Admin guide</p>
+    <h1>Goblin Quests &amp; Rewards — Admin guide</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#start">First steps</a></li>
+      <li><a href="#general">General</a></li>
+      <li><a href="#quests">Quests</a></li>
+      <li><a href="#rewards">Rewards</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#leaderboard">Leaderboard tools</a></li>
+      <li><a href="#announcements">Announcements and Discord</a></li>
+      <li><a href="#season">Season</a></li>
+      <li><a href="#cluster">Cluster</a></li>
+      <li><a href="#diagnostics">Diagnostics</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">Build your server's quests, achievements, events and seasons in game.</p>
+    </div>
+    <section class="sec" id="start">
+    <h2>First steps</h2>
+    <ol class="steps">
+      <li>As an ARK admin, hold your radial wheel key (<strong>R</strong>) and choose <strong>(Admin) Goblin Quests</strong>. Only admins see it.</li>
+      <li>The admin window has the tabs <strong>General</strong>, <strong>Quests</strong>, <strong>Achievements</strong>, <strong>Events</strong>, <strong>Leaderboard</strong>, <strong>Cluster</strong>, <strong>Diagnostics</strong>, <strong>Announcements</strong> and <strong>Season</strong>.</li>
+      <li>On the settings tabs (General, Cluster, Diagnostics, Announcements) change what you need and press <strong>Save</strong>. <strong>Cancel</strong> throws the changes away; <strong>Restore defaults</strong> brings back the mod's settings (your quests, achievements and events stay).</li>
+      <li>Quests, achievements, events and seasons have their own save button in their form.</li>
+    </ol>
+    <p>Changes apply to every player at once, without a restart. Everything is set in game; there is nothing to edit in INI files.</p>
+    </section>
+    <section class="sec" id="general">
+    <h2>General</h2>
+<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="1076" height="673" loading="lazy"></a><figcaption>General.</figcaption></figure>
+    <ul>
+      <li><strong>Quests enabled</strong>: off = no quests are offered and no progress is counted.</li>
+      <li><strong>Daily quests</strong> / <strong>Weekly quests</strong>: switch each kind on or off.</li>
+      <li><strong>Reset times</strong> (server time): the daily reset hour (0 - 23), the weekly reset day (0 Monday … 6 Sunday) and the weekly reset hour.</li>
+      <li><strong>Daily quests offered</strong> / <strong>Weekly quests offered</strong> (0 - 50): at each reset this many quests are picked at random from the pool. 0 = all of them.</li>
+      <li><strong>Tribe scores stay with the tribe</strong>: off = a tribe's score is the sum of its members' scores and a player who changes tribe takes their points along. On = points stay with the tribe the player was in when earning them.</li>
+      <li><strong>Leaderboard</strong>: off = the Leaderboard tab says it is switched off (scores are still counted). Each table (Points, Quests, Tames, Crafts, PvP kills, Bosses) can be switched off and renamed. The PvP kills table is off by default.</li>
+      <li><strong>Boss kill range</strong> (10 - 1000 m, default 150): when a boss dies, every player this close to it counts the kill.</li>
+    </ul>
+    </section>
+    <section class="sec" id="quests">
+    <h2>Quests</h2>
+<figure><a href="../img/a02-quests.webp"><img src="../img/a02-quests.webp" alt="Admin: Quests" width="1076" height="673" loading="lazy"></a><figcaption>Quests: the list on the left, the chosen quest on the right.</figcaption></figure>
+    <ul>
+      <li>Press <strong>NEW QUEST</strong> or choose a quest from the list.</li>
+      <li><strong>Type</strong>: <strong>Daily</strong>, <strong>Weekly</strong> or <strong>Custom</strong>. Custom quests do not reset; players see them as <strong>Special</strong>. <strong>Enabled</strong> switches the quest on or off.</li>
+      <li><strong>Condition</strong>: Collect item, Craft item, Tame creature, Kill creature, Kill player, Kill boss or Reach place.</li>
+      <li><strong>Target</strong>: <strong>CHOOSE</strong> picks the item or creature from the game's list; <strong>ANY</strong> (empty) counts every one.</li>
+      <li><strong>Count</strong>: how many times; <strong>Points</strong>: what the quest adds to the player's score.</li>
+      <li><strong>Rewards</strong>: <strong>+ ADD REWARD</strong> adds an item, a blueprint or a creature (see below). <strong>X</strong> removes one.</li>
+      <li><strong>SAVE QUEST</strong> saves; <strong>REVERT</strong> throws the changes away; <strong>DUPLICATE</strong> makes a copy; <strong>DELETE</strong> removes the quest.</li>
+    </ul>
+    </section>
+    <section class="sec" id="rewards">
+    <h2>Rewards</h2>
+<figure><a href="../img/a03-creature-reward.webp"><img src="../img/a03-creature-reward.webp" alt="Admin: Add reward, creature" width="785" height="570" loading="lazy"></a><figcaption>+ Add reward with the kind Creature: pick the creature on the left, set its details on the right.</figcaption></figure>
+    <ul>
+      <li>Choose the kind: <strong>Item</strong>, <strong>Blueprint</strong> or <strong>Creature</strong>. Type in the search box and pick from the list, then press <strong>ADD</strong>.</li>
+      <li>Items and blueprints take an amount; items can also have a quality.</li>
+      <li>A creature has a <strong>Level</strong>, <strong>Gender</strong>, <strong>Neutered</strong>, <strong>Saddle</strong>, <strong>Imprint %</strong>, an optional <strong>Name</strong>, a colour for each region (a red line: the species has no such region) and up to three <strong>Traits</strong>.</li>
+      <li>The creature is given in a <strong>Cryopod</strong> when the player takes the rewards, and belongs to the player's tribe.</li>
+    </ul>
+    </section>
+    <section class="sec" id="achievements">
+    <h2>Achievements</h2>
+<figure><a href="../img/a04-achievements.webp"><img src="../img/a04-achievements.webp" alt="Admin: Achievements" width="1076" height="673" loading="lazy"></a><figcaption>Achievements: the categories on the left, the chosen achievement on the right.</figcaption></figure><figure><a href="../img/a04b-bulk-create.webp"><img src="../img/a04b-bulk-create.webp" alt="Admin: bulk create" width="807" height="570" loading="lazy"></a><figcaption>Bulk create: every item or creature you click becomes an achievement.</figcaption></figure>
+    <ul>
+      <li>The list is grouped by category. Tick or untick an achievement to switch it on or off; <strong>All</strong> does the whole category; <strong>+</strong> adds a new one to it.</li>
+      <li>Drag a row by its handle to change the order or move it to another category. Players see the same order.</li>
+      <li><strong>Title</strong>, <strong>Description</strong>, <strong>Category</strong>, <strong>Condition</strong> and <strong>Target</strong> work like in quests.</li>
+      <li><strong>Tiers</strong>: each tier has a <strong>Count</strong>, <strong>Points</strong> and its own <strong>Rewards</strong>. <strong>+ ADD TIER</strong> adds one (up to V).</li>
+      <li><strong>GENERATE TIERS</strong> fills the next tiers from tier I: each tier gets its count, points, reward amounts and creature levels times the <strong>Multiplier</strong>, and the item quality one step higher.</li>
+      <li><strong>Bulk create</strong>: choose many items or creatures at once; each one becomes an achievement and you can edit its title before you press <strong>CREATE</strong>.</li>
+      <li><strong>EXPORT</strong> / <strong>IMPORT</strong> copy achievements as text between servers. <strong>RESTORE STARTER SET</strong> adds back the starter achievements you deleted (it asks first).</li>
+    </ul>
+    </section>
+    <section class="sec" id="events">
+    <h2>Events</h2>
+<figure><a href="../img/a05-events.webp"><img src="../img/a05-events.webp" alt="Admin: Events" width="1076" height="673" loading="lazy"></a><figcaption>Events: When and who, What counts; the rules are further down.</figcaption></figure>
+    <ul>
+      <li>Press <strong>NEW EVENT</strong> or choose one from the list.</li>
+      <li><strong>When and who</strong>: <strong>Schedule</strong> <em>Every week</em> (a new round starts at the weekly reset) or <em>Dates</em>; <strong>Who</strong> <em>Players</em> or <em>Tribes</em>; <strong>Maps</strong> <em>All maps</em> (every linked map counts) or <em>This map only</em>.</li>
+      <li><strong>What counts</strong>: the <strong>Action</strong> (Tame, Kill, Craft, Collect item, Complete quest, Earn points), the <strong>Target</strong> and an optional level range.</li>
+      <li><strong>Rules</strong>: <em>Threshold - first N</em> (the first players to reach a value win, up to the quota), <em>Highest at the end</em> or <em>Most - count</em>. Each rule has reward rows by place (for example 1st, 2nd - 3rd) with points and rewards.</li>
+      <li>Press <strong>SAVE EVENT</strong>. If you change the action of an event, Save asks whether to reset the players' progress.</li>
+    </ul>
+    </section>
+    <section class="sec" id="leaderboard">
+    <h2>Leaderboard tools</h2>
+<figure><a href="../img/a06-leaderboard.webp"><img src="../img/a06-leaderboard.webp" alt="Admin: Leaderboard tools" width="1076" height="576" loading="lazy"></a><figcaption>Leaderboard: find a player, see their points, adjust them or hide the player.</figcaption></figure>
+    <ul>
+      <li><strong>Players on this map</strong>: type in the search box; the list narrows as you type. Choose a player.</li>
+      <li>On the right: the player's tribe, points this week, this month and all time, their counts and where their points came from.</li>
+      <li><strong>Adjust points</strong>: enter points and a reason, then <strong>APPLY</strong>. The points are added to this week, this month and all time; use a minus sign to take points away.</li>
+      <li><strong>Hide from leaderboard</strong>: the player keeps their points but does not appear on any table.</li>
+      <li>The <strong>Change log</strong> at the bottom lists who changed what, newest first.</li>
+    </ul>
+    </section>
+    <section class="sec" id="announcements">
+    <h2>Announcements and Discord</h2>
+<figure><a href="../img/a09-announcements.webp"><img src="../img/a09-announcements.webp" alt="Admin: Announcements" width="1076" height="673" loading="lazy"></a><figcaption>Announcements: which cards players get.</figcaption></figure><figure><a href="../img/a09b-discord.webp"><img src="../img/a09b-discord.webp" alt="Admin: Discord" width="1076" height="457" loading="lazy"></a><figcaption>Announcements → Discord.</figcaption></figure>
+    <ul>
+      <li><strong>Announcements</strong>: off = no announcement cards and no Discord messages.</li>
+      <li><strong>Leaderboard leader changes</strong>: a card when a chosen table has a new leader this week; choose the tables below. <strong>Minutes between leader cards</strong> (5 - 1440, default 30) stops spam.</li>
+      <li>Reminders before the weekly reset, before an event ends and before a season ends (each with its hours), and the results of events and seasons can each be switched on or off.</li>
+      <li><strong>Discord</strong>: switch on <strong>Send to Discord</strong>, choose the map that sends (so a message comes once; it must be running), the bot name and picture, and paste a webhook address for each channel: Announcements, Events, Leaderboard and Season (empty Season = the Events channel). The <strong>TEST</strong> buttons send one message to each channel.</li>
+      <li>The webhook addresses are shown only to admins.</li>
+    </ul>
+    </section>
+    <section class="sec" id="season">
+    <h2>Season</h2>
+<figure><a href="../img/a10-season-current.webp"><img src="../img/a10-season-current.webp" alt="Admin: Current season" width="1076" height="673" loading="lazy"></a><figcaption>Season → Current season.</figcaption></figure><figure><a href="../img/a10b-season-next.webp"><img src="../img/a10b-season-next.webp" alt="Admin: Next season" width="1076" height="673" loading="lazy"></a><figcaption>Season → Next season: plan the next one; it starts by itself when the current one ends.</figcaption></figure>
+    <ul>
+      <li>A season counts every table from its start to its end (UTC). Players see it as <strong>This season</strong> on the leaderboard.</li>
+      <li>Set the <strong>Name</strong>, <strong>Start</strong> and <strong>End</strong> (YYYY-MM-DD HH:MM, UTC), what it is <strong>Ranked by</strong> (Points, Quests, Tames, Crafts, PvP kills, Bosses) and <strong>Who</strong> (Players or Tribes).</li>
+      <li><strong>Rank rewards</strong>: up to five rows of places (<strong>From</strong> - <strong>To</strong>) with points and <strong>REWARDS</strong>. An empty From = the row is not used.</li>
+      <li>When the season ends, the places are paid once; the players take the rewards in the player window.</li>
+      <li><strong>START NOW</strong> / <strong>END NOW</strong> start or end the season at once; <strong>SAVE SEASON</strong> saves it.</li>
+      <li><strong>Next season</strong>: plan the next season ahead. It starts on its own date after the current one ends.</li>
+    </ul>
+    </section>
+    <section class="sec" id="cluster">
+    <h2>Cluster</h2>
+<figure><a href="../img/a07-cluster-sync.webp"><img src="../img/a07-cluster-sync.webp" alt="Admin: Cluster sync" width="1076" height="245" loading="lazy"></a><figcaption>Cluster → Cluster sync.</figcaption></figure><figure><a href="../img/a07b-link-maps.webp"><img src="../img/a07b-link-maps.webp" alt="Admin: Link maps" width="1076" height="353" loading="lazy"></a><figcaption>Cluster → Link maps.</figcaption></figure><figure><a href="../img/a07c-nitrado.webp"><img src="../img/a07c-nitrado.webp" alt="Admin: Nitrado" width="1076" height="427" loading="lazy"></a><figcaption>Cluster → Nitrado.</figcaption></figure>
+    <ul>
+      <li><strong>Cluster sync</strong>: servers started with a <code>-clusterid</code> share the settings and progress through the cluster. Without it the window says that cluster sync is off and everything stays on this map.</li>
+      <li><strong>Link maps</strong>: maps of a cluster that do not share a cluster folder (for example at Nitrado) can still share the quests, achievements and progress. Choose <strong>Auto</strong>, <strong>Nitrado</strong> or <strong>Off</strong>.</li>
+      <li><strong>Nitrado</strong>: paste a Nitrado token once and press <strong>Connect</strong>, then <strong>Scan</strong>. How to get the token: <a href="../../nitrado-link/">Link your Nitrado maps</a>.</li>
+    </ul>
+    </section>
+    <section class="sec" id="diagnostics">
+    <h2>Diagnostics</h2>
+<figure><a href="../img/a08-diagnostics.webp"><img src="../img/a08-diagnostics.webp" alt="Admin: Diagnostics" width="1076" height="331" loading="lazy"></a><figcaption>Diagnostics.</figcaption></figure>
+    <ol class="steps">
+      <li>Right after a problem, press <strong>CREATE DIAGNOSTICS</strong>. Up to 6 are kept on the server; the oldest goes when a new one is made.</li>
+      <li>Under <strong>Saved diagnostics</strong>, press <strong>Upload</strong> on the row (it asks first). The link appears in the <strong>Link</strong> box; press <strong>COPY</strong>.</li>
+      <li>Open a ticket in the Goblin Quests &amp; Rewards area of the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a> (<strong>#open-a-ticket</strong>, <strong>Bug report</strong>). Paste the link and describe what you did, what you expected and what happened.</li>
+    </ol>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>

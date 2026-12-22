@@ -13,7 +13,7 @@ assets/mg-icon.png, mg-logo.webp, favicon.png   brand images
 <mod-folder>/admin/        admin guide (index.html + img/)
 ```
 
-Mod folders: `goblin-cluster-market` (Goblin Cluster Market), `goblin-item-migration` (Goblin Item Migration), `goblin-teleporter` (Goblin Teleporter), `goblin-spyglass` (Goblin Spyglass), `goblin-backpack` (Goblin Backpack).
+Mod folders: `goblin-cluster-market` (Goblin Cluster Market), `goblin-item-migration` (Goblin Item Migration), `goblin-teleporter` (Goblin Teleporter), `goblin-spyglass` (Goblin Spyglass), `goblin-backpack` (Goblin Backpack), `goblin-quests-rewards` (Goblin Quests & Rewards; not on the home page until it is on CurseForge).
 
 Shared page: `nitrado-link/` (how to create a Nitrado long-life token; every admin guide with a Nitrado tab links to it).
 
