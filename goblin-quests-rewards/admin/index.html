@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goblin Quests &amp; Rewards Admin guide — Mod Goblins Wiki</title>
-<meta name="description" content="Goblin Quests & Rewards admin guide: settings, quests, rewards, achievements, events, leaderboard tools, cluster, announcements, Discord, seasons and diagnostics.">
+<meta name="description" content="Goblin Quests & Rewards admin guide: settings, quests, rewards, achievements, events, leaderboard tools, cluster, announcements, Discord, seasons, the Quest Board, crafting and diagnostics.">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=10">
 </head>
@@ -42,6 +42,7 @@
       <li><a href="#cluster">Cluster</a></li>
       <li><a href="#announcements">Announcements and Discord</a></li>
       <li><a href="#season">Season</a></li>
+      <li><a href="#quest-board">Quest Board and crafting</a></li>
       <li><a href="#diagnostics">Diagnostics</a></li>
       </ol>
       </div>
@@ -54,8 +55,8 @@
     <h2>First steps</h2>
     <ol class="steps">
       <li>As an ARK admin, hold your radial wheel key (<strong>R</strong>) and choose <strong>(Admin) Goblin Quests</strong>. Only admins see it.</li>
-      <li>The admin window has the tabs <strong>General</strong>, <strong>Quests</strong>, <strong>Achievements</strong>, <strong>Events</strong>, <strong>Leaderboard</strong>, <strong>Cluster</strong>, <strong>Announcements</strong>, <strong>Season</strong> and <strong>Diagnostics</strong>.</li>
-      <li>On the settings tabs (General, Cluster, Announcements) change what you need and press <strong>Save</strong>. <strong>Cancel</strong> throws the changes away; <strong>Restore defaults</strong> brings back the mod's settings (your quests, achievements and events stay).</li>
+      <li>The admin window has the tabs <strong>General</strong>, <strong>Quests</strong>, <strong>Achievements</strong>, <strong>Events</strong>, <strong>Leaderboard</strong>, <strong>Cluster</strong>, <strong>Announcements</strong>, <strong>Season</strong>, <strong>Crafting</strong> (only when <a href="#quest-board">Use the Quest Board</a> is on) and <strong>Diagnostics</strong>.</li>
+      <li>On the settings tabs (General, Cluster, Announcements, Crafting) change what you need and press <strong>Save</strong>. <strong>Cancel</strong> throws the changes away; <strong>Restore defaults</strong> brings back the mod's settings (your quests, achievements and events stay).</li>
       <li>Quests, achievements, events and seasons have their own save button in their form.</li>
     </ol>
     <p>Changes apply to every player at once, without a restart. Everything is set in game; there is nothing to edit in INI files.</p>
@@ -68,6 +69,7 @@
       <li><strong>Daily quests</strong> / <strong>Weekly quests</strong>: switch each kind on or off.</li>
       <li><strong>Reset times</strong> (server time): the daily reset hour (0 - 23), the weekly reset day (0 Monday … 6 Sunday) and the weekly reset hour.</li>
       <li><strong>Daily quests offered</strong> / <strong>Weekly quests offered</strong> (0 - 50): at each reset this many quests are picked at random from the pool. 0 = all of them.</li>
+      <li><strong>Use the Quest Board</strong>: see <a href="#quest-board">Quest Board and crafting</a>.</li>
       <li><strong>Tribe scores stay with the tribe</strong>: off = a tribe's score is the sum of its members' scores and a player who changes tribe takes their points along. On = points stay with the tribe the player was in when earning them.</li>
       <li><strong>Leaderboard</strong>: off = the Leaderboard tab says it is switched off (scores are still counted). Each table (Points, Quests, Tames, Crafts, PvP kills, Bosses) can be switched off and renamed. The PvP kills table is off by default.</li>
       <li><strong>Boss kill range</strong> (10 - 1000 m, default 150): when a boss dies, every player this close to it counts the kill.</li>
@@ -169,8 +171,24 @@
       <li>Set the <strong>Name</strong>, <strong>Start</strong> and <strong>End</strong> (YYYY-MM-DD HH:MM, UTC), what it is <strong>Ranked by</strong> (Points, Quests, Tames, Crafts, PvP kills, Bosses) and <strong>Who</strong> (Players or Tribes).</li>
       <li><strong>Rank rewards</strong>: up to five rows of places (<strong>From</strong> - <strong>To</strong>) with points and <strong>REWARDS</strong>. An empty From = the row is not used.</li>
       <li>When the season ends, the places are paid once; the players take the rewards in the player window.</li>
+      <li>The rewards of 1st, 2nd and 3rd place come with the <strong>Gold</strong>, <strong>Silver</strong> and <strong>Bronze Season Cup</strong>. You can change them; the form warns that replacing the cup removes the trophy from the season's reward.</li>
       <li><strong>START NOW</strong> / <strong>END NOW</strong> start or end the season at once; <strong>SAVE SEASON</strong> saves it.</li>
       <li><strong>Next season</strong>: plan the next season ahead. It starts on its own date after the current one ends.</li>
+    </ul>
+    </section>
+    <section class="sec" id="quest-board">
+    <h2>Quest Board and crafting</h2>
+<figure><a href="../img/a16-use-quest-board.webp"><img src="../img/a16-use-quest-board.webp" alt="Admin: Use the Quest Board" width="1076" height="672" loading="lazy"></a><figcaption>General → Use the Quest Board.</figcaption></figure><figure><a href="../img/a17-crafting.webp"><img src="../img/a17-crafting.webp" alt="Admin: Crafting" width="1076" height="672" loading="lazy"></a><figcaption>Crafting: the Quest Board engram, its recipe and where it is crafted (test values here).</figcaption></figure>
+    <ul>
+      <li><strong>Use the Quest Board</strong> (General, off by default). Off: players open Goblin Quests from the R wheel; boards already placed stay but do not open. On: the R wheel entry is gone and quests open only from the tribe's Quest Board (press <strong>E</strong> on it). Admins who are logged in keep the R wheel entries.</li>
+      <li>Turning it on brings the <strong>Crafting</strong> tab, where the board's crafting is set:</li>
+    </ul>
+    <ul>
+      <li><strong>Show in the engram list</strong>: off = the Quest Board is not in the engram list and nobody can craft it. Choosing a crafting place turns it on.</li>
+      <li><strong>Engram level</strong> (1 - 150) and <strong>Engram points</strong> (0 - 200). The mod's defaults are level 5 and 3 points.</li>
+      <li><strong>Resources</strong>: up to 4 resources with amounts (default 40 Wood and 40 Stone). <strong>+ Add resource</strong> adds one, <strong>X</strong> removes it.</li>
+      <li><strong>Crafted at</strong>: the player inventory and / or crafting stations (<strong>+ Add station</strong>). Nothing is chosen at first: nobody can craft the board until you choose a place. A change of crafting place reaches the players when they rejoin.</li>
+      <li>Press <strong>Save</strong>. The season cups are not affected by these settings.</li>
     </ul>
     </section>
     <section class="sec" id="diagnostics">
