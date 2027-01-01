@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblin Overlord Admin Tools Admin guide — Mod Goblins Wiki</title>
+<meta name="description" content="Goblin Overlord Admin Tools admin guide: the rifle and its wheel, keys, players, tribes, creatures, items, gift boxes, buildings, zones, admin structures, commands, logs, cluster and diagnostics.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css?v=10">
+</head>
+<body>
+<div class="sticky">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/mg-icon.png" alt="" width="40" height="40">Mod Goblins <small>Wiki</small></a>
+    <nav aria-label="Site">
+      <a href="../../">All mods</a>
+      <a href="https://discord.gg/modgoblins">Discord</a>
+    </nav>
+  </div>
+</header>
+<div class="pagehead">
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">All mods</a> / <a href="../">Goblin Overlord Admin Tools</a> / Admin guide</p>
+    <h1>Goblin Overlord Admin Tools — Admin guide</h1>
+  </div>
+</div>
+</div>
+<main class="wrap">
+  <div class="guide">
+    <nav class="toc" aria-label="On this page">
+      <div class="toc-in">
+      <strong>On this page</strong>
+      <ol>
+      <li><a href="#start">First steps</a></li>
+      <li><a href="#keys">Keys and powers</a></li>
+      <li><a href="#scope">Scope and information</a></li>
+      <li><a href="#care">Care</a></li>
+      <li><a href="#creature">Creature</a></li>
+      <li><a href="#breeding">Breeding</a></li>
+      <li><a href="#ownership">Ownership</a></li>
+      <li><a href="#move">Move</a></li>
+      <li><a href="#control">Control</a></li>
+      <li><a href="#build">Build</a></li>
+      <li><a href="#zones-guide">Zones</a></li>
+      <li><a href="#destroy">Destroy</a></li>
+      <li><a href="#players">Players</a></li>
+      <li><a href="#tribes">Tribes</a></li>
+      <li><a href="#creatures">Creatures</a></li>
+      <li><a href="#items">Items and bundles</a></li>
+      <li><a href="#buildings">Buildings</a></li>
+      <li><a href="#structures">Admin structures</a></li>
+      <li><a href="#world">World</a></li>
+      <li><a href="#commands">Commands</a></li>
+      <li><a href="#logs">Logs and Discord</a></li>
+      <li><a href="#cluster">Cluster</a></li>
+      <li><a href="#size">Window size</a></li>
+      <li><a href="#diagnostics">Diagnostics</a></li>
+      </ol>
+      </div>
+    </nav>
+    <article>
+    <div class="intro">
+      <p class="lead">One rifle, every admin tool. Open the wheel, pick a tool, aim and shoot.</p>
+    </div>
+    <section class="sec" id="start">
+    <h2>First steps</h2>
+<figure><a href="../img/wheel.webp"><img src="../img/wheel.webp" alt="The wheel and the key guide" width="1280" height="720" loading="lazy"></a><figcaption>The wheel is open on the left, the key guide is on the right. The plate on the rifle shows the chosen tool.</figcaption></figure>
+<ol class="steps">
+      <li>Log in as an ARK admin. The <strong>Goblin Overlord Rifle</strong> appears in your inventory; put it in your hotbar and take it in your hand.</li>
+      <li>Hold <strong>R</strong> to open the wheel, point at a group, then at a tool. On a gamepad hold the wheel button and use the stick.</li>
+      <li>Aim and press the <strong>left mouse button</strong>. The goblin spits out a flag that says what happened. <strong>NOPE!</strong> means nothing was changed; the message at the top of the screen says why.</li>
+      <li>The <strong>right mouse button</strong> (LT on a gamepad) opens the window of tools that need a choice, like a tribe, a colour or a building. Your choice stays, so you can use it again with the left button.</li>
+      <li>To leave admin mode, hold <strong>Shift + X</strong> for one second. The rifle is taken away.</li>
+</ol>
+<div class="note"><p>The wheel, the windows, the key guide and the Shift keys work only while the rifle is in your hand. Players cannot use or keep the rifle.</p></div>
+    </section>
+    <section class="sec" id="keys">
+    <h2>Keys and powers</h2>
+<p>The key guide on the right shows every key. <strong>Shift + O</strong> makes it small or opens it again.</p>
+<div class="table-wrap"><table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>R</strong></td><td>Opens the wheel</td></tr>
+<tr><td><strong>Shift + R</strong></td><td>Opens Favorites</td></tr>
+<tr><td><strong>Shift + Z</strong></td><td>Changes the scope</td></tr>
+<tr><td><strong>Shift + O</strong></td><td>Hides or shows the key guide</td></tr>
+<tr><td><strong>Shift + X</strong> (hold 1 second)</td><td>Leaves admin mode</td></tr>
+</tbody></table></div>
+<h3>Powers (on / off)</h3>
+<div class="table-wrap"><table><thead><tr><th>Key</th><th>Power</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Shift + G</strong></td><td>God Mode</td><td>You cannot die</td></tr>
+<tr><td><strong>Shift + H</strong></td><td>Fly</td><td>You fly</td></tr>
+<tr><td><strong>Shift + N</strong></td><td>Noclip</td><td>You go through walls</td></tr>
+<tr><td><strong>Shift + V</strong></td><td>Invisible</td><td>Nobody can see you</td></tr>
+<tr><td><strong>Shift + U</strong></td><td>Infinite Stats</td><td>Stamina, food and weight do not run out</td></tr>
+<tr><td><strong>Shift + M</strong></td><td>Creative Mode</td><td>You build without materials</td></tr>
+<tr><td><strong>Shift + J</strong></td><td>X-Ray</td><td>You see players, creatures and beds through walls; turning it on is written to the log</td></tr>
+</tbody></table></div>
+<p>On a gamepad the powers and the windows are in the wheel, under <strong>My Powers</strong>.</p>
+    </section>
+    <section class="sec" id="scope">
+    <h2>Scope and information</h2>
+<figure><a href="../img/creature-card.webp"><img src="../img/creature-card.webp" alt="Information card of a creature" width="1280" height="720" loading="lazy"></a><figcaption>Aim at a creature to see its card: level, colours, stats with wild, mutation and tamed points, mutations and imprint.</figcaption></figure>
+<ul>
+      <li><strong>Single</strong>: the tool works on what you aim at.</li>
+      <li><strong>Area</strong>: it works on everything inside the green ring on the ground.</li>
+      <li><strong>Tribe</strong>: it works on everything of the tribe you aim at.</li>
+      <li>Change the scope with <strong>Shift + Z</strong> or in the middle of the wheel. Tools that only make sense on one target stay on Single.</li>
+      <li>Aim at a creature, a structure or a player to see an information card in the top left corner.</li>
+</ul>
+    </section>
+    <section class="sec" id="care">
+    <h2>Care</h2>
+<figure style="max-width:440px"><a href="../img/care.webp"><img src="../img/care.webp" alt="Care" width="520" height="561" loading="lazy"></a><figcaption>Care.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Force Tame</strong></td><td>Tames the wild creature you aim at</td></tr>
+<tr><td><strong>Heal</strong></td><td>Fills health and clears diseases and bad effects</td></tr>
+<tr><td><strong>Feed</strong></td><td>Fills food and water</td></tr>
+<tr><td><strong>Repair</strong></td><td>Repairs a structure</td></tr>
+<tr><td><strong>Fill Up</strong></td><td>Fills a generator or a crafting structure with its own fuel, a turret with ammo, a trough with food and a water tank with water</td></tr>
+<tr><td><strong>Revive</strong></td><td>Brings a dead creature back to life. Aim at its body</td></tr>
+</tbody></table></div>
+    </section>
+    <section class="sec" id="creature">
+    <h2>Creature</h2>
+<figure style="max-width:440px"><a href="../img/creature.webp"><img src="../img/creature.webp" alt="Creature" width="520" height="561" loading="lazy"></a><figcaption>Creature.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Max Imprint</strong></td><td>Sets the imprint to 100%</td></tr>
+<tr><td><strong>Grow Up</strong></td><td>Makes a baby an adult</td></tr>
+<tr><td><strong>Level Up</strong></td><td>Adds 1, 5, 10 or 30 levels, or your own number</td></tr>
+<tr><td><strong>Change Gender</strong></td><td>Changes the gender</td></tr>
+<tr><td><strong>Neuter</strong></td><td>Neuters the creature</td></tr>
+<tr><td><strong>Clone</strong></td><td>Makes one more, the same as the original</td></tr>
+<tr><td><strong>Edit Creature</strong></td><td>Stat points, traits and size in one window</td></tr>
+<tr><td><strong>Add Traits</strong></td><td>Picks traits and their tier</td></tr>
+<tr><td><strong>Recolor</strong></td><td>Changes the colours</td></tr>
+<tr><td><strong>Poop</strong></td><td>Makes it poop</td></tr>
+</tbody></table></div>
+<h3>Edit Creature</h3>
+<figure style="max-width:440px"><a href="../img/edit-creature.webp"><img src="../img/edit-creature.webp" alt="Edit Creature" width="560" height="826" loading="lazy"></a><figcaption>Edit Creature: wild, mutation and tamed points of every stat. The new level is shown at the bottom.</figcaption></figure>
+<p>Nothing changes until you press <strong>Apply</strong>.</p>
+<h3>Add Traits</h3>
+<figure style="max-width:440px"><a href="../img/add-traits.webp"><img src="../img/add-traits.webp" alt="Add Traits" width="560" height="826" loading="lazy"></a><figcaption>Add Traits: press I, II or III on a trait. Every card shows what each tier gives.</figcaption></figure>
+<h3>Recolor</h3>
+<figure style="max-width:440px"><a href="../img/recolor.webp"><img src="../img/recolor.webp" alt="Recolor" width="560" height="949" loading="lazy"></a><figcaption>Recolor: pick a region, then a colour.</figcaption></figure>
+<ul>
+      <li>With <strong>Preview on the creature</strong> on, only you see the new colours until you press <strong>Apply</strong>.</li>
+      <li>Press <strong>Shift</strong> (R3 on a gamepad) to walk and look around while the window stays open. Press it again to get the mouse back.</li>
+</ul>
+    </section>
+    <section class="sec" id="breeding">
+    <h2>Breeding</h2>
+<figure style="max-width:440px"><a href="../img/breeding.webp"><img src="../img/breeding.webp" alt="Breeding" width="520" height="561" loading="lazy"></a><figcaption>Breeding.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Hatch</strong></td><td>Hatches the fertilized egg you aim at</td></tr>
+<tr><td><strong>Lay Egg</strong></td><td>A female lays a normal egg</td></tr>
+<tr><td><strong>Give Birth</strong></td><td>A pregnant creature gives birth now</td></tr>
+<tr><td><strong>Ready to Mate</strong></td><td>Clears the mating cooldown</td></tr>
+<tr><td><strong>Fertilize</strong></td><td>A female lays a fertilized egg or becomes pregnant, no male needed</td></tr>
+<tr><td><strong>Instant Baby</strong></td><td>You get the baby in a Cryopod, or the fertilized egg for egg layers, in your inventory</td></tr>
+<tr><td><strong>Break Egg</strong></td><td>Breaks the egg you aim at</td></tr>
+</tbody></table></div>
+    </section>
+    <section class="sec" id="ownership">
+    <h2>Ownership</h2>
+<figure style="max-width:440px"><a href="../img/ownership.webp"><img src="../img/ownership.webp" alt="Ownership" width="520" height="561" loading="lazy"></a><figcaption>Ownership.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Inspect</strong></td><td>Shows who owns it and what is inside</td></tr>
+<tr><td><strong>Take Ownership</strong></td><td>It becomes yours</td></tr>
+<tr><td><strong>Give to Tribe</strong></td><td>Gives it to a tribe. Right click picks the tribe</td></tr>
+<tr><td><strong>Give to Player</strong></td><td>Gives it to a player, online or offline. If the player is in a tribe, it belongs to that tribe</td></tr>
+<tr><td><strong>Unlock</strong></td><td>Removes the lock and the pin code</td></tr>
+<tr><td><strong>Join This Tribe</strong></td><td>Puts you in the tribe that owns it</td></tr>
+<tr><td><strong>Open Inventory</strong></td><td>Opens a locked box, a creature or a player</td></tr>
+</tbody></table></div>
+    </section>
+    <section class="sec" id="move">
+    <h2>Move</h2>
+<figure style="max-width:440px"><a href="../img/move.webp"><img src="../img/move.webp" alt="Move" width="520" height="561" loading="lazy"></a><figcaption>Move.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Teleport There</strong></td><td>Takes you to the place you aim at</td></tr>
+<tr><td><strong>Bring</strong></td><td>Brings the creature or player to you</td></tr>
+<tr><td><strong>Send Back</strong></td><td>Sends it back to where it was</td></tr>
+<tr><td><strong>Unstuck</strong></td><td>Puts it back on the ground</td></tr>
+<tr><td><strong>To Cryopod</strong></td><td>Puts the creature in a Cryopod in your inventory. Wild creatures are tamed first; dead ones come back to life with full health</td></tr>
+<tr><td><strong>Saved Places</strong></td><td>Save a place with a name and teleport to it later</td></tr>
+</tbody></table></div>
+    </section>
+    <section class="sec" id="control">
+    <h2>Control</h2>
+<figure style="max-width:440px"><a href="../img/control.webp"><img src="../img/control.webp" alt="Control" width="520" height="561" loading="lazy"></a><figcaption>Control.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Knock Out / Wake Up</strong></td><td>Knocks the target out, or wakes it up if it is already out</td></tr>
+<tr><td><strong>Freeze</strong></td><td>Holds it in place. Shoot again to let it go</td></tr>
+<tr><td><strong>Protect</strong></td><td>It takes no damage. Shoot again to end it</td></tr>
+<tr><td><strong>Strip Inventory</strong></td><td>Puts everything it carries in a bag</td></tr>
+<tr><td><strong>Hide / Show</strong></td><td>Hides it. Shoot again to bring it back</td></tr>
+</tbody></table></div>
+    </section>
+    <section class="sec" id="build">
+    <h2>Build</h2>
+<figure style="max-width:440px"><a href="../img/build.webp"><img src="../img/build.webp" alt="Build" width="520" height="561" loading="lazy"></a><figcaption>Build.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Copy Building</strong></td><td>Copies the whole building and saves it</td></tr>
+<tr><td><strong>Paste Building</strong></td><td>Builds a saved building. Right click picks another one</td></tr>
+<tr><td><strong>Move Building</strong></td><td>Moves the building to another place</td></tr>
+<tr><td><strong>Change Owner</strong></td><td>Gives the whole building to another tribe. Items inside go with it, creatures stay with their tribe</td></tr>
+<tr><td><strong>Pick Up</strong></td><td>Gives you the structure back as an item. Empty it first</td></tr>
+<tr><td><strong>Reset Decay</strong></td><td>Starts the decay timer again. With the scope Tribe it does the whole tribe</td></tr>
+<tr><td><strong>Undo</strong></td><td>Takes back your last paste, move or destroy</td></tr>
+<tr><td><strong>Admin Structures</strong></td><td>Places one of the <a href="#structures">admin structures</a></td></tr>
+</tbody></table></div>
+<h3>Placing a building</h3>
+<figure><a href="../img/paste.webp"><img src="../img/paste.webp" alt="Preview of Paste Building" width="1280" height="720" loading="lazy"></a><figcaption>Paste Building. Green: it fits. Red: it does not; the reason is shown.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Left click</strong></td><td>Builds it</td></tr>
+<tr><td><strong>Mouse wheel</strong></td><td>Turns it</td></tr>
+<tr><td><strong>Shift + mouse wheel</strong></td><td>Moves it up or down</td></tr>
+<tr><td><strong>Right click</strong></td><td>Picks another building</td></tr>
+</tbody></table></div>
+<p>A pasted building belongs to you and its boxes are empty, unless you choose the old owner or to copy the items in the Paste Building window.</p>
+    </section>
+    <section class="sec" id="zones-guide">
+    <h2>Zones</h2>
+<figure style="max-width:440px"><a href="../img/zones-wheel.webp"><img src="../img/zones-wheel.webp" alt="Zones" width="520" height="561" loading="lazy"></a><figcaption>Zones in the wheel.</figcaption></figure>
+<ol class="steps">
+      <li>Choose a zone in the wheel. <strong>Right click</strong> sets the radius, the dome and the text players see when they walk in.</li>
+      <li><strong>Left click</strong> on the ground. A <strong>Zone Totem</strong> marks the middle.</li>
+      <li>To change it later, open <strong>Settings</strong> on the totem, or use <strong>Buildings → Zones</strong>.</li>
+</ol>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Safe Zone</strong></td><td>Nobody takes damage, structures too</td></tr>
+<tr><td><strong>No Building</strong></td><td>Nothing can be placed</td></tr>
+<tr><td><strong>No Flying</strong></td><td>Flyers must land</td></tr>
+<tr><td><strong>No Attacking</strong></td><td>Nobody can attack</td></tr>
+<tr><td><strong>Low Gravity</strong></td><td>Long, slow jumps</td></tr>
+<tr><td><strong>Show Zones</strong></td><td>Shows you the name and size of every zone on the map</td></tr>
+<tr><td><strong>Delete Zone</strong></td><td>Removes the zone you aim at</td></tr>
+</tbody></table></div>
+<figure style="max-width:440px"><a href="../img/zone-totem.webp"><img src="../img/zone-totem.webp" alt="Zone Totem settings" width="560" height="826" loading="lazy"></a><figcaption>The settings of a Zone Totem.</figcaption></figure>
+<ul>
+      <li>The radius goes from 10 to 1000 m.</li>
+      <li>Every zone has one rule. Need two rules in one place? Place two zones.</li>
+      <li>An admin who holds the rifle can still build, fly and attack in a zone.</li>
+</ul>
+<figure><a href="../img/zone-show.webp"><img src="../img/zone-show.webp" alt="Show Zones" width="1280" height="512" loading="lazy"></a><figcaption>Show Zones: names and sizes over every zone.</figcaption></figure>
+    </section>
+    <section class="sec" id="destroy">
+    <h2>Destroy</h2>
+<figure style="max-width:440px"><a href="../img/destroy.webp"><img src="../img/destroy.webp" alt="Destroy" width="520" height="561" loading="lazy"></a><figcaption>Destroy.</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Kill</strong></td><td>Kills the creature or player</td></tr>
+<tr><td><strong>Destroy</strong></td><td>Removes what you aim at, no loot</td></tr>
+<tr><td><strong>Destroy Area</strong></td><td>Removes everything inside the ring</td></tr>
+<tr><td><strong>Wipe Structures</strong></td><td>Removes all structures of the tribe</td></tr>
+<tr><td><strong>Wipe Tames</strong></td><td>Removes all tames of the tribe</td></tr>
+<tr><td><strong>Wipe Species</strong></td><td>Removes all wild creatures of this kind</td></tr>
+</tbody></table></div>
+<div class="note"><p>Destroy Area and the three Wipe tools need <strong>two shots</strong>. The first one shows how many things will go, the second one within 5 seconds does it.</p></div>
+<ul>
+      <li>Structures destroyed with the rifle can come back for 24 hours: <strong>Undo</strong> in the wheel or <strong>Buildings → Destroyed</strong>.</li>
+      <li>Tamed creatures go to <strong>Creatures → Recycle Bin</strong> for 24 hours.</li>
+      <li>Wild creatures do not come back.</li>
+</ul>
+<h3>Favorites</h3>
+<figure style="max-width:440px"><a href="../img/favorites.webp"><img src="../img/favorites.webp" alt="Favorites" width="520" height="561" loading="lazy"></a><figcaption>Favorites (Shift + R): the tools you need most, in one wheel.</figcaption></figure>
+    </section>
+    <section class="sec" id="players">
+    <h2>Players</h2>
+<figure><a href="../img/players.webp"><img src="../img/players.webp" alt="Players" width="1200" height="746" loading="lazy"></a><figcaption>Players (Shift + P).</figcaption></figure>
+<ul>
+      <li><strong>Go and look</strong>: Teleport To, Bring, Send Back, Spectate, Inventory, Message and Rename.</li>
+      <li><strong>Spectate</strong>: the player cannot see you. <strong>Shift + X</strong> stops it and takes you back to where you were.</li>
+      <li><strong>Give and punish</strong>: Give Items, Give Level, Give XP, Engrams, Warn, Kick and Ban. A ban can have an end time.</li>
+      <li><strong>Engrams</strong>: pick them one by one, or all engrams of a boss.</li>
+      <li><strong>Warnings &amp; Notes</strong>: all admins see them.</li>
+      <li><strong>Lost Items</strong>: everything the player carried when they died. Choose what to give back.</li>
+      <li><strong>Lost Creatures</strong>: dead tames of the player. <strong>Bring to Me</strong> puts the creature in front of you, <strong>Bring Back</strong> returns it to its place and owner.</li>
+      <li><strong>Admin Activity</strong>: what admins did to this player.</li>
+      <li><strong>Chat</strong>: a private chat with the player. Only an admin can start it; <strong>End Chat</strong> closes it.</li>
+</ul>
+<p>Use the map list in the title bar to see another map of your cluster. Buttons that need the player on your map are off for players on other maps.</p>
+    </section>
+    <section class="sec" id="tribes">
+    <h2>Tribes</h2>
+<figure><a href="../img/tribes.webp"><img src="../img/tribes.webp" alt="Tribes" width="1200" height="746" loading="lazy"></a><figcaption>Tribes (Shift + T).</figcaption></figure>
+<ul>
+      <li><strong>Go to Base</strong>, <strong>Join Tribe</strong>, <strong>Message Tribe</strong>, <strong>Reset Decay</strong> and <strong>Rename</strong>.</li>
+      <li><strong>Transfer All</strong> gives everything of the tribe to another tribe.</li>
+      <li><strong>Members</strong>: add or remove players and choose the leader.</li>
+      <li><strong>Tribe Log</strong>: read the log of the tribe.</li>
+</ul>
+    </section>
+    <section class="sec" id="creatures">
+    <h2>Creatures</h2>
+<figure><a href="../img/creatures.webp"><img src="../img/creatures.webp" alt="Creatures: Creator" width="1200" height="746" loading="lazy"></a><figcaption>Creatures (Shift + C): the Creator.</figcaption></figure>
+<ol class="steps">
+      <li>Pick a creature on the left. <strong>+</strong> adds it to the bundle with normal settings.</li>
+      <li>Set the level, gender, imprint, name, saddle, colours, traits and stat points in the middle.</li>
+      <li><strong>Give Now</strong> gives only this one. <strong>Add to Bundle</strong> puts it in the bundle on the right.</li>
+</ol>
+<ul>
+      <li>With <strong>State: Wild</strong> you can only press <strong>Spawn Here</strong>. Wild creatures do not go into bundles.</li>
+      <li><strong>All Creatures</strong>: find creatures on the map, go to them, put them in a Cryopod or remove them.</li>
+      <li><strong>Recycle Bin</strong>: dead and deleted tames stay here for 24 hours, with their items.</li>
+</ul>
+    </section>
+    <section class="sec" id="items">
+    <h2>Items and bundles</h2>
+<figure><a href="../img/items.webp"><img src="../img/items.webp" alt="Items: Creator" width="1200" height="746" loading="lazy"></a><figcaption>Items (Shift + Q): the Creator.</figcaption></figure>
+<ul>
+      <li>Items of your other mods are in the list too. Use the <strong>Mods</strong> filter.</li>
+      <li>Set the quality, amount, blueprint, name and, with <strong>Exact Stats</strong>, the real values.</li>
+      <li>The <strong>bundle</strong> on the right is shared with the Creatures page, so one bundle can hold items and creatures.</li>
+      <li><strong>Give to</strong>: me, a player, a tribe or everyone who is online. The button shows who gets it.</li>
+      <li>If the inventory of a player is full, the player gets nothing and you see who and why.</li>
+      <li><strong>Save Bundle</strong> keeps it for later. You find it under <strong>Saved Bundles</strong>, up to 60.</li>
+      <li><strong>New Bundle from My Inventory</strong> makes a bundle of what you carry. A filled Cryopod becomes a copy of its creature; yours stays with you.</li>
+      <li><strong>Item Search</strong>: who has this item, and in which box?</li>
+</ul>
+<h3 id="giftbox">Goblin Gift Box</h3>
+<ol class="steps">
+      <li>Make a bundle and choose <strong>Give as: Gift Box</strong>.</li>
+      <li>In the settings choose the name, who it belongs to, a note, the day it can be opened and the ribbon colour.</li>
+      <li>Give it to the player, or take it yourself and place it anywhere, even in a base of another tribe.</li>
+</ol>
+<p>Only an admin can see what is inside before it is opened. How it works for players: <a href="../player/#gift">Gift box</a>.</p>
+    </section>
+    <section class="sec" id="buildings">
+    <h2>Buildings</h2>
+<figure><a href="../img/zones.webp"><img src="../img/zones.webp" alt="Buildings: Zones" width="1200" height="746" loading="lazy"></a><figcaption>Buildings (Shift + B): Zones.</figcaption></figure>
+<ul>
+      <li><strong>Saved Buildings</strong>: every building you copied. Paste, rename or delete it. You can paste it on every map of your cluster.</li>
+      <li><strong>Abandoned</strong>: bases whose owner has not been there for 5, 14 or 30 days. Go there, reset the decay, take it over, save a copy or destroy it.</li>
+      <li><strong>Destroyed</strong>: what was destroyed with the rifle in the last 24 hours. It comes back in the same place for the same owner.</li>
+      <li><strong>Zones</strong>: change, visit or delete every zone.</li>
+      <li><strong>Structure Counts</strong>: how many structures each tribe has.</li>
+      <li><strong>Admin Structures</strong>: see below.</li>
+</ul>
+    </section>
+    <section class="sec" id="structures">
+    <h2>Admin structures</h2>
+<figure><a href="../img/admin-structures.webp"><img src="../img/admin-structures.webp" alt="Buildings: Admin Structures" width="1200" height="746" loading="lazy"></a><figcaption>Buildings → Admin Structures.</figcaption></figure>
+<p>Only admins can place, set up and remove them. They take no damage and never decay. To change one, hold <strong>E</strong> on it and choose <strong>Settings</strong>; to take it away choose <strong>Remove</strong>.</p>
+<div class="table-wrap"><table><thead><tr><th>Structure</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Admin Resource Vault</strong></td><td>Every resource, also from your mods. It never runs out and nothing can be put in</td></tr>
+<tr><td><strong>Admin Building Vault</strong></td><td>Every structure, also from your mods</td></tr>
+<tr><td><strong>Goblin Generator</strong></td><td>Power without fuel</td></tr>
+<tr><td><strong>Goblin Sign</strong></td><td>Your text on a board</td></tr>
+<tr><td><strong>Goblin Gate</strong></td><td>Players walk in and come out somewhere else</td></tr>
+</tbody></table></div>
+<p><strong>Remove All</strong> in the Buildings window removes all structures of that kind on every map. A map that is offline does it when it starts.</p>
+<h3>Goblin Gate</h3>
+<figure style="max-width:440px"><a href="../img/gate.webp"><img src="../img/gate.webp" alt="Goblin Gate settings" width="560" height="826" loading="lazy"></a><figcaption>Goblin Gate.</figcaption></figure>
+<ul>
+      <li><strong>One Place</strong>: everyone who walks in goes to the same gate or saved place. <strong>Nowhere</strong>: players only arrive here.</li>
+      <li><strong>Players Choose</strong>: players pick from the places you tick.</li>
+      <li><strong>Make them lead here</strong>: the ticked gates all lead to this one.</li>
+      <li><strong>Riding a creature</strong>: allow or block it.</li>
+      <li><strong>Wait after a fight</strong>: how long a player must wait after a fight. 0 turns it off.</li>
+      <li>Gates work on one map, not between maps. Close a gate and its swirl stops.</li>
+</ul>
+<h3>Goblin Generator</h3>
+<figure style="max-width:440px"><a href="../img/generator.webp"><img src="../img/generator.webp" alt="Goblin Generator settings" width="560" height="826" loading="lazy"></a><figcaption>Goblin Generator.</figcaption></figure>
+<ul>
+      <li><strong>E</strong> turns it on or off.</li>
+      <li>The range goes from 5 to 100 foundations. <strong>Show Range</strong> draws it on the ground for 10 seconds, only for you.</li>
+      <li>It gives power to everyone in range or to <strong>One Tribe</strong>.</li>
+</ul>
+<h3>Goblin Sign</h3>
+<figure><a href="../img/sign.webp"><img src="../img/sign.webp" alt="Goblin Sign settings" width="1100" height="674" loading="lazy"></a><figcaption>Goblin Sign: every line has its own text, font, size, style and colour.</figcaption></figure>
+    </section>
+    <section class="sec" id="world">
+    <h2>World</h2>
+<figure><a href="../img/world.webp"><img src="../img/world.webp" alt="World: Controls" width="1200" height="566" loading="lazy"></a><figcaption>World (Shift + K).</figcaption></figure>
+<ul>
+      <li><strong>Time</strong>: set the time of day.</li>
+      <li><strong>Announcement</strong>: big text on every screen, on this map or on all maps.</li>
+      <li><strong>Cleanup</strong>: remove bags, dropped items and sleeping bags without an owner. Remove deletes all of them, also new ones.</li>
+      <li><strong>Save World</strong> saves the map.</li>
+      <li><strong>Automation → Automatic Messages</strong>: up to 20 messages, one every 15, 30 or 60 minutes.</li>
+      <li><strong>Automation → Wild Respawn</strong>: all wild creatures of the map are renewed daily or weekly at the time you choose (server time). Players get a warning 5 minutes before.</li>
+      <li><strong>Server Status</strong>: players, FPS, uptime, creatures and structures.</li>
+</ul>
+    </section>
+    <section class="sec" id="commands">
+    <h2>Commands</h2>
+<figure><a href="../img/commands.webp"><img src="../img/commands.webp" alt="Commands" width="1200" height="746" loading="lazy"></a><figcaption>Commands: pick one, fill in the fields, press Run.</figcaption></figure>
+<p>Useful admin commands as buttons. You never type an ID or a class path; players, tribes, creatures and items are picked from lists. Red commands ask first. <strong>Use Again</strong> on the right fills in the fields of an earlier command.</p>
+<div class="table-wrap"><table><thead><tr><th>Group</th><th>Examples</th></tr></thead><tbody>
+<tr><td><strong>You</strong></td><td>Infinite Weight, Instant Harvest, Refill Stats, Creatures Ignore Me, Teleport to Coordinates, Give Armor Set, Give Weapon Set</td></tr>
+<tr><td><strong>Player</strong></td><td>Give Tek Engrams, Respawn Player, Give All Explorer Notes, Unlock Emote, Max Ascension, Join Full Server</td></tr>
+<tr><td><strong>Tribe</strong></td><td>Move Player to Tribe, Count Tribe Structures, Destroy Tribe Structures</td></tr>
+<tr><td><strong>Creature</strong></td><td>Destroy Wild Creatures, Mating, Set Baby Age, Clear Cryo Sickness, Spawn Egg</td></tr>
+<tr><td><strong>Server</strong></td><td>Message of the Day, Set Day Speed, Make Save Backup, Regrow Plants and Rocks, World Buffs</td></tr>
+<tr><td><strong>Advanced</strong></td><td>Any other command of the game, by its name</td></tr>
+</tbody></table></div>
+    </section>
+    <section class="sec" id="logs">
+    <h2>Logs and Discord</h2>
+<figure><a href="../img/logs.webp"><img src="../img/logs.webp" alt="Logs" width="1200" height="746" loading="lazy"></a><figcaption>Logs (Shift + L).</figcaption></figure>
+<ul>
+      <li>Every admin action: who, what, where and when. Every admin can read it, nobody can delete it.</li>
+      <li>Filter by admin, action or date. <strong>Go To</strong> takes you to the place, on your own map.</li>
+      <li>To send the log to Discord, paste a webhook address at the bottom and press <strong>Save</strong>.</li>
+</ul>
+    </section>
+    <section class="sec" id="cluster">
+    <h2>Cluster</h2>
+<p>On a cluster, players, chat, warnings, bundles, saved places, saved buildings and logs are the same on every map. Open <strong>Cluster</strong> in the left menu to see your maps.</p>
+<ul>
+      <li><strong>Auto</strong>: maps that run on the same machine link by themselves. You need nothing else.</li>
+      <li><strong>Nitrado</strong>: paste a Nitrado token once, press <strong>Connect</strong> and then <strong>Scan</strong>. Join each map of your cluster once; it saves the token by itself. How to get the token: <a href="../../nitrado-link/">Link your Nitrado servers</a>.</li>
+      <li><strong>Off</strong>: this map works alone.</li>
+      <li><strong>Waiting</strong> counts changes that were not sent yet. An offline map gets them when it starts.</li>
+</ul>
+    </section>
+    <section class="sec" id="size">
+    <h2>Window size</h2>
+<p>Choose <strong>UI SIZE</strong> in the bottom right corner of the window: <strong>S</strong>, <strong>M</strong> (default), <strong>L</strong> or <strong>XL</strong>. Every admin has their own size.</p>
+    </section>
+    <section class="sec" id="diagnostics">
+    <h2>Diagnostics</h2>
+<ol class="steps">
+      <li>Right after a problem, and before the server restarts, open <strong>Diagnostics</strong> in the left menu. Write what happened and press <strong>Create Diagnostics</strong>.</li>
+      <li>Press <strong>Upload</strong>, then <strong>Copy Link</strong>. The report has no player IDs, addresses or chat texts, but anyone with the link can read it.</li>
+      <li>Open a ticket in the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a> and paste the link. Tell us what you did and what you expected.</li>
+</ol>
+    </section>
+    <nav class="pager" aria-label="Sections"></nav>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Mod Goblins — mods for ARK: Survival Ascended</span>
+    <a href="https://discord.gg/modgoblins">Discord support</a>
+  </div>
+</footer>
+<script src="../../assets/zoom.js?v=1"></script>
+<script src="../../assets/site.js?v=5"></script>
+</body>
+</html>
