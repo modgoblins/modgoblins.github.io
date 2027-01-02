@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goblin Cluster Market Admin guide — Mod Goblins Wiki</title>
-<meta name="description" content="Goblin Cluster Market admin guide: owner code, economy, rules, Creator, rewards, the market stall, roles, freeze, backups, cluster and Discord.">
+<meta name="description" content="Goblin Cluster Market admin guide: owner code, economy, rules, bans, Creator, rewards, the market stall, roles, freeze, backups, cluster and Discord.">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=10">
 </head>
@@ -40,6 +40,7 @@
       <li><a href="#ticker">Ticker</a></li>
       <li><a href="#rules">Item rules and price limits</a></li>
       <li><a href="#locked">Locked tribes</a></li>
+      <li><a href="#bans">Bans and removing listings</a></li>
       <li><a href="#creator">Creator</a></li>
       <li><a href="#rewards">Rewards</a></li>
       <li><a href="#logs">Logs and diagnostics</a></li>
@@ -66,7 +67,7 @@
       <li>Set the economy (<a href="#economy">Economy</a>) and the rules, then give roles to your admins (<a href="#roles">Roles</a>).</li>
     </ol>
     <p>Everything is set in game. There is nothing to edit in INI files. Changes are saved with <strong>Save changes</strong> at the bottom of each Admin tab.</p>
-    <p>The <strong>Admin</strong> page has 11 tabs: General, Economy, Income, Ticker, Item rules, Price limits, Locked tribes, Creator, Rewards, Logs and Diagnostics; a 12th, <strong>Crafting</strong>, appears when the <a href="#stall">Market Stall</a> is on. The <strong>Owner</strong> page has 8: Ownership, Roles, Freeze, Owner tools, Backup, Cluster, Webhook and UI.</p>
+    <p>The <strong>Admin</strong> page has 12 tabs: General, Economy, Income, Ticker, Item rules, Price limits, Locked tribes, Bans, Creator, Rewards, Logs and Diagnostics; a 13th, <strong>Crafting</strong>, appears when the <a href="#stall">Market Stall</a> is on. The <strong>Owner</strong> page has 8: Ownership, Roles, Freeze, Owner tools, Backup, Cluster, Webhook and UI.</p>
     </section>
     <section class="sec" id="general">
     <h2>General</h2>
@@ -129,6 +130,26 @@
 <figure><a href="../img/a07-locked-tribes.webp"><img src="../img/a07-locked-tribes.webp" alt="Admin: Locked tribes" width="1150" height="670" loading="lazy"></a><figcaption>Tribes closed while their owner was unknown.</figcaption></figure>
     <p>When a tribe is closed and its owner is unknown, its wallet, listings and claims wait here. Choose the tribe to give it to a player, or delete it.</p>
     </section>
+    <section class="sec" id="bans">
+    <h2>Bans and removing listings</h2>
+<figure><a href="../img/a20-bans.webp"><img src="../img/a20-bans.webp" alt="Admin: Bans" width="1150" height="673" loading="lazy"></a><figcaption>Pick a player or a tribe, how long and the reason.</figcaption></figure>
+    <ol class="steps">
+      <li>Open <strong>Admin → Bans</strong>. Under <strong>WHO</strong> choose <strong>Players</strong> or <strong>Tribes</strong> and pick one from the list (search by name).</li>
+      <li>Choose <strong>How long</strong>: <strong>1 hour</strong>, <strong>1 day</strong>, <strong>7 days</strong> or <strong>Permanent</strong>, and type the <strong>Reason</strong>. The player sees it.</li>
+      <li>Press the ban button (for example <strong>Ban for 1 day</strong>).</li>
+    </ol>
+    <p>A banned player or tribe cannot buy, sell or send money, and their open listings are hidden until the ban ends. Items waiting in Claim can still be taken.</p>
+<figure><a href="../img/a20b-bans-list.webp"><img src="../img/a20b-bans-list.webp" alt="Admin: Bans, Banned now" width="1150" height="673" loading="lazy"></a><figcaption>Banned now: time left, reason, who banned, Lift ban.</figcaption></figure>
+    <p><strong>BANNED NOW</strong> lists every ban with the time left (or Permanent), the reason and who set it. <strong>Lift ban</strong> ends it early.</p>
+    <h3>Remove a listing or a buy order</h3>
+<figure><a href="../img/a21-remove-listing.webp"><img src="../img/a21-remove-listing.webp" alt="The REMOVE LISTING box" width="1150" height="673" loading="lazy"></a><figcaption>Remove a listing with a reason; the item goes back to the seller's Claim.</figcaption></figure>
+    <ol class="steps">
+      <li>In the Market, pin someone else's listing and press <strong>REMOVE LISTING</strong> (marked ADMIN).</li>
+      <li>Type the <strong>Reason</strong> and press <strong>REMOVE</strong>.</li>
+    </ol>
+    <p>The item is not deleted: it goes back to the seller's Claim page, and the seller sees the reason. A buy order is removed the same way with <strong>REMOVE ORDER</strong> (marked ADMIN) on the order's panel; the money still set aside goes back to its owner.</p>
+    <p>Admins see the Bans tab and the remove buttons only if their <a href="#roles">permissions</a> allow it.</p>
+    </section>
     <section class="sec" id="creator">
     <h2>Creator</h2>
 <figure><a href="../img/a08-creator-items.webp"><img src="../img/a08-creator-items.webp" alt="Admin: Creator, Items" width="1150" height="670" loading="lazy"></a><figcaption>Pick an item and set its quality and stats.</figcaption></figure><figure><a href="../img/a08b-creator-creatures.webp"><img src="../img/a08b-creator-creatures.webp" alt="Admin: Creator, Creatures" width="1150" height="670" loading="lazy"></a><figcaption>Creatures, including modded ones.</figcaption></figure><figure><a href="../img/a08c-creator-saved.webp"><img src="../img/a08c-creator-saved.webp" alt="Admin: Creator, Saved" width="1150" height="670" loading="lazy"></a><figcaption>Saved items, creatures and bundles.</figcaption></figure>
@@ -153,6 +174,8 @@
     <h2>Logs and diagnostics</h2>
 <figure><a href="../img/a10-logs.webp"><img src="../img/a10-logs.webp" alt="Admin: Logs" width="1150" height="670" loading="lazy"></a><figcaption>Sales, buys, listings and admin actions.</figcaption></figure><figure><a href="../img/a11-diagnostics.webp"><img src="../img/a11-diagnostics.webp" alt="Admin: Diagnostics" width="1150" height="670" loading="lazy"></a><figcaption>Create diagnostics and send the link to support.</figcaption></figure>
     <p><strong>Logs</strong> lists sales, buys, listings and admin actions with search and filters.</p>
+<figure><a href="../img/a22-purchases.webp"><img src="../img/a22-purchases.webp" alt="Admin: Logs, Purchases" width="1150" height="673" loading="lazy"></a><figcaption>Purchases: who bought what, for how much, from whom.</figcaption></figure>
+    <p><strong>Logs → Purchases</strong> shows every purchase in one line: date, map and "<em>buyer</em> bought <em>n</em> x <em>item</em> for <em>price</em> from <em>seller</em>". Deliveries to buy orders carry the <strong>Buy order</strong> tag. Search by player, item or map.</p>
     <p>When something goes wrong, open <strong>Diagnostics</strong> right after the problem, press <strong>Create diagnostics</strong>, copy the link and open a ticket in the Goblin Cluster Market area of the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a>. Describe what you did, what you expected and what happened.</p>
     </section>
     <section class="sec" id="roles">
@@ -194,6 +217,8 @@
       <li><strong>Cluster settings sync:</strong> when on, a Save on one map reaches every map of the cluster.</li>
       <li><strong>Nitrado:</strong> paste a Nitrado long-life token and press <strong>Connect</strong>; the maps of your account are linked. Steps are shown on the tab; how to create the token: <a href="../../nitrado-link/">Link your Nitrado servers</a>.</li>
     </ul>
+<figure><a href="../img/a23-map-switch.webp"><img src="../img/a23-map-switch.webp" alt="Owner: Cluster, Market on each map" width="1150" height="673" loading="lazy"></a><figcaption>Market on each map: switch market features off on this map.</figcaption></figure>
+    <p><strong>MARKET ON EACH MAP</strong> switches market features off on the map you are on: <strong>Buy</strong>, <strong>Sell</strong>, <strong>Claim</strong>, <strong>Black Market</strong>, <strong>Giveaway</strong>, <strong>Starter Kits</strong> and <strong>Buy Orders</strong>. <strong>Close all</strong> / <strong>Open all</strong> set them all; press <strong>Save</strong>. Owners and co-owners can still use them; <a href="#freeze">Freeze</a> is separate.</p>
     </section>
     <section class="sec" id="webhook">
     <h2>Webhook</h2>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goblin Cluster Market Player guide — Mod Goblins Wiki</title>
-<meta name="description" content="How to use Goblin Cluster Market as a player: buy, sell, claim, wallets, rewards and tribe settings, and the market stall.">
+<meta name="description" content="How to use Goblin Cluster Market as a player: buy, sell, buy orders, claim, wallets, rewards and tribe settings, and the market stall.">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=10">
 </head>
@@ -38,12 +38,14 @@
       <li><a href="#buy">Find and buy</a></li>
       <li><a href="#creatures">Creatures</a></li>
       <li><a href="#sell">Sell</a></li>
+      <li><a href="#buyorders">Buy Orders</a></li>
       <li><a href="#listings">My Listings</a></li>
       <li><a href="#claim">Claim</a></li>
       <li><a href="#wallet">Wallet</a></li>
       <li><a href="#rewards">Black Market, Giveaways, Starter Kits</a></li>
       <li><a href="#tribe">Tribe</a></li>
       <li><a href="#notify">Notifications</a></li>
+      <li><a href="#moderation">Removed listings and bans</a></li>
       </ol>
       </div>
     </nav>
@@ -77,7 +79,7 @@
     <h2>The window</h2>
 <figure><a href="../img/p02-market.webp"><img src="../img/p02-market.webp" alt="The market window with the Market page open" width="1150" height="670" loading="lazy"></a><figcaption>The Market page: menu on the left, wallets at the top, the ticker below them.</figcaption></figure>
     <ul>
-      <li><strong>Menu on the left</strong> in four groups: <strong>Market</strong> (Market, Sell, My Listings, Claim, Wallet), <strong>Rewards</strong> (Black Market, Giveaways, Starter Kits), <strong>Tribe</strong> and <strong>Server</strong> (Admin, Owner; only for the people allowed to use them).</li>
+      <li><strong>Menu on the left</strong> in four groups: <strong>Market</strong> (Market, Sell, Buy Orders, My Listings, Claim, Wallet), <strong>Rewards</strong> (Black Market, Giveaways, Starter Kits), <strong>Tribe</strong> and <strong>Server</strong> (Admin, Owner; only for the people allowed to use them).</li>
       <li><strong>Wallets at the top:</strong> your tribe wallet and your personal wallet, in Gold, Silver and Bronze.</li>
       <li><strong>Ticker:</strong> a scrolling line with the server's message and market news (new listings, new rewards). Click a listing line to open it in the Market.</li>
       <li><strong>Top bar:</strong> the map you are on, the <strong>!</strong> panel (things that need your attention) and the bell (notifications).</li>
@@ -112,6 +114,43 @@
     </ol>
     <p>The server may set a sales tax, price limits and banned items. A listing stays open for the time the server sets; unsold items come back to your Claim page.</p>
     </section>
+    <section class="sec" id="buyorders">
+    <h2>Buy Orders</h2>
+<figure><a href="../img/p20-buy-orders.webp"><img src="../img/p20-buy-orders.webp" alt="The Buy Orders page" width="1150" height="673" loading="lazy"></a><figcaption>Buy Orders: what other players and tribes want to buy.</figcaption></figure>
+    <p>A buy order asks for an item or a creature at a price you choose. Other players deliver it and get paid at once.</p>
+    <ul>
+      <li><strong>All orders</strong> shows every open order, <strong>My orders</strong> your own. Use <strong>Search</strong>, <strong>Currency</strong> and <strong>Sort</strong> to narrow the list.</li>
+      <li>Each card shows who asks (player and tribe), how many are <strong>Delivered</strong> so far, the time left and the price each.</li>
+    </ul>
+    <h3>Place a buy order</h3>
+<figure><a href="../img/p21-new-buy-order-item.webp"><img src="../img/p21-new-buy-order-item.webp" alt="The NEW BUY ORDER box for an item" width="1150" height="673" loading="lazy"></a><figcaption>A new buy order for an item.</figcaption></figure>
+    <ol class="steps">
+      <li>Press <strong>+ NEW BUY ORDER</strong>.</li>
+      <li>Under <strong>Buy</strong> choose <strong>Item</strong> or <strong>Creature</strong>.</li>
+      <li>Item: press <strong>Choose</strong> and pick the item. Set the <strong>Minimum quality</strong>; better ones are accepted too.</li>
+      <li>Creature: pick the species and set the <strong>Minimum level</strong> (for example "Level 150 or higher").</li>
+      <li>Set the <strong>Quantity</strong>, the <strong>Price each</strong> and the <strong>Currency</strong>, and choose <strong>Pay from</strong>: <strong>Personal</strong> or <strong>Tribe</strong>.</li>
+      <li>Check <strong>Set aside now</strong> (quantity × price), the <strong>Listing fee</strong> and how long the order <strong>Lasts</strong>, then press <strong>CREATE ORDER</strong>.</li>
+    </ol>
+    <p>The money is set aside from your wallet when you create the order. What is not used comes back when the order ends or you cancel it.</p>
+    <h3>Deliver to an order</h3>
+<figure><a href="../img/p23-deliver.webp"><img src="../img/p23-deliver.webp" alt="Delivering to a buy order" width="1150" height="673" loading="lazy"></a><figcaption>Pick an order, choose a stack from your inventory and deliver.</figcaption></figure>
+    <ol class="steps">
+      <li>Select someone else's order. The panel on the right shows the <strong>Price each</strong>, how many are <strong>Still wanted</strong> and when it <strong>Ends in</strong>.</li>
+      <li>Under <strong>DELIVER FROM YOUR INVENTORY</strong> pick a matching stack.</li>
+      <li>Set the <strong>Quantity</strong> (<strong>-</strong> / <strong>+</strong> / <strong>Max</strong>). You can deliver only part of the order.</li>
+      <li>Choose <strong>Pay to</strong>: <strong>Personal</strong> or <strong>Tribe</strong>. The panel shows the <strong>Sales tax</strong> and what <strong>You get</strong>.</li>
+      <li>Press <strong>DELIVER</strong>. You are paid at once; the items go to the buyer's Claim page.</li>
+    </ol>
+    <h3>Your own orders</h3>
+<figure><a href="../img/p24-my-orders.webp"><img src="../img/p24-my-orders.webp" alt="My orders with an order selected" width="1150" height="673" loading="lazy"></a><figcaption>Your order: delivered so far, the money still set aside, and Cancel order.</figcaption></figure>
+    <ul>
+      <li>Select your order to see how many were <strong>Delivered</strong> and how much money is <strong>Still set aside</strong>.</li>
+      <li>Delivered items wait on your <a href="#claim">Claim</a> page.</li>
+      <li><strong>CANCEL ORDER</strong> ends the order; the money still set aside goes back to the wallet that paid.</li>
+    </ul>
+<figure><a href="../img/p25-claim-order.webp"><img src="../img/p25-claim-order.webp" alt="Delivered items on the Claim page" width="1150" height="673" loading="lazy"></a><figcaption>Items delivered to your order wait on the Claim page.</figcaption></figure>
+    </section>
     <section class="sec" id="listings">
     <h2>My Listings</h2>
 <figure><a href="../img/p07-my-listings.webp"><img src="../img/p07-my-listings.webp" alt="My Listings, Active tab" width="1150" height="670" loading="lazy"></a><figcaption>Your listings: Active, Sold, Cancelled and Expired.</figcaption></figure>
@@ -120,7 +159,7 @@
     <section class="sec" id="claim">
     <h2>Claim</h2>
 <figure><a href="../img/p08-claim.webp"><img src="../img/p08-claim.webp" alt="The Claim page with waiting items" width="1150" height="670" loading="lazy"></a><figcaption>Everything waiting for you, with the time left.</figcaption></figure>
-    <p>Nothing is dropped into your inventory by surprise. Purchases, cancelled and expired listings, rewards, admin gifts and withdrawn coins wait here until you take them.</p>
+    <p>Nothing is dropped into your inventory by surprise. Purchases, items delivered to your buy orders, cancelled, expired and removed listings, rewards, admin gifts and withdrawn coins wait here until you take them.</p>
     <ul>
       <li>Filter <strong>All</strong>, <strong>Personal</strong> or <strong>Tribe</strong>, and take one item or all shown items at once.</li>
       <li>Each item shows how long it waits. The server sets this time and warns you before it ends.</li>
@@ -157,6 +196,16 @@
 <figure><a href="../img/p14-notifications.webp"><img src="../img/p14-notifications.webp" alt="The notifications list" width="1150" height="670" loading="lazy"></a><figcaption>The bell: sales, waiting items and admin gifts.</figcaption></figure><figure><a href="../img/p15-important.webp"><img src="../img/p15-important.webp" alt="The Important panel" width="1150" height="670" loading="lazy"></a><figcaption>The ! panel shows what needs your attention.</figcaption></figure>
     <p>The bell tells you when your listing sold, when money arrived and when something is waiting on your Claim page, also while the window is closed. <strong>Mark all read</strong> clears the list.</p>
     <p>When the owner freezes the market, a notice with the reason is shown and you cannot buy, sell, claim or move money on that map until it opens again.</p>
+    </section>
+    <section class="sec" id="moderation">
+    <h2>Removed listings and bans</h2>
+<figure><a href="../img/p26-banned.webp"><img src="../img/p26-banned.webp" alt="The market of a banned player" width="1150" height="673" loading="lazy"></a><figcaption>A banned player sees the reason and the time left; Claim stays open.</figcaption></figure>
+    <ul>
+      <li><strong>Removed listing:</strong> an admin can remove a listing that breaks the server's rules. The item is not deleted: it goes back to your Claim page and you see the reason.</li>
+      <li><strong>Ban:</strong> an admin can ban a player or a tribe from trading for a time or for good. A red strip shows <strong>You can't trade right now</strong>, the reason and the time left.</li>
+      <li>While banned you cannot buy, sell or send money. Market, Sell, Buy Orders, Black Market, Giveaways and Starter Kits are locked, and your open listings are hidden until the ban ends.</li>
+      <li>Your <strong>Claim</strong> page stays open: you can still take the items waiting there.</li>
+    </ul>
     </section>
     <nav class="pager" aria-label="Sections"></nav>
     </article>
