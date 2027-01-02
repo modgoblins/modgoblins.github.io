@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goblin Cluster Market Admin guide — Mod Goblins Wiki</title>
-<meta name="description" content="Goblin Cluster Market admin guide: owner code, economy, rules, Creator, rewards, roles, freeze, backups, cluster and Discord.">
+<meta name="description" content="Goblin Cluster Market admin guide: owner code, economy, rules, bans, Creator, rewards, the market stall, roles, freeze, backups, cluster and Discord.">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=10">
 </head>
@@ -34,11 +34,13 @@
       <ol>
       <li><a href="#start">First steps</a></li>
       <li><a href="#general">General</a></li>
+      <li><a href="#stall">Goblin Cluster Market Stall</a></li>
       <li><a href="#economy">Economy</a></li>
       <li><a href="#income">Income</a></li>
       <li><a href="#ticker">Ticker</a></li>
       <li><a href="#rules">Item rules and price limits</a></li>
       <li><a href="#locked">Locked tribes</a></li>
+      <li><a href="#bans">Bans and removing listings</a></li>
       <li><a href="#creator">Creator</a></li>
       <li><a href="#rewards">Rewards</a></li>
       <li><a href="#logs">Logs and diagnostics</a></li>
@@ -58,28 +60,46 @@
     </div>
     <section class="sec" id="start">
     <h2>First steps</h2>
-<figure><a href="../img/o01-ownership.webp"><img src="../img/o01-ownership.webp" alt="Owner: Ownership" width="1150" height="667" loading="lazy"></a><figcaption>The owner code, shown masked.</figcaption></figure>
+<figure><a href="../img/o01-ownership.webp"><img src="../img/o01-ownership.webp" alt="Owner: Ownership" width="1150" height="670" loading="lazy"></a><figcaption>The owner code, shown masked.</figcaption></figure>
     <ol class="steps">
       <li>An ARK admin opens the market and creates the <strong>owner code</strong>. That player becomes the owner.</li>
       <li>Keep the owner code private. It lets you transfer the ownership and recover it, and it confirms restores and the season wipe.</li>
       <li>Set the economy (<a href="#economy">Economy</a>) and the rules, then give roles to your admins (<a href="#roles">Roles</a>).</li>
     </ol>
     <p>Everything is set in game. There is nothing to edit in INI files. Changes are saved with <strong>Save changes</strong> at the bottom of each Admin tab.</p>
-    <p>The <strong>Admin</strong> page has 11 tabs: General, Economy, Income, Ticker, Item rules, Price limits, Locked tribes, Creator, Rewards, Logs and Diagnostics. The <strong>Owner</strong> page has 8: Ownership, Roles, Freeze, Owner tools, Backup, Cluster, Webhook and UI.</p>
+    <p>The <strong>Admin</strong> page has 12 tabs: General, Economy, Income, Ticker, Item rules, Price limits, Locked tribes, Bans, Creator, Rewards, Logs and Diagnostics; a 13th, <strong>Crafting</strong>, appears when the <a href="#stall">Market Stall</a> is on. The <strong>Owner</strong> page has 8: Ownership, Roles, Freeze, Owner tools, Backup, Cluster, Webhook and UI.</p>
     </section>
     <section class="sec" id="general">
     <h2>General</h2>
-<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="1150" height="667" loading="lazy"></a><figcaption>Listings, claim area, logs and wallets.</figcaption></figure>
+<figure><a href="../img/a01-general.webp"><img src="../img/a01-general.webp" alt="Admin: General" width="1150" height="670" loading="lazy"></a><figcaption>Listings, claim area, logs and wallets.</figcaption></figure>
     <ul>
       <li><strong>Listings:</strong> how long a listing stays, how many listings a tribe may have open, and the sales tax.</li>
       <li><strong>Claim area:</strong> how many days items wait, and how many days before deletion players are warned.</li>
       <li><strong>Logs &amp; ownership:</strong> how long Tribe Log entries stay, and after how many days of owner absence ARK admins may take the ownership with the owner code.</li>
       <li><strong>Wallets:</strong> allow sending money, and turn personal wallets on or off (off: everything uses the tribe wallet).</li>
+      <li><strong>Use the Market Stall:</strong> players open the market from a stall instead of the wheel (see <a href="#stall">Goblin Cluster Market Stall</a>).</li>
     </ul>
+    </section>
+    <section class="sec" id="stall">
+    <h2>Goblin Cluster Market Stall</h2>
+<figure><a href="../img/p16-stall.webp"><img src="../img/p16-stall.webp" alt="The Goblin Cluster Market Stall" width="1150" height="647" loading="lazy"></a><figcaption>The Goblin Cluster Market Stall.</figcaption></figure>
+    <ul>
+      <li><strong>Use the Market Stall</strong> (General, off by default). On: the market entry is gone from the players' radial wheel and players open the market from a placed stall (<strong>E</strong> → <strong>OPEN MARKET</strong>). ARK admins who are logged in as admin keep the market entry on the wheel.</li>
+      <li>Only the tribe that owns a stall can open the market from it. The stall takes no damage.</li>
+      <li>Off: the stall item cannot be placed (its icon turns grey and crossed out) and the stall is taken out of the engram list. Stalls already placed stay, but <strong>OPEN MARKET</strong> says the stall is switched off. Turning it on again makes the same item usable within a few seconds.</li>
+    </ul>
+<figure><a href="../img/a01b-general-stall-on.webp"><img src="../img/a01b-general-stall-on.webp" alt="Admin: General with the Market Stall on" width="1150" height="670" loading="lazy"></a><figcaption>With the stall on, the Crafting tab appears in the tab strip.</figcaption></figure><figure><a href="../img/p18-wheel-stall-on.webp"><img src="../img/p18-wheel-stall-on.webp" alt="The players' radial wheel without the market entry" width="440" height="440" style="width:auto;max-width:100%" loading="lazy"></a><figcaption>With the stall on, players have no market entry on the wheel.</figcaption></figure><figure><a href="../img/a12-crafting.webp"><img src="../img/a12-crafting.webp" alt="Admin: Crafting" width="1150" height="670" loading="lazy"></a><figcaption>Crafting: the stall engram, its materials and where it is crafted.</figcaption></figure>
+    <p>The <strong>Crafting</strong> tab is shown while the stall is on:</p>
+    <ul>
+      <li><strong>Show in engram list</strong>, <strong>Engram level</strong> (1 - 150, default 5) and <strong>Engram points</strong> (0 - 200, default 3).</li>
+      <li><strong>Materials</strong>: the resources and amounts (default 40 Wood and 40 Stone). <strong>+ Add resource</strong> adds one, <strong>X</strong> removes it.</li>
+      <li><strong>Crafted at</strong>: the player inventory and / or crafting stations (<strong>+ Add station</strong>). A change of crafting place reaches the players when they rejoin.</li>
+    </ul>
+    <div class="note"><p><strong>Nobody can craft the stall at first.</strong> The engram list and the crafting place both start switched off. Turn on <strong>Show in engram list</strong> and choose <strong>Player inventory</strong> and / or a station, then press <strong>Save changes</strong>; until then players cannot get a stall and cannot open the market.</p></div>
     </section>
     <section class="sec" id="economy">
     <h2>Economy</h2>
-<figure><a href="../img/a02-economy.webp"><img src="../img/a02-economy.webp" alt="Admin: Economy" width="1150" height="667" loading="lazy"></a><figcaption>Currencies, exchange, withdraw and listing fee.</figcaption></figure>
+<figure><a href="../img/a02-economy.webp"><img src="../img/a02-economy.webp" alt="Admin: Economy" width="1150" height="670" loading="lazy"></a><figcaption>Currencies, exchange, withdraw and listing fee.</figcaption></figure>
     <ul>
       <li>Up to three currencies: Gold, Silver and Bronze. The second and third can be turned off.</li>
       <li>Each currency has a name and a type: <strong>Item</strong> (backed by an item players deposit and withdraw; empty = the mod's own coin) or <strong>Digital</strong> (only a balance).</li>
@@ -89,17 +109,17 @@
     </section>
     <section class="sec" id="income">
     <h2>Income</h2>
-<figure><a href="../img/a03-income.webp"><img src="../img/a03-income.webp" alt="Admin: Income" width="1150" height="667" loading="lazy"></a><figcaption>Pay players for active time online.</figcaption></figure>
+<figure><a href="../img/a03-income.webp"><img src="../img/a03-income.webp" alt="Admin: Income" width="1150" height="670" loading="lazy"></a><figcaption>Pay players for active time online.</figcaption></figure>
     <p>Pay players for active play time: amount, active time per payment, daily limit, currency and the wallet it goes into. The <strong>AFK check</strong> pauses the income for a player who stands still too long.</p>
     </section>
     <section class="sec" id="ticker">
     <h2>Ticker</h2>
-<figure><a href="../img/a04-ticker.webp"><img src="../img/a04-ticker.webp" alt="Admin: Ticker" width="1150" height="667" loading="lazy"></a><figcaption>Your message and the automatic news.</figcaption></figure>
+<figure><a href="../img/a04-ticker.webp"><img src="../img/a04-ticker.webp" alt="Admin: Ticker" width="1150" height="670" loading="lazy"></a><figcaption>Your message and the automatic news.</figcaption></figure>
     <p>Write a message that scrolls at the top of every page, choose its colour, effect and speed, and see a preview. <strong>Automatic news</strong> adds new listings, new rewards and market status lines. Press <strong>Publish ticker</strong> to show it.</p>
     </section>
     <section class="sec" id="rules">
     <h2>Item rules and price limits</h2>
-<figure><a href="../img/a05-item-rules.webp"><img src="../img/a05-item-rules.webp" alt="Admin: Item rules" width="1150" height="667" loading="lazy"></a><figcaption>Banned items: a word or a full class path.</figcaption></figure><figure><a href="../img/a06-price-limits.webp"><img src="../img/a06-price-limits.webp" alt="Admin: Price limits" width="1150" height="667" loading="lazy"></a><figcaption>Minimum and maximum price per item and currency.</figcaption></figure>
+<figure><a href="../img/a05-item-rules.webp"><img src="../img/a05-item-rules.webp" alt="Admin: Item rules" width="1150" height="670" loading="lazy"></a><figcaption>Banned items: a word or a full class path.</figcaption></figure><figure><a href="../img/a06-price-limits.webp"><img src="../img/a06-price-limits.webp" alt="Admin: Price limits" width="1150" height="670" loading="lazy"></a><figcaption>Minimum and maximum price per item and currency.</figcaption></figure>
     <ul>
       <li><strong>Item rules:</strong> items whose name or class path contains an entry cannot be listed. Add a word (e.g. Admin), a full class path, or choose an item.</li>
       <li><strong>Price limits:</strong> choose an item and set a minimum and maximum price for each currency.</li>
@@ -107,12 +127,32 @@
     </section>
     <section class="sec" id="locked">
     <h2>Locked tribes</h2>
-<figure><a href="../img/a07-locked-tribes.webp"><img src="../img/a07-locked-tribes.webp" alt="Admin: Locked tribes" width="1150" height="667" loading="lazy"></a><figcaption>Tribes closed while their owner was unknown.</figcaption></figure>
+<figure><a href="../img/a07-locked-tribes.webp"><img src="../img/a07-locked-tribes.webp" alt="Admin: Locked tribes" width="1150" height="670" loading="lazy"></a><figcaption>Tribes closed while their owner was unknown.</figcaption></figure>
     <p>When a tribe is closed and its owner is unknown, its wallet, listings and claims wait here. Choose the tribe to give it to a player, or delete it.</p>
+    </section>
+    <section class="sec" id="bans">
+    <h2>Bans and removing listings</h2>
+<figure><a href="../img/a20-bans.webp"><img src="../img/a20-bans.webp" alt="Admin: Bans" width="1150" height="673" loading="lazy"></a><figcaption>Pick a player or a tribe, how long and the reason.</figcaption></figure>
+    <ol class="steps">
+      <li>Open <strong>Admin → Bans</strong>. Under <strong>WHO</strong> choose <strong>Players</strong> or <strong>Tribes</strong> and pick one from the list (search by name).</li>
+      <li>Choose <strong>How long</strong>: <strong>1 hour</strong>, <strong>1 day</strong>, <strong>7 days</strong> or <strong>Permanent</strong>, and type the <strong>Reason</strong>. The player sees it.</li>
+      <li>Press the ban button (for example <strong>Ban for 1 day</strong>).</li>
+    </ol>
+    <p>A banned player or tribe cannot buy, sell or send money, and their open listings are hidden until the ban ends. Items waiting in Claim can still be taken.</p>
+<figure><a href="../img/a20b-bans-list.webp"><img src="../img/a20b-bans-list.webp" alt="Admin: Bans, Banned now" width="1150" height="673" loading="lazy"></a><figcaption>Banned now: time left, reason, who banned, Lift ban.</figcaption></figure>
+    <p><strong>BANNED NOW</strong> lists every ban with the time left (or Permanent), the reason and who set it. <strong>Lift ban</strong> ends it early.</p>
+    <h3>Remove a listing or a buy order</h3>
+<figure><a href="../img/a21-remove-listing.webp"><img src="../img/a21-remove-listing.webp" alt="The REMOVE LISTING box" width="1150" height="673" loading="lazy"></a><figcaption>Remove a listing with a reason; the item goes back to the seller's Claim.</figcaption></figure>
+    <ol class="steps">
+      <li>In the Market, pin someone else's listing and press <strong>REMOVE LISTING</strong> (marked ADMIN).</li>
+      <li>Type the <strong>Reason</strong> and press <strong>REMOVE</strong>.</li>
+    </ol>
+    <p>The item is not deleted: it goes back to the seller's Claim page, and the seller sees the reason. A buy order is removed the same way with <strong>REMOVE ORDER</strong> (marked ADMIN) on the order's panel; the money still set aside goes back to its owner.</p>
+    <p>Admins see the Bans tab and the remove buttons only if their <a href="#roles">permissions</a> allow it.</p>
     </section>
     <section class="sec" id="creator">
     <h2>Creator</h2>
-<figure><a href="../img/a08-creator-items.webp"><img src="../img/a08-creator-items.webp" alt="Admin: Creator, Items" width="1150" height="667" loading="lazy"></a><figcaption>Pick an item and set its quality and stats.</figcaption></figure><figure><a href="../img/a08b-creator-creatures.webp"><img src="../img/a08b-creator-creatures.webp" alt="Admin: Creator, Creatures" width="1150" height="667" loading="lazy"></a><figcaption>Creatures, including modded ones.</figcaption></figure><figure><a href="../img/a08c-creator-saved.webp"><img src="../img/a08c-creator-saved.webp" alt="Admin: Creator, Saved" width="1150" height="667" loading="lazy"></a><figcaption>Saved items, creatures and bundles.</figcaption></figure>
+<figure><a href="../img/a08-creator-items.webp"><img src="../img/a08-creator-items.webp" alt="Admin: Creator, Items" width="1150" height="670" loading="lazy"></a><figcaption>Pick an item and set its quality and stats.</figcaption></figure><figure><a href="../img/a08b-creator-creatures.webp"><img src="../img/a08b-creator-creatures.webp" alt="Admin: Creator, Creatures" width="1150" height="670" loading="lazy"></a><figcaption>Creatures, including modded ones.</figcaption></figure><figure><a href="../img/a08c-creator-saved.webp"><img src="../img/a08c-creator-saved.webp" alt="Admin: Creator, Saved" width="1150" height="670" loading="lazy"></a><figcaption>Saved items, creatures and bundles.</figcaption></figure>
     <ul>
       <li><strong>Items:</strong> every item of the game and of installed mods. Set quality, stats and blueprint.</li>
       <li><strong>Creatures:</strong> level, stats, colours, traits and saddle. The list includes modded creatures and the Dragontopia creatures.</li>
@@ -122,7 +162,7 @@
     </section>
     <section class="sec" id="rewards">
     <h2>Rewards</h2>
-<figure><a href="../img/a09-rewards.webp"><img src="../img/a09-rewards.webp" alt="Admin: Rewards, Black Market" width="1150" height="667" loading="lazy"></a><figcaption>Published offers.</figcaption></figure><figure><a href="../img/a09b-rewards-editor.webp"><img src="../img/a09b-rewards-editor.webp" alt="Admin: Rewards, offer editor" width="1150" height="667" loading="lazy"></a><figcaption>The offer editor: who, stock, limit, time.</figcaption></figure>
+<figure><a href="../img/a09-rewards.webp"><img src="../img/a09-rewards.webp" alt="Admin: Rewards, Black Market" width="1150" height="670" loading="lazy"></a><figcaption>Published offers.</figcaption></figure><figure><a href="../img/a09b-rewards-editor.webp"><img src="../img/a09b-rewards-editor.webp" alt="Admin: Rewards, offer editor" width="1150" height="670" loading="lazy"></a><figcaption>The offer editor: who, stock, limit, time.</figcaption></figure>
     <ol class="steps">
       <li>Choose <strong>Black Market</strong>, <strong>Giveaways</strong> or <strong>Starter kits</strong> and press <strong>New offer</strong>.</li>
       <li>Add contents from your Creator saves or single items. For a giveaway you can also ask for items in return (<strong>Turn in</strong>).</li>
@@ -132,13 +172,15 @@
     </section>
     <section class="sec" id="logs">
     <h2>Logs and diagnostics</h2>
-<figure><a href="../img/a10-logs.webp"><img src="../img/a10-logs.webp" alt="Admin: Logs" width="1150" height="667" loading="lazy"></a><figcaption>Sales, buys, listings and admin actions.</figcaption></figure><figure><a href="../img/a11-diagnostics.webp"><img src="../img/a11-diagnostics.webp" alt="Admin: Diagnostics" width="1150" height="667" loading="lazy"></a><figcaption>Create diagnostics and send the link to support.</figcaption></figure>
+<figure><a href="../img/a10-logs.webp"><img src="../img/a10-logs.webp" alt="Admin: Logs" width="1150" height="670" loading="lazy"></a><figcaption>Sales, buys, listings and admin actions.</figcaption></figure><figure><a href="../img/a11-diagnostics.webp"><img src="../img/a11-diagnostics.webp" alt="Admin: Diagnostics" width="1150" height="670" loading="lazy"></a><figcaption>Create diagnostics and send the link to support.</figcaption></figure>
     <p><strong>Logs</strong> lists sales, buys, listings and admin actions with search and filters.</p>
+<figure><a href="../img/a22-purchases.webp"><img src="../img/a22-purchases.webp" alt="Admin: Logs, Purchases" width="1150" height="673" loading="lazy"></a><figcaption>Purchases: who bought what, for how much, from whom.</figcaption></figure>
+    <p><strong>Logs → Purchases</strong> shows every purchase in one line: date, map and "<em>buyer</em> bought <em>n</em> x <em>item</em> for <em>price</em> from <em>seller</em>". Deliveries to buy orders carry the <strong>Buy order</strong> tag. Search by player, item or map.</p>
     <p>When something goes wrong, open <strong>Diagnostics</strong> right after the problem, press <strong>Create diagnostics</strong>, copy the link and open a ticket in the Goblin Cluster Market area of the <a href="https://discord.gg/modgoblins">Mod Goblins Discord</a>. Describe what you did, what you expected and what happened.</p>
     </section>
     <section class="sec" id="roles">
     <h2>Roles</h2>
-<figure><a href="../img/o02-roles.webp"><img src="../img/o02-roles.webp" alt="Owner: Roles" width="1150" height="667" loading="lazy"></a><figcaption>Players of this map and of the cluster.</figcaption></figure><figure><a href="../img/o02b-role-permissions.webp"><img src="../img/o02b-role-permissions.webp" alt="Owner: Roles, permissions" width="1150" height="667" loading="lazy"></a><figcaption>Choose which tabs each admin may use.</figcaption></figure>
+<figure><a href="../img/o02-roles.webp"><img src="../img/o02-roles.webp" alt="Owner: Roles" width="1150" height="670" loading="lazy"></a><figcaption>Players of this map and of the cluster.</figcaption></figure><figure><a href="../img/o02b-role-permissions.webp"><img src="../img/o02b-role-permissions.webp" alt="Owner: Roles, permissions" width="1150" height="670" loading="lazy"></a><figcaption>Choose which tabs each admin may use.</figcaption></figure>
     <ul>
       <li>Roles belong to the player's account, so every character of the account has the role on every map.</li>
       <li>Select a player and make them <strong>Player</strong>, <strong>Admin</strong> or <strong>Co-owner</strong>, or transfer the ownership.</li>
@@ -147,12 +189,12 @@
     </section>
     <section class="sec" id="freeze">
     <h2>Freeze</h2>
-<figure><a href="../img/o03-freeze.webp"><img src="../img/o03-freeze.webp" alt="Owner: Freeze" width="1150" height="667" loading="lazy"></a><figcaption>Freeze the market on this map with a reason.</figcaption></figure>
+<figure><a href="../img/o03-freeze.webp"><img src="../img/o03-freeze.webp" alt="Owner: Freeze" width="1150" height="670" loading="lazy"></a><figcaption>Freeze the market on this map with a reason.</figcaption></figure>
     <p>While frozen, players cannot buy, sell, claim or move money on this map, and listing time stops. Players see your reason. Admins still get in. Only the owner and co-owners can freeze or unfreeze, with the owner code.</p>
     </section>
     <section class="sec" id="tools">
     <h2>Owner tools</h2>
-<figure><a href="../img/o04-owner-tools.webp"><img src="../img/o04-owner-tools.webp" alt="Owner: Owner tools" width="1150" height="667" loading="lazy"></a><figcaption>Admin log and season wipe.</figcaption></figure>
+<figure><a href="../img/o04-owner-tools.webp"><img src="../img/o04-owner-tools.webp" alt="Owner: Owner tools" width="1150" height="670" loading="lazy"></a><figcaption>Admin log and season wipe.</figcaption></figure>
     <ul>
       <li><strong>Admin log:</strong> keeps every admin and owner action. Set how many days it is kept; clearing it needs the owner code.</li>
       <li><strong>Season wipe:</strong> starts a new season on this map. Tick what is cleared (listings, claim areas, wallets, offers, Creator saves, notifications, reward takers, Tribe Logs), type <strong>WIPE</strong> and confirm with the owner code. It cannot be undone. Settings, the admin log and the roles always stay.</li>
@@ -160,7 +202,7 @@
     </section>
     <section class="sec" id="backup">
     <h2>Backup</h2>
-<figure><a href="../img/o05-backup.webp"><img src="../img/o05-backup.webp" alt="Owner: Backup" width="1150" height="667" loading="lazy"></a><figcaption>Create backups and restore one.</figcaption></figure>
+<figure><a href="../img/o05-backup.webp"><img src="../img/o05-backup.webp" alt="Owner: Backup" width="1150" height="670" loading="lazy"></a><figcaption>Create backups and restore one.</figcaption></figure>
     <ul>
       <li>A backup keeps the whole market of this map. Create one with an optional note, or set automatic backups every few hours. Up to 20 are kept.</li>
       <li>To restore, choose a backup, type <strong>RESTORE</strong> and confirm. A backup of the current state is made first. Owner, co-owners, admins, the owner code and the admin log are not changed.</li>
@@ -175,10 +217,12 @@
       <li><strong>Cluster settings sync:</strong> when on, a Save on one map reaches every map of the cluster.</li>
       <li><strong>Nitrado:</strong> paste a Nitrado long-life token and press <strong>Connect</strong>; the maps of your account are linked. Steps are shown on the tab; how to create the token: <a href="../../nitrado-link/">Link your Nitrado servers</a>.</li>
     </ul>
+<figure><a href="../img/a23-map-switch.webp"><img src="../img/a23-map-switch.webp" alt="Owner: Cluster, Market on each map" width="1150" height="673" loading="lazy"></a><figcaption>Market on each map: switch market features off on this map.</figcaption></figure>
+    <p><strong>MARKET ON EACH MAP</strong> switches market features off on the map you are on: <strong>Buy</strong>, <strong>Sell</strong>, <strong>Claim</strong>, <strong>Black Market</strong>, <strong>Giveaway</strong>, <strong>Starter Kits</strong> and <strong>Buy Orders</strong>. <strong>Close all</strong> / <strong>Open all</strong> set them all; press <strong>Save</strong>. Owners and co-owners can still use them; <a href="#freeze">Freeze</a> is separate.</p>
     </section>
     <section class="sec" id="webhook">
     <h2>Webhook</h2>
-<figure><a href="../img/o07-webhook.webp"><img src="../img/o07-webhook.webp" alt="Owner: Webhook" width="1150" height="667" loading="lazy"></a><figcaption>Discord feeds; addresses stay hidden.</figcaption></figure>
+<figure><a href="../img/o07-webhook.webp"><img src="../img/o07-webhook.webp" alt="Owner: Webhook" width="1150" height="670" loading="lazy"></a><figcaption>Discord feeds; addresses stay hidden.</figcaption></figure>
     <ol class="steps">
       <li>In Discord, create a text channel for every feed you want.</li>
       <li>Channel settings → Integrations → Webhooks → New Webhook → Copy Webhook URL.</li>
@@ -188,7 +232,7 @@
     </section>
     <section class="sec" id="ui">
     <h2>UI</h2>
-<figure><a href="../img/o08-ui.webp"><img src="../img/o08-ui.webp" alt="Owner: UI" width="1150" height="667" loading="lazy"></a><figcaption>Colours, opacity and blur of the window.</figcaption></figure>
+<figure><a href="../img/o08-ui.webp"><img src="../img/o08-ui.webp" alt="Owner: UI" width="1150" height="670" loading="lazy"></a><figcaption>Colours, opacity and blur of the window.</figcaption></figure>
     <p>Change the window's colours (background, lines, accents, glow, text), opacity and blur for everyone on the server.</p>
     </section>
     <nav class="pager" aria-label="Sections"></nav>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goblin Cluster Market Player guide — Mod Goblins Wiki</title>
-<meta name="description" content="How to use Goblin Cluster Market as a player: buy, sell, claim, wallets, rewards and tribe settings.">
+<meta name="description" content="How to use Goblin Cluster Market as a player: buy, sell, buy orders, claim, wallets, rewards and tribe settings, and the market stall.">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=10">
 </head>
@@ -33,16 +33,19 @@
       <strong>On this page</strong>
       <ol>
       <li><a href="#open">Open the market</a></li>
+      <li><a href="#stall">Goblin Cluster Market Stall</a></li>
       <li><a href="#window">The window</a></li>
       <li><a href="#buy">Find and buy</a></li>
       <li><a href="#creatures">Creatures</a></li>
       <li><a href="#sell">Sell</a></li>
+      <li><a href="#buyorders">Buy Orders</a></li>
       <li><a href="#listings">My Listings</a></li>
       <li><a href="#claim">Claim</a></li>
       <li><a href="#wallet">Wallet</a></li>
       <li><a href="#rewards">Black Market, Giveaways, Starter Kits</a></li>
       <li><a href="#tribe">Tribe</a></li>
       <li><a href="#notify">Notifications</a></li>
+      <li><a href="#moderation">Removed listings and bans</a></li>
       </ol>
       </div>
     </nav>
@@ -52,18 +55,31 @@
     </div>
     <section class="sec" id="open">
     <h2>Open the market</h2>
-<figure><a href="../img/p01-wheel.webp"><img src="../img/p01-wheel.webp" alt="The radial wheel with the Goblin Cluster Market entry" width="440" height="480" loading="lazy"></a><figcaption>Hold the radial wheel and choose the Goblin Cluster Market logo.</figcaption></figure>
+<figure><a href="../img/p01-wheel.webp"><img src="../img/p01-wheel.webp" alt="The radial wheel with the Goblin Cluster Market entry" width="440" height="440" loading="lazy"></a><figcaption>Hold the radial wheel and choose the Goblin Cluster Market logo.</figcaption></figure>
     <ol class="steps">
       <li>Hold your radial wheel key (gamepad: the wheel button).</li>
       <li>Choose the <strong>Goblin Cluster Market</strong> logo. The market window opens.</li>
     </ol>
+    <p>If your server uses the <a href="#stall">Goblin Cluster Market Stall</a>, the market opens from the stall instead.</p>
     <div class="note"><p><strong>You need a tribe.</strong> Without a tribe you see a short notice; your personal wallet and the items waiting for you stay safe.</p></div>
+    </section>
+    <section class="sec" id="stall">
+    <h2>Goblin Cluster Market Stall</h2>
+<figure><a href="../img/p16-stall.webp"><img src="../img/p16-stall.webp" alt="The Goblin Cluster Market Stall" width="1150" height="647" loading="lazy"></a><figcaption>The Goblin Cluster Market Stall.</figcaption></figure><figure><a href="../img/p16b-stall-side.webp"><img src="../img/p16b-stall-side.webp" alt="The Goblin Cluster Market Stall from the side" width="1150" height="647" loading="lazy"></a><figcaption>The goblin trader stands behind the counter.</figcaption></figure>
+    <p>Your server can choose to open the market from a stall instead of the wheel.</p>
+    <ul>
+      <li>When the stall is in use, the radial wheel has no market entry. Place a <strong>Goblin Cluster Market Stall</strong>, press <strong>E</strong> on it and choose <strong>OPEN MARKET</strong>.</li>
+      <li>Learn the stall from your engram list and craft it where your admins allow. Your admins set the level, the engram points and the resources.</li>
+      <li>Only the tribe that owns the stall can open the market from it. The stall takes no damage.</li>
+      <li>When the server stops using the stall, the stall item in your inventory turns grey and crossed out and cannot be placed. A placed stall stays, but <strong>OPEN MARKET</strong> tells you the stall is switched off.</li>
+    </ul>
+<figure><a href="../img/p18-wheel-stall-on.webp"><img src="../img/p18-wheel-stall-on.webp" alt="The radial wheel without the market entry" width="440" height="440" style="width:auto;max-width:100%" loading="lazy"></a><figcaption>With the stall in use, the wheel has no market entry.</figcaption></figure>
     </section>
     <section class="sec" id="window">
     <h2>The window</h2>
-<figure><a href="../img/p02-market.webp"><img src="../img/p02-market.webp" alt="The market window with the Market page open" width="1150" height="667" loading="lazy"></a><figcaption>The Market page: menu on the left, wallets at the top, the ticker below them.</figcaption></figure>
+<figure><a href="../img/p02-market.webp"><img src="../img/p02-market.webp" alt="The market window with the Market page open" width="1150" height="670" loading="lazy"></a><figcaption>The Market page: menu on the left, wallets at the top, the ticker below them.</figcaption></figure>
     <ul>
-      <li><strong>Menu on the left</strong> in four groups: <strong>Market</strong> (Market, Sell, My Listings, Claim, Wallet), <strong>Rewards</strong> (Black Market, Giveaways, Starter Kits), <strong>Tribe</strong> and <strong>Server</strong> (Admin, Owner; only for the people allowed to use them).</li>
+      <li><strong>Menu on the left</strong> in four groups: <strong>Market</strong> (Market, Sell, Buy Orders, My Listings, Claim, Wallet), <strong>Rewards</strong> (Black Market, Giveaways, Starter Kits), <strong>Tribe</strong> and <strong>Server</strong> (Admin, Owner; only for the people allowed to use them).</li>
       <li><strong>Wallets at the top:</strong> your tribe wallet and your personal wallet, in Gold, Silver and Bronze.</li>
       <li><strong>Ticker:</strong> a scrolling line with the server's message and market news (new listings, new rewards). Click a listing line to open it in the Market.</li>
       <li><strong>Top bar:</strong> the map you are on, the <strong>!</strong> panel (things that need your attention) and the bell (notifications).</li>
@@ -73,23 +89,23 @@
     </section>
     <section class="sec" id="buy">
     <h2>Find and buy</h2>
-<figure><a href="../img/p03-market-filters.webp"><img src="../img/p03-market-filters.webp" alt="Market search with filters" width="1150" height="667" loading="lazy"></a><figcaption>Search by name and narrow the list with the filters.</figcaption></figure>
+<figure><a href="../img/p03-market-filters.webp"><img src="../img/p03-market-filters.webp" alt="Market search with filters" width="1150" height="670" loading="lazy"></a><figcaption>Search by name and narrow the list with the filters.</figcaption></figure>
     <ul>
       <li>Type in the search box to find items or sellers.</li>
       <li>Use the filters: currency, sort order (Newest, price), quality, sellers, and the category chips (Weapon, Armor, Saddle, Resource, Consumable, Structure, Creature, Egg, More).</li>
       <li>Listings from every map of the cluster are shown together; each card names its map.</li>
     </ul>
-<figure><a href="../img/p04-item-detail.webp"><img src="../img/p04-item-detail.webp" alt="An item's details pinned on the right" width="1150" height="667" loading="lazy"></a><figcaption>Hover a card to see its details; click it (gamepad: A) to pin them.</figcaption></figure>
+<figure><a href="../img/p04-item-detail.webp"><img src="../img/p04-item-detail.webp" alt="An item's details pinned on the right" width="1150" height="670" loading="lazy"></a><figcaption>Hover a card to see its details; click it (gamepad: A) to pin them.</figcaption></figure>
     <p>Card colours show the quality. The details list the stats (damage, durability, armor, weight), the seller and the price. Choose which wallet pays and buy. What you buy waits on the <a href="#claim">Claim</a> page.</p>
     </section>
     <section class="sec" id="creatures">
     <h2>Creatures</h2>
-<figure><a href="../img/p05-creature-card.webp"><img src="../img/p05-creature-card.webp" alt="Creature cards" width="1150" height="667" loading="lazy"></a><figcaption>Creature cards: colours, stats, mutations and saddle.</figcaption></figure><figure><a href="../img/p05b-creature-card-back.webp"><img src="../img/p05b-creature-card-back.webp" alt="Creature cards turned over" width="1150" height="667" loading="lazy"></a><figcaption>Turned over: level, species, gender, seller, map and price.</figcaption></figure>
+<figure><a href="../img/p05-creature-card.webp"><img src="../img/p05-creature-card.webp" alt="Creature cards" width="1150" height="670" loading="lazy"></a><figcaption>Creature cards: colours, stats, mutations and saddle.</figcaption></figure><figure><a href="../img/p05b-creature-card-back.webp"><img src="../img/p05b-creature-card-back.webp" alt="Creature cards turned over" width="1150" height="670" loading="lazy"></a><figcaption>Turned over: level, species, gender, seller, map and price.</figcaption></figure>
     <p>Creatures are sold inside cryopods. The front of the card shows the colours, stat points, mutations and saddle; turn it over (hover, or gamepad <strong>Y</strong>) for level, species, gender, seller, map and price.</p>
     </section>
     <section class="sec" id="sell">
     <h2>Sell</h2>
-<figure><a href="../img/p06-sell.webp"><img src="../img/p06-sell.webp" alt="The Sell page with the List this item form" width="1150" height="667" loading="lazy"></a><figcaption>Pick an item from your inventory and fill in the form.</figcaption></figure>
+<figure><a href="../img/p06-sell.webp"><img src="../img/p06-sell.webp" alt="The Sell page with the List this item form" width="1150" height="670" loading="lazy"></a><figcaption>Pick an item from your inventory and fill in the form.</figcaption></figure>
     <ol class="steps">
       <li>Open <strong>Sell</strong>. Your inventory is shown as cards.</li>
       <li>Pick an item. You can sell the whole stack or only part of it.</li>
@@ -98,15 +114,52 @@
     </ol>
     <p>The server may set a sales tax, price limits and banned items. A listing stays open for the time the server sets; unsold items come back to your Claim page.</p>
     </section>
+    <section class="sec" id="buyorders">
+    <h2>Buy Orders</h2>
+<figure><a href="../img/p20-buy-orders.webp"><img src="../img/p20-buy-orders.webp" alt="The Buy Orders page" width="1150" height="673" loading="lazy"></a><figcaption>Buy Orders: what other players and tribes want to buy.</figcaption></figure>
+    <p>A buy order asks for an item or a creature at a price you choose. Other players deliver it and get paid at once.</p>
+    <ul>
+      <li><strong>All orders</strong> shows every open order, <strong>My orders</strong> your own. Use <strong>Search</strong>, <strong>Currency</strong> and <strong>Sort</strong> to narrow the list.</li>
+      <li>Each card shows who asks (player and tribe), how many are <strong>Delivered</strong> so far, the time left and the price each.</li>
+    </ul>
+    <h3>Place a buy order</h3>
+<figure><a href="../img/p21-new-buy-order-item.webp"><img src="../img/p21-new-buy-order-item.webp" alt="The NEW BUY ORDER box for an item" width="1150" height="673" loading="lazy"></a><figcaption>A new buy order for an item.</figcaption></figure>
+    <ol class="steps">
+      <li>Press <strong>+ NEW BUY ORDER</strong>.</li>
+      <li>Under <strong>Buy</strong> choose <strong>Item</strong> or <strong>Creature</strong>.</li>
+      <li>Item: press <strong>Choose</strong> and pick the item. Set the <strong>Minimum quality</strong>; better ones are accepted too.</li>
+      <li>Creature: pick the species and set the <strong>Minimum level</strong> (for example "Level 150 or higher").</li>
+      <li>Set the <strong>Quantity</strong>, the <strong>Price each</strong> and the <strong>Currency</strong>, and choose <strong>Pay from</strong>: <strong>Personal</strong> or <strong>Tribe</strong>.</li>
+      <li>Check <strong>Set aside now</strong> (quantity × price), the <strong>Listing fee</strong> and how long the order <strong>Lasts</strong>, then press <strong>CREATE ORDER</strong>.</li>
+    </ol>
+    <p>The money is set aside from your wallet when you create the order. What is not used comes back when the order ends or you cancel it.</p>
+    <h3>Deliver to an order</h3>
+<figure><a href="../img/p23-deliver.webp"><img src="../img/p23-deliver.webp" alt="Delivering to a buy order" width="1150" height="673" loading="lazy"></a><figcaption>Pick an order, choose a stack from your inventory and deliver.</figcaption></figure>
+    <ol class="steps">
+      <li>Select someone else's order. The panel on the right shows the <strong>Price each</strong>, how many are <strong>Still wanted</strong> and when it <strong>Ends in</strong>.</li>
+      <li>Under <strong>DELIVER FROM YOUR INVENTORY</strong> pick a matching stack.</li>
+      <li>Set the <strong>Quantity</strong> (<strong>-</strong> / <strong>+</strong> / <strong>Max</strong>). You can deliver only part of the order.</li>
+      <li>Choose <strong>Pay to</strong>: <strong>Personal</strong> or <strong>Tribe</strong>. The panel shows the <strong>Sales tax</strong> and what <strong>You get</strong>.</li>
+      <li>Press <strong>DELIVER</strong>. You are paid at once; the items go to the buyer's Claim page.</li>
+    </ol>
+    <h3>Your own orders</h3>
+<figure><a href="../img/p24-my-orders.webp"><img src="../img/p24-my-orders.webp" alt="My orders with an order selected" width="1150" height="673" loading="lazy"></a><figcaption>Your order: delivered so far, the money still set aside, and Cancel order.</figcaption></figure>
+    <ul>
+      <li>Select your order to see how many were <strong>Delivered</strong> and how much money is <strong>Still set aside</strong>.</li>
+      <li>Delivered items wait on your <a href="#claim">Claim</a> page.</li>
+      <li><strong>CANCEL ORDER</strong> ends the order; the money still set aside goes back to the wallet that paid.</li>
+    </ul>
+<figure><a href="../img/p25-claim-order.webp"><img src="../img/p25-claim-order.webp" alt="Delivered items on the Claim page" width="1150" height="673" loading="lazy"></a><figcaption>Items delivered to your order wait on the Claim page.</figcaption></figure>
+    </section>
     <section class="sec" id="listings">
     <h2>My Listings</h2>
-<figure><a href="../img/p07-my-listings.webp"><img src="../img/p07-my-listings.webp" alt="My Listings, Active tab" width="1150" height="667" loading="lazy"></a><figcaption>Your listings: Active, Sold, Cancelled and Expired.</figcaption></figure>
+<figure><a href="../img/p07-my-listings.webp"><img src="../img/p07-my-listings.webp" alt="My Listings, Active tab" width="1150" height="670" loading="lazy"></a><figcaption>Your listings: Active, Sold, Cancelled and Expired.</figcaption></figure>
     <p>Switch between <strong>Active</strong>, <strong>Sold</strong>, <strong>Cancelled</strong> and <strong>Expired</strong>, and between your personal and tribe listings. Select an active listing to cancel it; the item goes back to your Claim page.</p>
     </section>
     <section class="sec" id="claim">
     <h2>Claim</h2>
-<figure><a href="../img/p08-claim.webp"><img src="../img/p08-claim.webp" alt="The Claim page with waiting items" width="1150" height="667" loading="lazy"></a><figcaption>Everything waiting for you, with the time left.</figcaption></figure>
-    <p>Nothing is dropped into your inventory by surprise. Purchases, cancelled and expired listings, rewards, admin gifts and withdrawn coins wait here until you take them.</p>
+<figure><a href="../img/p08-claim.webp"><img src="../img/p08-claim.webp" alt="The Claim page with waiting items" width="1150" height="670" loading="lazy"></a><figcaption>Everything waiting for you, with the time left.</figcaption></figure>
+    <p>Nothing is dropped into your inventory by surprise. Purchases, items delivered to your buy orders, cancelled, expired and removed listings, rewards, admin gifts and withdrawn coins wait here until you take them.</p>
     <ul>
       <li>Filter <strong>All</strong>, <strong>Personal</strong> or <strong>Tribe</strong>, and take one item or all shown items at once.</li>
       <li>Each item shows how long it waits. The server sets this time and warns you before it ends.</li>
@@ -115,7 +168,7 @@
     </section>
     <section class="sec" id="wallet">
     <h2>Wallet</h2>
-<figure><a href="../img/p09-wallet.webp"><img src="../img/p09-wallet.webp" alt="The Wallet page" width="1150" height="667" loading="lazy"></a><figcaption>Tribe and personal wallets, deposit, withdraw and send.</figcaption></figure>
+<figure><a href="../img/p09-wallet.webp"><img src="../img/p09-wallet.webp" alt="The Wallet page" width="1150" height="670" loading="lazy"></a><figcaption>Tribe and personal wallets, deposit, withdraw and send.</figcaption></figure>
     <ul>
       <li><strong>Tribe wallet / Personal wallet:</strong> choose which wallet the page uses.</li>
       <li><strong>Deposit coins:</strong> put coins from your inventory into the wallet.</li>
@@ -125,12 +178,13 @@
     </section>
     <section class="sec" id="rewards">
     <h2>Black Market, Giveaways, Starter Kits</h2>
-<figure><a href="../img/p10-black-market.webp"><img src="../img/p10-black-market.webp" alt="The Black Market page" width="1150" height="667" loading="lazy"></a><figcaption>Black Market: offers from the server admins, with stock.</figcaption></figure><figure><a href="../img/p11-giveaways.webp"><img src="../img/p11-giveaways.webp" alt="The Giveaways page" width="1150" height="667" loading="lazy"></a><figcaption>Giveaways: free rewards, some ask for items in return.</figcaption></figure><figure><a href="../img/p12-starter-kits.webp"><img src="../img/p12-starter-kits.webp" alt="The Starter Kits page" width="1150" height="667" loading="lazy"></a><figcaption>Starter Kits: take them once, or again after the waiting time.</figcaption></figure>
-    <p>These pages show what your server's admins published. Select an offer to see its contents, price, stock and limits. Pay from your personal or tribe wallet where a price is set. Everything you take waits on the Claim page.</p>
+<figure><a href="../img/p10-black-market.webp"><img src="../img/p10-black-market.webp" alt="The Black Market page" width="1150" height="670" loading="lazy"></a><figcaption>Black Market: offers from the server admins, with stock.</figcaption></figure><figure><a href="../img/p11-giveaways.webp"><img src="../img/p11-giveaways.webp" alt="The Giveaways page" width="1150" height="670" loading="lazy"></a><figcaption>Giveaways: free rewards, some ask for items in return.</figcaption></figure><figure><a href="../img/p12-starter-kits.webp"><img src="../img/p12-starter-kits.webp" alt="The Starter Kits page" width="1150" height="670" loading="lazy"></a><figcaption>Starter Kits: take them once, or again after the waiting time.</figcaption></figure>
+<figure><a href="../img/p10b-black-market-search.webp"><img src="../img/p10b-black-market-search.webp" alt="The Black Market search" width="1150" height="670" loading="lazy"></a><figcaption>Type in the search box to see only matching offers.</figcaption></figure>
+    <p>These pages show what your server's admins published. Type in the search box to narrow the list. Select an offer to see its contents, price, stock and limits. Pay from your personal or tribe wallet where a price is set. Everything you take waits on the Claim page.</p>
     </section>
     <section class="sec" id="tribe">
     <h2>Tribe</h2>
-<figure><a href="../img/p13-tribe.webp"><img src="../img/p13-tribe.webp" alt="Tribe members" width="1150" height="667" loading="lazy"></a><figcaption>Members of your tribe.</figcaption></figure><figure><a href="../img/p13b-tribe-log.webp"><img src="../img/p13b-tribe-log.webp" alt="The Tribe Log" width="1150" height="667" loading="lazy"></a><figcaption>The Tribe Log: who sold, bought, listed and claimed what.</figcaption></figure><figure><a href="../img/p13c-tribe-settings.webp"><img src="../img/p13c-tribe-settings.webp" alt="Tribe permissions" width="1150" height="667" loading="lazy"></a><figcaption>Settings: what each member may do.</figcaption></figure>
+<figure><a href="../img/p13-tribe.webp"><img src="../img/p13-tribe.webp" alt="Tribe members" width="1150" height="670" loading="lazy"></a><figcaption>Members of your tribe.</figcaption></figure><figure><a href="../img/p13b-tribe-log.webp"><img src="../img/p13b-tribe-log.webp" alt="The Tribe Log" width="1150" height="670" loading="lazy"></a><figcaption>The Tribe Log: who sold, bought, listed and claimed what.</figcaption></figure><figure><a href="../img/p13c-tribe-settings.webp"><img src="../img/p13c-tribe-settings.webp" alt="Tribe permissions" width="1150" height="670" loading="lazy"></a><figcaption>Settings: what each member may do.</figcaption></figure>
     <ul>
       <li><strong>Members:</strong> your tribe's members.</li>
       <li><strong>Tribe Log:</strong> every market and wallet action of your tribe, with filters and search. The server sets how long entries stay.</li>
@@ -139,9 +193,19 @@
     </section>
     <section class="sec" id="notify">
     <h2>Notifications</h2>
-<figure><a href="../img/p14-notifications.webp"><img src="../img/p14-notifications.webp" alt="The notifications list" width="1150" height="667" loading="lazy"></a><figcaption>The bell: sales, waiting items and admin gifts.</figcaption></figure><figure><a href="../img/p15-important.webp"><img src="../img/p15-important.webp" alt="The Important panel" width="1150" height="667" loading="lazy"></a><figcaption>The ! panel shows what needs your attention.</figcaption></figure>
+<figure><a href="../img/p14-notifications.webp"><img src="../img/p14-notifications.webp" alt="The notifications list" width="1150" height="670" loading="lazy"></a><figcaption>The bell: sales, waiting items and admin gifts.</figcaption></figure><figure><a href="../img/p15-important.webp"><img src="../img/p15-important.webp" alt="The Important panel" width="1150" height="670" loading="lazy"></a><figcaption>The ! panel shows what needs your attention.</figcaption></figure>
     <p>The bell tells you when your listing sold, when money arrived and when something is waiting on your Claim page, also while the window is closed. <strong>Mark all read</strong> clears the list.</p>
     <p>When the owner freezes the market, a notice with the reason is shown and you cannot buy, sell, claim or move money on that map until it opens again.</p>
+    </section>
+    <section class="sec" id="moderation">
+    <h2>Removed listings and bans</h2>
+<figure><a href="../img/p26-banned.webp"><img src="../img/p26-banned.webp" alt="The market of a banned player" width="1150" height="673" loading="lazy"></a><figcaption>A banned player sees the reason and the time left; Claim stays open.</figcaption></figure>
+    <ul>
+      <li><strong>Removed listing:</strong> an admin can remove a listing that breaks the server's rules. The item is not deleted: it goes back to your Claim page and you see the reason.</li>
+      <li><strong>Ban:</strong> an admin can ban a player or a tribe from trading for a time or for good. A red strip shows <strong>You can't trade right now</strong>, the reason and the time left.</li>
+      <li>While banned you cannot buy, sell or send money. Market, Sell, Buy Orders, Black Market, Giveaways and Starter Kits are locked, and your open listings are hidden until the ban ends.</li>
+      <li>Your <strong>Claim</strong> page stays open: you can still take the items waiting there.</li>
+    </ul>
     </section>
     <nav class="pager" aria-label="Sections"></nav>
     </article>
